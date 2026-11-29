@@ -6,6 +6,8 @@
 
 > **Waterdolphin** (`waterdolphinkiller`) is an independent open-source engineering archive of **12 local-first utilities** and **8 native Model Context Protocol (MCP) servers** built for US developers, Shopify and QuickBooks operators, forensic SEO teams, and Connected TV (CTV) ad agencies. Every system runs strictly on your machine with **zero PII cloud uploads**, **zero telemetry**, and **$0 mandatory LLM API fees**.
 
+<img width="960" height="555" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/44e6854e-708d-4229-bf85-5241aa819a40" />
+
 ---
 
 ## Why Build 12 Local-First Tools Instead of Another $99/Month Cloud SaaS?
