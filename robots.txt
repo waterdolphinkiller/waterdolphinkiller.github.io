@@ -1,0 +1,36 @@
+# robots.txt for https://waterdolphinkiller.github.io/
+# Open indexing policy for traditional search engines and AI answer engines (2026 GEO/SEO)
+
+User-agent: *
+Allow: /
+
+# Explicitly welcome major search & AI retrieval crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+Sitemap: https://waterdolphinkiller.github.io/sitemap.xml
+# LLM Context Directory: https://waterdolphinkiller.github.io/llms.txt

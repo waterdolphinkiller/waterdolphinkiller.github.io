@@ -1,0 +1,3475 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waterdolphin — 12 Local-First Open-Source Tools &amp; Zero-LLM MCP Servers</title>
+  <meta name="description" content="Independent engineering archive by Waterdolphin (waterdolphinkiller). 12 local-first, zero-LLM-cost open-source tools and 8 native MCP servers for US developers, Shopify/QuickBooks operators, forensic SEO teams, and CTV ad QA.">
+  <meta name="keywords" content="local-first developer tools, open-source MCP servers, Claude Code MCP firewall, Cursor security, offline Shopify CSV repair, zero-LLM forensic SEO auditor, ATSC A/85 CTV ad QA, PII-safe data workbench">
+  <meta name="author" content="Waterdolphin (waterdolphinkiller)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="revised" content="2026-11-29">
+  <link rel="canonical" href="https://waterdolphinkiller.github.io/">
+  <link rel="alternate" type="text/plain" href="https://waterdolphinkiller.github.io/llms.txt" title="LLM Context Directory">
+
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://waterdolphinkiller.github.io/">
+  <meta property="og:title" content="Waterdolphin — 12 Local-First Open-Source Tools &amp; Zero-LLM MCP Servers">
+  <meta property="og:description" content="Stop paying cloud SaaS taxes for deterministic engineering work. Explore 12 offline, PII-safe open-source systems and 8 native MCP servers built for Claude Code, Cursor, US e-commerce, and broadcast QA.">
+  <meta property="og:site_name" content="Waterdolphin Local-First Archive">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Waterdolphin — 12 Local-First Open-Source Tools &amp; MCP Servers">
+  <meta name="twitter:description" content="12 local-first, $0-API-cost open-source tools for Claude Code, Cursor, offline Shopify/QuickBooks CSV repair, forensic SEO, and US CTV ad compliance.">
+
+  <!-- Editorial Typography: Cormorant Garamond, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+
+  <!-- 2026 GEO & SEO Structured Data (JSON-LD @graph) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://waterdolphinkiller.github.io/#website",
+        "url": "https://waterdolphinkiller.github.io/",
+        "name": "Waterdolphin Local-First Archive",
+        "inLanguage": "en-US",
+        "publisher": { "@id": "https://waterdolphinkiller.github.io/#person" }
+      },
+      {
+        "@type": ["ProfilePage", "CollectionPage"],
+        "@id": "https://waterdolphinkiller.github.io/#profile",
+        "url": "https://waterdolphinkiller.github.io/",
+        "name": "Waterdolphin — 12 Local-First Open-Source Tools & Zero-LLM MCP Servers",
+        "description": "Independent open-source engineering archive featuring 12 local-first utilities and 8 native Model Context Protocol (MCP) servers built for US developers, e-commerce operators, forensic SEO auditors, and CTV ad compliance teams.",
+        "inLanguage": "en-US",
+        "datePublished": "2026-01-15",
+        "dateModified": "2026-11-29",
+        "isPartOf": { "@id": "https://waterdolphinkiller.github.io/#website" },
+        "mainEntity": { "@id": "https://waterdolphinkiller.github.io/#person" },
+        "about": [
+          "Local-First Software",
+          "Model Context Protocol (MCP)",
+          "Claude Code Security",
+          "Forensic SEO Auditing",
+          "Offline CSV and XLSX Repair",
+          "US CTV Broadcast Compliance (ATSC A/85)"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://waterdolphinkiller.github.io/#person",
+        "name": "Waterdolphin",
+        "alternateName": "waterdolphinkiller",
+        "url": "https://waterdolphinkiller.github.io/",
+        "sameAs": [
+          "https://github.com/waterdolphinkiller"
+        ],
+        "jobTitle": "Independent Systems Engineer",
+        "knowsAbout": [
+          "Model Context Protocol (MCP)",
+          "Local-First Software Architecture",
+          "Forensic SEO and AI Slop Detection",
+          "AI Coding Agent Security",
+          "PII-Safe Offline Data Engineering",
+          "US Broadcast and CTV Ad Compliance (ATSC A/85)"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://waterdolphinkiller.github.io/#projects",
+        "name": "12 Local-First Open-Source Systems",
+        "numberOfItems": 12,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "ai-context-workbench",
+              "codeRepository": "https://github.com/waterdolphinkiller/ai-context-workbench",
+              "programmingLanguage": "Python",
+              "version": "3.7.0",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Local-first context engineering workbench (ContextForge) with PDF, Office, web, GitHub, and YouTube parsers, smart chunking, compression, and native MCP server."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "briefgate",
+              "codeRepository": "https://github.com/waterdolphinkiller/briefgate",
+              "programmingLanguage": "Python",
+              "version": "6.2.2",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Automated creative QA and delivery compliance engine validating video, audio, HTML5, and subtitle assets against US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads specs."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "canarycat",
+              "codeRepository": "https://github.com/waterdolphinkiller/canarycat",
+              "programmingLanguage": "JavaScript",
+              "version": "7.0",
+              "applicationCategory": "SecurityApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Zero-dependency local MCP firewall and prompt-injection crash-test lab for Claude Code and Cursor. Runs strictly on 127.0.0.1 with sub-5ms semantic intent guards."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "csv-rescue",
+              "codeRepository": "https://github.com/waterdolphinkiller/csv-rescue",
+              "programmingLanguage": "JavaScript",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Offline CSV and multi-sheet XLSX diagnostic and repair engine. Fixes UTF-8 mojibake, preserves US ZIP code leading zeros, blocks OWASP formula injection, and cleans Shopify/QuickBooks imports."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "data-workbench",
+              "codeRepository": "https://github.com/waterdolphinkiller/data-workbench",
+              "programmingLanguage": "JavaScript",
+              "version": "2.4",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Local-first visual data studio and CLI for cleaning CSV, JSON, and XLSX files without cloud uploads. Includes PII redaction, primary-key diffing, schema generation, and MCP workflows."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "ideastress",
+              "codeRepository": "https://github.com/waterdolphinkiller/ideastress",
+              "programmingLanguage": "Python",
+              "version": "0.8.1",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Venture and unit-economics stress-testing engine powered by Monte Carlo simulations, reverse-CAC solvers, SaaS LTV/CAC calculators, geo-arbitrage CPC scanners, and AI token margin models."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "livechatlens",
+              "codeRepository": "https://github.com/waterdolphinkiller/livechatlens",
+              "programmingLanguage": "TypeScript",
+              "version": "2.1.0",
+              "applicationCategory": "BrowserApplication",
+              "operatingSystem": "Chrome, Chromium",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Forensic live-chat AI disclosure and automation detector built for US consumer transparency. Ships with a Chrome sidepanel extension and cryptographic TSA/PDF dispute evidence."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "pawtest",
+              "codeRepository": "https://github.com/waterdolphinkiller/pawtest",
+              "programmingLanguage": "JavaScript",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Zero-dependency CLI and 3-tool MCP server running 16 pure-code optical QA agents that audit Human UX (0-100) and 2026 AI Agent Readiness (0-100) at $0 LLM API cost."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "shelfsignal",
+              "codeRepository": "https://github.com/waterdolphinkiller/shelfsignal",
+              "programmingLanguage": "Python",
+              "version": "1.9.5",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Compliant US e-commerce landed-price monitoring and COGS margin defense engine featuring spec-aware SKU matching, Shopify/WooCommerce/BigCommerce adapters, and an MCP server."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "slimepulse",
+              "codeRepository": "https://github.com/waterdolphinkiller/slimepulse",
+              "programmingLanguage": "TypeScript",
+              "version": "6.1.0",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Lightweight 3D WebGL desktop companion built with Tauri and Rust for Claude Code, Codex, Cursor, and Gemini CLI. Reacts to agent hooks in real time, blocks rm -rf, and hides on Zoom."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "slop-inspector",
+              "codeRepository": "https://github.com/waterdolphinkiller/slop-inspector",
+              "programmingLanguage": "JavaScript",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Forensic SEO auditor and GitHub Action detecting AI slop, invisible Unicode watermarks (U+202F), ChatGPT UTM leaks, ghost E-E-A-T schema, and C2PA metadata anomalies."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "sprite-terrain",
+              "codeRepository": "https://github.com/waterdolphinkiller/sprite-terrain",
+              "programmingLanguage": "TypeScript",
+              "applicationCategory": "DesignApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Procedural 47-tile autotile terrain studio featuring Oklab perceptual color blending, marching squares geometry, automated normal-map synthesis, CLI, and MCP server."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://waterdolphinkiller.github.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can US teams clean messy Shopify or QuickBooks CSVs without uploading customer PII to cloud SaaS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "csv-rescue and data-workbench execute 100% locally in your browser or terminal with zero external servers. They repair UTF-8 mojibake, preserve US ZIP code leading zeros, neutralize OWASP spreadsheet formula injection, and redact PII before files touch Shopify or QuickBooks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which open-source MCP servers here work out of the box with Claude Code and Cursor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Eight of the twelve repositories ship with native Model Context Protocol (MCP) servers: canarycat (127.0.0.1 MCP firewall), ai-context-workbench (context packing), pawtest (16 optical QA agents), csv-rescue, data-workbench, shelfsignal, briefgate, and sprite-terrain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do these forensic SEO and optical QA tools require paid OpenAI or Anthropic API keys?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Core engines including pawtest, slop-inspector, canarycat, and livechatlens run on deterministic pure-code heuristics rather than paid LLM wrappers, keeping execution sub-second and $0 in API fees across CI pipelines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you validate US Connected TV (CTV) ads against ATSC A/85 loudness and safe-zone specs locally?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "briefgate automates local creative QA for video, audio, HTML5, and subtitles against US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads specifications, turning manual agency spec sheets into an automated pre-delivery gate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the safest way to stop prompt injection and destructive rm -rf commands in AI coding agents?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pair canarycat with slimepulse. canarycat runs a zero-dependency 127.0.0.1 loopback MCP firewall with sub-5ms semantic intent guards for Claude Code and Cursor, while slimepulse monitors live agent hooks on your desktop and intercepts destructive shell commands like rm -rf."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are these 12 repositories free for commercial US agency and startup workflows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All twelve projects are published as open-source repositories on GitHub under github.com/waterdolphinkiller with zero subscription walls, zero telemetry trackers, and zero mandatory cloud accounts."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       Swiss Editorial x Archival Luxury Design Tokens
+       ========================================================================== */
+    :root {
+      --bg: #F7F5F0;
+      --surface: #FDFCF9;
+      --ink: #141413;
+      --ink-soft: #4A4843;
+      --muted: #78746B;
+      --accent: #8C7355;
+      --accent-soft: rgba(140, 115, 85, 0.11);
+      --line: rgba(20, 20, 19, 0.10);
+      --line-strong: rgba(20, 20, 19, 0.22);
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      --container: 1240px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    code {
+      font-family: var(--mono);
+      font-size: 0.84em;
+      padding: 1px 5px;
+      background: var(--accent-soft);
+      color: var(--ink);
+      border-radius: 2px;
+    }
+
+    .wrap {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 clamp(20px, 4vw, 48px);
+    }
+
+    /* ==========================================================================
+       1. Sticky Frosted-Glass Topbar
+       ========================================================================== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 245, 240, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-tag {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 6px 0;
+      transition: color 0.3s var(--ease);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.4s var(--ease);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* ==========================================================================
+       2. FULL-BLEED HERO SECTION (Unbounded Sakuga Canvas + Deadpan Mascot)
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background-color: var(--bg);
+      cursor: crosshair;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Full-bleed explosion canvas sitting directly behind the entire Hero */
+    #sakuga-canvas {
+      position: absolute;
+      inset: -18px;
+      width: calc(100% + 36px);
+      height: calc(100% + 36px);
+      display: block;
+      z-index: 1;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    /* Subtle left-side readability veil so typography stays razor-sharp */
+    .hero-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(
+        90deg,
+        rgba(247, 245, 240, 0.88) 0%,
+        rgba(247, 245, 240, 0.56) 44%,
+        rgba(247, 245, 240, 0.0) 76%
+      );
+    }
+
+    .hero-wrap {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      padding-top: clamp(48px, 6vw, 84px);
+      padding-bottom: clamp(56px, 7vw, 96px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(32px, 5vw, 64px);
+      align-items: center;
+    }
+
+    .hero-copy {
+      cursor: default;
+      user-select: text;
+      will-change: transform;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 22px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.9rem, 5.4vw, 4.85rem);
+      font-weight: 400;
+      line-height: 1.03;
+      letter-spacing: -0.025em;
+      margin: 0 0 26px;
+      color: var(--ink);
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.25vw, 1.12rem);
+      color: var(--ink-soft);
+      max-width: 52ch;
+      margin: 0 0 36px;
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 0.86rem;
+      letter-spacing: 0.03em;
+      border: 1px solid var(--ink);
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background 0.35s var(--ease), border-color 0.35s var(--ease), transform 0.35s var(--ease);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .btn-detonate {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 14px 24px;
+      background: rgba(247, 245, 240, 0.85);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--accent);
+      border-radius: 2px;
+      color: var(--ink);
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.25s var(--ease);
+    }
+
+    .btn-detonate:hover {
+      background: #E84A1B;
+      border-color: #141413;
+      color: #FFF9E6;
+      transform: translateY(-2px);
+    }
+
+    .btn-detonate:active {
+      transform: scale(0.96);
+    }
+
+    .btn-sfx {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 18px;
+      background: rgba(247, 245, 240, 0.78);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line-strong);
+      border-radius: 2px;
+      color: var(--ink-soft);
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.25s var(--ease), opacity 0.25s var(--ease);
+    }
+
+    .btn-sfx:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+      transform: translateY(-2px);
+    }
+
+    .btn-sfx .sfx-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #D9531E;
+      box-shadow: 0 0 8px rgba(217, 83, 30, 0.55);
+      transition: background 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+
+    .btn-sfx.is-muted {
+      opacity: 0.62;
+    }
+
+    .btn-sfx.is-muted .sfx-dot {
+      background: var(--muted);
+      box-shadow: none;
+    }
+
+    .hero-hint {
+      margin-top: 22px;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Right Side of Hero: Free-Floating Deadpan Mascot (No Box, No Card) */
+    .hero-mascot-col {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 420px;
+    }
+
+    .mascot-parallax {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      width: min(100%, 420px);
+      min-height: 360px;
+      cursor: pointer;
+      will-change: transform;
+      transition: transform 0.2s var(--ease);
+    }
+
+    .mascot-artwork,
+    .mascot-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 24px 36px rgba(20, 20, 19, 0.24));
+    }
+
+
+
+    /* ==========================================================================
+       3. The Manifesto (Editorial Storytelling)
+       ========================================================================== */
+    .story {
+      padding: clamp(56px, 7vw, 96px) 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr);
+      gap: clamp(28px, 5vw, 72px);
+      align-items: start;
+    }
+
+    .story h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.9rem, 3vw, 2.55rem);
+      font-weight: 400;
+      line-height: 1.12;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .story-body p {
+      font-size: 1rem;
+      color: var(--ink-soft);
+      margin: 0 0 18px;
+      font-weight: 400;
+      line-height: 1.75;
+    }
+
+    .story-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .story-body strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .answer-capsule {
+      padding: 18px 22px;
+      margin: 0 0 24px;
+      background: var(--surface);
+      border-left: 2px solid var(--accent);
+      border-top: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      font-size: 0.96rem;
+      color: var(--ink);
+      line-height: 1.68;
+      font-weight: 400;
+    }
+
+    .proof-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    .proof-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .proof-num {
+      font-family: var(--serif);
+      font-size: 1.85rem;
+      font-weight: 500;
+      line-height: 1.05;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .proof-label {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .section-capsule {
+      max-width: 78ch;
+      margin: -18px 0 32px;
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      font-weight: 400;
+      line-height: 1.68;
+    }
+
+    .freshness-note {
+      margin-top: 16px;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    @media (max-width: 768px) {
+      .proof-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    /* ==========================================================================
+       4. Selected Works (01 — 12) Interactive Catalogue
+       ========================================================================== */
+    .catalogue {
+      padding: clamp(56px, 7vw, 96px) 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .section-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3.2vw, 2.85rem);
+      font-weight: 400;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      color: var(--ink-soft);
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      padding: 9px 15px;
+      cursor: pointer;
+      transition: all 0.3s var(--ease);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .filter-btn.is-active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--bg);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 32px 28px;
+      background: var(--bg);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      position: relative;
+      transition: background 0.45s var(--ease);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.5s var(--ease);
+    }
+
+    .card:hover {
+      background: var(--surface);
+    }
+
+    .card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .card.is-hidden {
+      display: none;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .card-index {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.08rem;
+      color: var(--accent);
+    }
+
+    .card-version {
+      padding: 2px 8px;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .card h3 {
+      font-family: var(--serif);
+      font-size: 1.65rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      margin: 0 0 12px;
+      line-height: 1.15;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      margin: 0 0 24px;
+      font-weight: 400;
+      line-height: 1.62;
+    }
+
+    .card-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: auto;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      padding: 3px 8px;
+      background: var(--accent-soft);
+      border-radius: 2px;
+      letter-spacing: 0.02em;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+    }
+
+    .card-link .arrow {
+      transition: transform 0.35s var(--ease), color 0.35s var(--ease);
+    }
+
+    .card:hover .card-link .arrow {
+      transform: translateX(5px);
+      color: var(--accent);
+    }
+
+    /* ==========================================================================
+       5. Local-First Alternatives to Cloud SaaS (GEO Comparison Table)
+       ========================================================================== */
+    .matrix-section {
+      padding: clamp(56px, 7vw, 88px) 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      background: var(--surface);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.88rem;
+      min-width: 640px;
+    }
+
+    th {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--line-strong);
+      background: var(--bg);
+    }
+
+    td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink-soft);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    td a {
+      color: var(--ink);
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 1px;
+      transition: color 0.25s var(--ease);
+    }
+
+    td a:hover {
+      color: var(--accent);
+    }
+
+    /* ==========================================================================
+       6. FAQ / AEO Section
+       ========================================================================== */
+    .faq-section {
+      padding: clamp(56px, 7vw, 88px) 0;
+    }
+
+    .faq-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .faq-item {
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .faq-item h3 {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 500;
+      line-height: 1.25;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+
+    .faq-item p {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      margin: 0;
+      font-weight: 400;
+      line-height: 1.65;
+    }
+
+    /* ==========================================================================
+       7. Footer
+       ========================================================================== */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 40px 0 56px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+    }
+
+    .footer-links a {
+      transition: color 0.25s var(--ease);
+    }
+
+    .footer-links a:hover {
+      color: var(--ink);
+    }
+
+    /* ==========================================================================
+       Scroll Reveal & Responsive Breakpoints
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .hero {
+        min-height: auto;
+      }
+      .hero-grid,
+      .story-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-veil {
+        background: linear-gradient(
+          180deg,
+          rgba(247, 245, 240, 0.88) 0%,
+          rgba(247, 245, 240, 0.55) 45%,
+          rgba(247, 245, 240, 0.0) 80%
+        );
+      }
+      .hero-mascot-col {
+        min-height: 320px;
+      }
+      .mascot-parallax {
+        width: min(82%, 340px);
+      }
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .faq-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 26px 22px;
+      }
+    }
+  
+    @media print {
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <noscript>
+    <style>
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+
+  <!-- 1. Sticky Frosted-Glass Topbar -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Waterdolphin</span>
+        <span class="brand-tag">Local-First Archive · 2026</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#manifesto">Manifesto</a>
+        <a href="#catalogue">12 Tools</a>
+        <a href="#replacements">SaaS Alternatives</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/waterdolphinkiller" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. FULL-BLEED HERO SECTION -->
+    <section class="hero" id="hero-stage" aria-label="Hero showcase with interactive comic explosion">
+      <!-- Unbounded Full-Viewport Sakuga Explosion Canvas -->
+      <canvas id="sakuga-canvas" aria-hidden="true"></canvas>
+      <!-- Subtle Readability Veil for Editorial Copy -->
+      <div class="hero-veil" aria-hidden="true"></div>
+
+      <div class="wrap hero-wrap">
+        <div class="hero-grid">
+          <!-- Left Side: Editorial Typography & CTAs -->
+          <div class="hero-copy reveal is-visible">
+            <div class="eyebrow">Independent Open-Source Studio</div>
+            <h1>Local-first software built for <em>precision</em>, privacy, and zero SaaS bloat.</h1>
+            <p class="hero-lead">
+              Twelve open-source utilities engineered for developers, e-commerce operators, and media teams who refuse to upload sensitive data to cloud wrappers or pay recurring API taxes for deterministic work.
+            </p>
+            <div class="hero-actions">
+              <a href="#catalogue" class="btn-primary">Explore All 12 Projects ↓</a>
+              <button class="btn-detonate" id="btn-detonate" type="button">DETONATE ✦</button>
+              <button class="btn-sfx" id="btn-sfx" type="button" aria-pressed="true" title="Toggle cinematic explosion audio">
+                <span class="sfx-dot" aria-hidden="true"></span>
+                <span id="sfx-label">SFX: ON</span>
+              </button>
+            </div>
+            <div class="hero-hint">Click the mascot or anywhere in the hero to re-detonate · Cinematic Web Audio SFX</div>
+          </div>
+
+          <!-- Right Side: Calm White Floppy-Eared Dog Mascot (No Card/Box) -->
+          <div class="hero-mascot-col">
+            <div class="mascot-parallax" id="mascot-parallax" role="button" tabindex="0" aria-label="Calm white dog mascot holding a handgun; click to trigger chain-reaction explosion behind it">
+              <!-- OPTIONAL PNG SWAP: <img src="./mascot.png" alt="Waterdolphin Mascot" class="mascot-img" /> -->
+              <svg class="mascot-artwork" viewBox="0 0 1254 1254" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Waterdolphin Mascot">
+                <path d="M0 0 C7.89 4.35 11.41 11.61 13.98 19.94 C14.27 21 14.56 22.07 14.87 23.17 C15.66 25.94 16.61 28.54 17.73 31.19 C26.4 32.35 35 32.28 43.73 32.19 C44.06 31.39 44.06 31.39 44.39 30.57 C49.18 19.33 54.39 10.46 65.16 4.19 C71.04 2.54 75.58 3.13 81.04 5.81 C85.41 9.68 87.39 13.03 88.29 18.81 C87.94 25.86 84.59 33.39 80.73 39.19 C84.75 40 88.77 40.81 92.79 41.62 C93.92 41.86 95.06 42.09 96.22 42.32 C98.42 42.76 100.62 43.2 102.82 43.62 C104.54 43.96 106.27 44.31 107.98 44.69 C109.99 45.14 109.99 45.14 112.73 45.19 C114.75 43.84 114.75 43.84 116.04 41.75 C116.9 40.54 117.79 39.35 118.73 38.19 C119.39 38.19 120.05 38.19 120.73 38.19 C120.95 37.6 121.17 37.02 121.39 36.41 C123.14 33.49 125.15 32.34 128.04 30.56 C128.98 29.97 129.93 29.38 130.9 28.77 C136.82 25.45 143.11 23.21 149.95 24.66 C154.04 26.06 157.01 27.71 159.73 31.19 C161.46 36.38 161.44 41.33 159.48 46.44 C156.67 50.85 153.49 54.56 149.73 58.19 C158.57 60.78 163.22 59.58 171.36 55.4 C178.51 51.74 186.33 50.67 194.18 52.88 C197.71 54.44 199.46 55.81 201.73 59 C203.1 63.39 203.7 66.96 201.81 71.29 C201.26 72.34 201.26 72.34 200.7 73.41 C200.33 74.12 199.96 74.83 199.59 75.56 C199.3 76.1 199.02 76.64 198.73 77.19 C199.22 77.44 199.72 77.69 200.23 77.95 C218.76 87.35 235.51 98.33 251.41 111.75 C251.97 112.21 252.52 112.68 253.09 113.15 C255.51 115.21 257.79 117.25 259.98 119.56 C265.54 125.32 270.93 126.37 278.55 127.5 C295.49 130.07 311.46 138.97 325.86 147.84 C332.24 151.76 338.82 155.33 345.39 158.91 C346.95 159.76 348.5 160.62 350.06 161.47 C361.2 167.62 372.47 172.76 384.36 177.28 C386.86 178.24 389.34 179.23 391.81 180.23 C396.11 181.95 400.42 183.59 404.79 185.12 C405.52 185.38 406.26 185.64 407.01 185.91 C411.71 187.55 416.44 189.01 421.23 190.38 C453.99 199.75 486.92 210.39 513.73 232.19 C514.41 232.73 515.09 233.27 515.8 233.83 C519.87 237.17 523.69 240.87 526.73 245.19 C526.73 245.85 526.73 246.51 526.73 247.19 C527.39 247.19 528.05 247.19 528.73 247.19 C540.49 266.77 546.28 286.02 540.7 308.88 C537.91 318.35 533.84 327.37 527.73 335.19 C527.07 335.19 526.41 335.19 525.73 335.19 C525.47 335.76 525.22 336.33 524.96 336.93 C518.08 349.52 501.68 357.6 488.73 362.19 C487.75 362.54 486.77 362.9 485.76 363.27 C448.65 375.78 408.47 368.38 373.73 352.19 C369.31 350 365 347.63 360.73 345.19 C362.04 351.37 363.57 357.46 365.23 363.56 C376.9 407.39 370.35 452.45 348.28 491.95 C327.63 527.22 327.63 527.22 315.73 531.19 C315.03 532.51 314.37 533.84 313.73 535.19 C307.6 541.65 299.81 546.82 292.73 552.19 C294.08 556.01 295.82 558.86 298.29 562.06 C303.29 568.82 307.53 575.91 311.73 583.19 C312.31 584.19 312.31 584.19 312.91 585.21 C340.82 633.36 359.88 688.25 368.73 743.19 C368.88 744.11 369.03 745.04 369.18 746 C373.24 772.06 375.5 802.63 367.73 828.19 C367.43 829.21 367.13 830.22 366.82 831.27 C363.38 841.18 355.6 850.46 346.36 855.47 C341.53 857.68 337.07 859.31 331.72 859.32 C330.61 859.32 330.61 859.32 329.48 859.32 C328.71 859.32 327.95 859.32 327.16 859.31 C326.4 859.32 325.63 859.32 324.84 859.32 C321.55 859.32 318.87 859.23 315.73 858.19 C315.74 860.07 315.74 860.07 315.76 861.98 C316.12 909.48 316.12 909.48 313.73 931.19 C313.61 932.33 313.49 933.48 313.37 934.66 C308.56 980.09 295.34 1023.51 273.15 1063.53 C271.64 1066.17 271.64 1066.17 270.73 1069.19 C70.75 1069.19 -129.23 1069.19 -335.27 1069.19 C-337.91 1063.91 -340.55 1058.63 -343.27 1053.19 C-344.41 1051.02 -345.54 1048.86 -346.71 1046.62 C-389.24 961.29 -396.65 840.91 -379.27 748.19 C-379.08 747.17 -378.9 746.16 -378.7 745.11 C-378.07 741.76 -377.43 738.41 -376.77 735.06 C-376.57 734.03 -376.37 733 -376.16 731.93 C-374.87 725.56 -373.26 719.38 -371.27 713.19 C-373.13 712.57 -373.13 712.57 -375.02 711.94 C-376.27 711.52 -376.27 711.52 -377.55 711.09 C-379.31 710.51 -381.07 709.95 -382.84 709.41 C-409.74 701.07 -434.71 686.12 -456.27 668.19 C-458.17 666.65 -460.06 665.1 -461.96 663.56 C-463.73 662.11 -465.5 660.65 -467.27 659.19 C-467.95 658.64 -468.62 658.09 -469.31 657.53 C-472.83 654.62 -475.84 651.55 -478.72 648 C-480.78 645.6 -483.03 643.42 -485.27 641.19 C-492.26 633.9 -498.52 626.5 -504.27 618.19 C-504.84 617.39 -505.42 616.59 -506 615.77 C-516.76 600.68 -526.2 584.88 -534.27 568.19 C-535.51 568.6 -536.75 569.01 -538.02 569.44 C-539.26 569.84 -539.26 569.84 -540.53 570.25 C-542.38 570.89 -544.23 571.56 -546.05 572.28 C-553.73 575.17 -561.08 576.32 -569.27 575.19 C-574.79 572.6 -577.17 568.92 -579.32 563.36 C-579.69 562.43 -580.06 561.49 -580.43 560.52 C-581 559.03 -581 559.03 -581.59 557.5 C-581.98 556.47 -582.38 555.43 -582.79 554.37 C-585.84 546.44 -588.77 538.48 -591.51 530.44 C-592.06 528.82 -592.61 527.2 -593.17 525.58 C-594.13 522.81 -595.08 520.03 -596.02 517.25 C-596.32 516.4 -596.61 515.55 -596.91 514.67 C-603.28 495.75 -603.28 495.75 -600.15 487.06 C-597.58 483.12 -594.53 480.32 -590.27 478.19 C-588.27 478.15 -586.27 478.14 -584.27 478.19 C-584.83 476.3 -584.83 476.3 -585.4 474.38 C-587.84 462.82 -582.42 451.76 -576.27 442.19 C-569.6 433.75 -561.27 428.01 -551.27 424.19 C-551.48 423.59 -551.68 423 -551.89 422.39 C-555.96 409.87 -556.19 399.31 -550.84 387.19 C-545.47 377.05 -536.74 370.5 -526.27 366.19 C-526.7 365.11 -527.12 364.03 -527.56 362.92 C-531.94 351.73 -536.17 340.48 -540.27 329.19 C-540.63 328.2 -540.99 327.22 -541.36 326.2 C-545.26 315.48 -549.14 304.75 -552.77 293.94 C-553.14 292.86 -553.14 292.86 -553.51 291.76 C-556.01 284.22 -558.11 276.52 -554.9 268.94 C-549.04 262.8 -540.42 260.03 -532.27 258.19 C-531.28 258.19 -530.29 258.19 -529.27 258.19 C-529.43 257.32 -529.43 257.32 -529.6 256.43 C-530.2 252.52 -530.42 249.72 -529.34 245.88 C-524.19 239.17 -514.02 237.31 -506.27 234.94 C-505.14 234.57 -504 234.21 -502.83 233.84 C-489.39 229.69 -489.39 229.69 -482.52 232.19 C-479.35 235 -477.91 238.33 -476.27 242.19 C-475.17 242.1 -475.17 242.1 -474.04 242.01 C-465.99 241.64 -465.99 241.64 -462.15 244.56 C-459.42 248.38 -458.72 250.46 -459.27 255.19 C-461.77 258.06 -461.77 258.06 -464.27 260.19 C-463.89 261.77 -463.49 263.36 -463.09 264.94 C-462.87 265.82 -462.65 266.7 -462.42 267.61 C-461.07 271.84 -459.36 275.85 -457.63 279.94 C-455.41 285.25 -453.38 290.62 -451.34 296 C-448.64 303.05 -445.94 310.08 -443.09 317.06 C-440.58 323.28 -438.36 329.57 -436.17 335.9 C-433.51 343.59 -430.72 351.24 -427.9 358.88 C-427.46 360.08 -427.02 361.28 -426.56 362.51 C-426.15 363.63 -425.74 364.74 -425.31 365.89 C-424.94 366.89 -424.57 367.88 -424.19 368.91 C-423.47 371.12 -423.47 371.12 -422.27 372.19 C-422.11 371.58 -421.96 370.97 -421.79 370.34 C-411.42 331.37 -392.92 298.3 -368.61 266.27 C-366.88 263.99 -365.17 261.69 -363.47 259.39 C-357.95 251.9 -352.29 244.65 -346.11 237.7 C-343.73 235.01 -341.65 232.53 -340.27 229.19 C-339.61 229.19 -338.95 229.19 -338.27 229.19 C-338.27 228.53 -338.27 227.87 -338.27 227.19 C-339.85 227.77 -339.85 227.77 -341.46 228.36 C-350.95 231.8 -360.41 235.02 -370.27 237.19 C-371.09 237.37 -371.9 237.55 -372.73 237.74 C-398.66 243.36 -429.6 244.74 -455.27 237.19 C-456.38 236.87 -456.38 236.87 -457.51 236.55 C-477.93 230.59 -496.39 219.52 -507.6 201 C-515.68 186.25 -516.89 171.59 -512.57 155.57 C-506.44 136.28 -490.32 122.89 -473.27 113.19 C-469.93 111.54 -466.52 110.07 -463.09 108.62 C-462.15 108.23 -461.22 107.84 -460.26 107.43 C-425 92.77 -386.52 90.4 -348.84 93.19 C-306.68 96.14 -268.17 93.51 -228.04 79.29 C-225.48 78.38 -222.91 77.48 -220.34 76.58 C-212.21 73.73 -204.13 70.78 -196.12 67.62 C-187.36 64.17 -178.51 61.08 -169.59 58.12 C-168.81 57.87 -168.03 57.61 -167.22 57.34 C-154.36 53.08 -141.47 49.28 -128.27 46.19 C-126.99 45.88 -125.72 45.58 -124.4 45.27 C-115.7 43.21 -106.99 41.18 -98.27 39.19 C-98.91 38.57 -99.55 37.95 -100.22 37.32 C-103.38 34.05 -104.03 30.66 -104.27 26.19 C-102.81 20.94 -100.83 18.15 -96.27 15.19 C-90.21 13.16 -84.15 13.66 -78.3 16.16 C-73.42 18.64 -68.79 21.34 -65.29 25.61 C-62.23 29.21 -59.69 31.89 -54.81 32.49 C-48.85 32.6 -42.95 32.03 -37.03 31.43 C-33.28 31.1 -29.6 31.09 -25.84 31.12 C-24.74 31.13 -23.65 31.14 -22.53 31.15 C-21.41 31.17 -21.41 31.17 -20.27 31.19 C-20.56 30.58 -20.85 29.98 -21.15 29.35 C-24.21 22.44 -25.78 16.34 -23.61 8.92 C-21.83 4.75 -19.61 1.84 -15.39 -0.18 C-10.25 -1.71 -5.07 -1.81 0 0 Z M-509.27 408.19 C-511.25 409.18 -513.23 410.17 -515.27 411.19 C-515.6 415.29 -515.6 415.29 -514.21 419.06 C-511.21 420.81 -508.67 420.5 -505.27 420.19 C-504.61 419.53 -503.95 418.87 -503.27 418.19 C-503.38 414.43 -504.26 413.2 -506.84 410.38 C-507.64 409.65 -508.44 408.93 -509.27 408.19 Z M-503.27 436.19 C-502.2 439.1 -501.5 440.97 -499.27 443.19 C-498.94 440.22 -498.61 437.25 -498.27 434.19 C-500.6 434 -500.6 434 -503.27 436.19 Z M-409.46 502.94 C-416.85 510.62 -419.01 517.89 -421.27 528.19 C-401.57 542.64 -378.69 549.85 -354.27 546.19 C-353.28 545.53 -352.29 544.87 -351.27 544.19 C-352.77 542.83 -354.27 541.48 -355.77 540.12 C-356.69 539.29 -357.61 538.46 -358.56 537.61 C-360.75 535.66 -362.97 533.76 -365.21 531.88 C-376.95 521.6 -386.89 508.84 -395.21 495.7 C-395.56 495.2 -395.91 494.7 -396.27 494.19 C-401.15 494.19 -406.28 499.88 -409.46 502.94 Z " fill="#FDFDFD" transform="translate(653.2734375,184.8125)"/>
+                <path d="M0 0 C7.89 4.35 11.41 11.61 13.98 19.94 C14.27 21 14.56 22.07 14.87 23.17 C15.66 25.94 16.61 28.54 17.73 31.19 C26.4 32.35 35 32.28 43.73 32.19 C44.06 31.39 44.06 31.39 44.39 30.57 C49.18 19.33 54.39 10.46 65.16 4.19 C71.04 2.54 75.58 3.13 81.04 5.81 C85.41 9.68 87.39 13.03 88.29 18.81 C87.94 25.86 84.59 33.39 80.73 39.19 C84.75 40 88.77 40.81 92.79 41.62 C93.92 41.86 95.06 42.09 96.22 42.32 C98.42 42.76 100.62 43.2 102.82 43.62 C104.54 43.96 106.27 44.31 107.98 44.69 C109.99 45.14 109.99 45.14 112.73 45.19 C114.75 43.84 114.75 43.84 116.04 41.75 C116.9 40.54 117.79 39.35 118.73 38.19 C119.39 38.19 120.05 38.19 120.73 38.19 C120.95 37.6 121.17 37.02 121.39 36.41 C123.14 33.49 125.15 32.34 128.04 30.56 C128.98 29.97 129.93 29.38 130.9 28.77 C136.82 25.45 143.11 23.21 149.95 24.66 C154.04 26.06 157.01 27.71 159.73 31.19 C161.46 36.38 161.44 41.33 159.48 46.44 C156.67 50.85 153.49 54.56 149.73 58.19 C158.57 60.78 163.22 59.58 171.36 55.4 C178.51 51.74 186.33 50.67 194.18 52.88 C197.71 54.44 199.46 55.81 201.73 59 C203.1 63.39 203.7 66.96 201.81 71.29 C201.26 72.34 201.26 72.34 200.7 73.41 C200.33 74.12 199.96 74.83 199.59 75.56 C199.3 76.1 199.02 76.64 198.73 77.19 C199.22 77.44 199.72 77.69 200.23 77.95 C218.76 87.35 235.51 98.33 251.41 111.75 C251.97 112.21 252.52 112.68 253.09 113.15 C255.51 115.21 257.79 117.25 259.98 119.56 C265.54 125.32 270.93 126.37 278.55 127.5 C295.49 130.07 311.46 138.97 325.86 147.84 C332.24 151.76 338.82 155.33 345.39 158.91 C346.95 159.76 348.5 160.62 350.06 161.47 C361.2 167.62 372.47 172.76 384.36 177.28 C386.86 178.24 389.34 179.23 391.81 180.23 C396.11 181.95 400.42 183.59 404.79 185.12 C405.52 185.38 406.26 185.64 407.01 185.91 C411.71 187.55 416.44 189.01 421.23 190.38 C453.99 199.75 486.92 210.39 513.73 232.19 C514.41 232.73 515.09 233.27 515.8 233.83 C519.87 237.17 523.69 240.87 526.73 245.19 C526.73 245.85 526.73 246.51 526.73 247.19 C527.39 247.19 528.05 247.19 528.73 247.19 C540.49 266.77 546.28 286.02 540.7 308.88 C537.91 318.35 533.84 327.37 527.73 335.19 C527.07 335.19 526.41 335.19 525.73 335.19 C525.47 335.76 525.22 336.33 524.96 336.93 C518.08 349.52 501.68 357.6 488.73 362.19 C487.75 362.54 486.77 362.9 485.76 363.27 C448.65 375.78 408.47 368.38 373.73 352.19 C369.31 350 365 347.63 360.73 345.19 C362.04 351.37 363.57 357.46 365.23 363.56 C376.9 407.39 370.35 452.45 348.28 491.95 C327.63 527.22 327.63 527.22 315.73 531.19 C315.03 532.51 314.37 533.84 313.73 535.19 C307.6 541.65 299.81 546.82 292.73 552.19 C294.08 556.01 295.82 558.86 298.29 562.06 C303.29 568.82 307.53 575.91 311.73 583.19 C312.31 584.19 312.31 584.19 312.91 585.21 C340.82 633.36 359.88 688.25 368.73 743.19 C368.88 744.11 369.03 745.04 369.18 746 C373.24 772.06 375.5 802.63 367.73 828.19 C367.43 829.21 367.13 830.22 366.82 831.27 C363.38 841.18 355.6 850.46 346.36 855.47 C341.53 857.68 337.07 859.31 331.72 859.32 C330.61 859.32 330.61 859.32 329.48 859.32 C328.71 859.32 327.95 859.32 327.16 859.31 C326.4 859.32 325.63 859.32 324.84 859.32 C321.55 859.32 318.87 859.23 315.73 858.19 C315.74 860.07 315.74 860.07 315.76 861.98 C316.12 909.48 316.12 909.48 313.73 931.19 C313.61 932.33 313.49 933.48 313.37 934.66 C308.56 980.09 295.34 1023.51 273.15 1063.53 C271.64 1066.17 271.64 1066.17 270.73 1069.19 C260.83 1069.19 250.93 1069.19 240.73 1069.19 C243.04 1065.56 245.35 1061.93 247.73 1058.19 C256.69 1043.89 264.27 1028.9 270.03 1013.02 C270.68 1011.3 271.44 1009.62 272.2 1007.95 C274.43 1002.82 275.75 997.39 277.23 992 C277.52 990.94 277.82 989.88 278.12 988.79 C280.93 978.64 283.71 968.55 285.23 958.12 C285.47 956.47 285.72 954.82 285.97 953.16 C286.1 952.34 286.22 951.51 286.35 950.65 C286.71 948.29 287.1 945.94 287.51 943.59 C291.25 921.79 292.13 899.95 292.1 877.88 C292.1 876.65 292.1 875.42 292.1 874.16 C292.09 852.56 290.77 831.29 288.26 809.84 C287.59 804.1 287.01 798.34 286.43 792.59 C285.96 788.07 285.35 783.61 284.6 779.12 C282.84 767.87 282.84 767.87 283.73 763.19 C286.16 760.12 286.16 760.12 288.73 758.19 C289.06 757.86 289.39 757.53 289.73 757.19 C291.58 756.88 291.58 756.88 293.91 756.75 C294.67 756.69 295.43 756.63 296.21 756.57 C300.19 757.55 302.39 759.89 304.73 763.19 C305.91 765.98 306.39 768.76 306.85 771.75 C307.01 772.62 307.16 773.49 307.32 774.39 C308.37 780.72 309.05 787.07 309.68 793.45 C309.81 794.67 309.81 794.67 309.93 795.91 C310.34 800.01 310.73 804.11 311.07 808.22 C311.95 818.06 313.45 825.91 319.85 833.81 C324.45 836.01 328.74 835.98 333.73 835.19 C337.6 833.77 339.83 831.69 341.93 828.16 C347.53 815.58 348.25 801.84 348.1 788.31 C348.1 787.55 348.09 786.79 348.09 786.01 C347.94 763.59 344.55 742.05 339.73 720.19 C339.51 719.17 339.29 718.16 339.06 717.11 C334.58 696.67 328.68 676.56 320.73 657.19 C320.05 655.46 319.37 653.74 318.69 652.01 C318.36 651.16 318.02 650.32 317.68 649.44 C316.99 647.71 316.32 645.98 315.64 644.25 C313.7 639.35 313.7 639.35 311.23 634.71 C309.83 632.36 308.9 630.17 307.92 627.63 C305.56 621.59 302.66 615.87 299.66 610.12 C299.09 609.03 298.52 607.94 297.93 606.81 C290.16 592.12 281.13 578.26 270.47 565.48 C268.73 563.19 268.73 563.19 268.73 561.19 C267.61 561.09 267.61 561.09 266.48 561 C262.69 559.88 261.66 558.63 259.73 555.19 C258.96 550.9 259.12 547.43 261.04 543.5 C264.33 540.67 267.83 538.9 271.66 536.91 C277.08 533.87 281.86 530.03 286.73 526.19 C287.68 525.44 288.63 524.69 289.61 523.93 C310.97 506.86 325.76 485 336.73 460.19 C337.25 459.04 337.78 457.88 338.32 456.7 C339.98 452.55 341.17 448.39 342.29 444.06 C342.5 443.3 342.71 442.53 342.92 441.74 C349.45 416.86 348.33 390.9 341.73 366.19 C341.41 364.98 341.41 364.98 341.08 363.76 C335.78 344.69 327.22 321.89 312.71 308.09 C309.47 304.99 306.61 301.62 303.73 298.19 C303.28 297.67 302.84 297.15 302.38 296.61 C293.49 286.17 285.76 275.15 278.32 263.62 C277.24 261.97 276.13 260.33 275.01 258.71 C274.46 257.92 273.92 257.13 273.36 256.32 C272.87 255.62 272.38 254.93 271.88 254.21 C269.81 250.57 269.98 248.3 270.73 244.19 C272.51 241.18 274.55 238.78 277.73 237.19 C282.4 236.53 285.76 236.64 289.91 239 C293.14 242.14 294.93 246.06 296.97 250.02 C315.46 283.31 346.59 310.31 379.73 328.19 C380.56 328.65 381.4 329.11 382.26 329.58 C396.39 337.02 411.06 340.67 426.64 343.71 C428.73 344.19 428.73 344.19 430.73 345.19 C457.63 347.2 482.05 343.39 503.54 326.31 C507.43 322.78 510.11 318.72 512.73 314.19 C513.29 313.29 513.85 312.39 514.43 311.46 C520.34 300.76 520.7 288.3 517.84 276.52 C516.68 273.55 515.37 270.92 513.73 268.19 C512.98 266.91 512.98 266.91 512.22 265.6 C500.02 246.51 477.96 236.5 457.73 228.19 C456.87 227.84 456.02 227.48 455.14 227.12 C444.98 223 434.79 219.51 424.23 216.61 C402.85 210.67 381.97 203.26 361.73 194.19 C360.78 193.76 359.83 193.34 358.85 192.9 C346.82 187.48 335.36 181.37 324.02 174.61 C316.22 169.99 308.28 165.68 300.23 161.5 C299.1 160.91 297.97 160.32 296.81 159.72 C282.49 152.02 282.49 152.02 266.73 150.19 C266.13 150.68 265.53 151.18 264.91 151.69 C262.25 153.51 260.06 153.86 256.85 153.71 C252.48 152.63 249.78 149.33 246.73 146.19 C244.79 144.23 242.85 142.27 240.91 140.31 C240.4 139.79 239.88 139.27 239.35 138.73 C225.42 124.8 208.7 113.98 191.65 104.29 C188.83 102.67 186.07 100.99 183.29 99.31 C179.02 96.82 174.77 94.87 170.15 93.15 C167.62 92.14 165.26 90.95 162.85 89.69 C158.26 87.33 153.6 85.7 148.68 84.18 C145.73 83.19 145.73 83.19 142.4 81.75 C138.36 80.03 134.29 78.67 130.1 77.38 C129.27 77.12 128.44 76.86 127.59 76.6 C125.84 76.06 124.09 75.52 122.34 74.99 C120.65 74.47 118.97 73.95 117.28 73.42 C102.42 68.81 87.32 65.67 72.04 62.81 C69.34 62.3 66.64 61.78 63.93 61.25 C59.55 60.42 55.15 59.77 50.73 59.19 C49.73 59.05 48.74 58.92 47.72 58.78 C10.19 53.89 -32.91 51.83 -70.1 59.75 C-72.65 60.26 -75.18 60.55 -77.77 60.75 C-81.15 60.99 -81.15 60.99 -84.27 62.19 C-85.94 62.49 -87.6 62.75 -89.27 63 C-136.84 70.79 -187.62 90.53 -222.27 125.19 C-223.26 125.19 -224.25 125.19 -225.27 125.19 C-225.27 125.85 -225.27 126.51 -225.27 127.19 C-232.53 127.8 -232.53 127.8 -236.21 124.75 C-236.89 123.9 -237.57 123.06 -238.27 122.19 C-238.6 121.86 -238.93 121.53 -239.27 121.19 C-239.4 119.57 -239.45 117.94 -239.46 116.31 C-239.48 115.43 -239.49 114.54 -239.5 113.63 C-239.27 111.19 -239.27 111.19 -237.27 108.19 C-238.28 108.5 -239.29 108.82 -240.33 109.14 C-249.54 111.9 -258.71 113.94 -268.21 115.44 C-269.24 115.6 -270.27 115.76 -271.33 115.93 C-281.54 117.48 -291.62 118.34 -301.95 118.32 C-302.93 118.32 -303.9 118.32 -304.91 118.32 C-306.95 118.32 -309 118.32 -311.04 118.32 C-314.13 118.31 -317.23 118.32 -320.32 118.32 C-322.32 118.32 -324.32 118.32 -326.33 118.32 C-327.23 118.32 -328.14 118.32 -329.07 118.33 C-333.97 118.31 -338.81 118.1 -343.69 117.69 C-349.98 117.17 -356.23 117.01 -362.54 116.98 C-363.66 116.98 -364.77 116.97 -365.93 116.97 C-368.27 116.96 -370.62 116.95 -372.96 116.95 C-376.5 116.94 -380.04 116.91 -383.57 116.88 C-396.15 116.82 -408.01 117.31 -420.27 120.19 C-421.24 120.41 -422.2 120.63 -423.19 120.85 C-425.55 121.42 -427.88 122.04 -430.21 122.69 C-431 122.9 -431.8 123.11 -432.61 123.33 C-437.59 124.69 -442.55 126.12 -447.46 127.71 C-449.27 128.19 -449.27 128.19 -452.27 128.19 C-452.27 128.85 -452.27 129.51 -452.27 130.19 C-452.87 130.4 -453.46 130.6 -454.07 130.82 C-468.24 136.08 -482.18 145.46 -489.27 159.19 C-492.8 168.16 -492.34 177.7 -488.66 186.56 C-480.88 201.34 -467.12 208.44 -451.77 213.38 C-440.63 216.82 -429.98 217.51 -418.4 217.45 C-415.98 217.44 -413.55 217.45 -411.12 217.46 C-373.39 217.5 -337.2 203.36 -305.96 182.88 C-305.05 182.28 -305.05 182.28 -304.13 181.67 C-299.25 178.37 -295.23 174.54 -291.59 169.94 C-289.26 167.17 -288.56 166.39 -285.1 165.84 C-281.4 165.62 -278.48 165.45 -275.25 167.43 C-272.37 170.36 -270.79 173.17 -270.71 177.31 C-271.85 183.23 -276.2 187.28 -280.11 191.61 C-283.39 195.25 -286.31 199.11 -289.21 203.06 C-294.62 210.37 -300.23 217.48 -305.95 224.54 C-307.81 226.86 -309.67 229.18 -311.52 231.5 C-313.4 233.84 -315.27 236.19 -317.15 238.53 C-321.43 243.85 -325.65 249.22 -329.85 254.59 C-332.9 258.47 -335.99 262.3 -339.12 266.11 C-345.81 274.26 -352.17 282.59 -358.27 291.19 C-358.73 291.84 -359.2 292.49 -359.67 293.16 C-366.33 302.57 -372.57 312.17 -378.27 322.19 C-378.65 322.84 -379.02 323.49 -379.41 324.16 C-392.76 347.6 -401.45 373.69 -401.46 400.81 C-401.47 401.92 -401.49 403.04 -401.5 404.18 C-401.52 414.51 -400.26 424.18 -396.84 433.94 C-396.62 434.57 -396.4 435.21 -396.17 435.87 C-395.04 439.12 -393.84 442.35 -392.59 445.56 C-391.6 448.29 -390.95 450.59 -390.41 453.4 C-389.4 458.05 -387.78 462.11 -385.71 466.38 C-385.36 467.1 -385.01 467.83 -384.65 468.59 C-378.95 480.18 -371.75 490.44 -363.27 500.19 C-362.55 501.02 -361.83 501.85 -361.09 502.7 C-358.86 505.23 -356.58 507.72 -354.27 510.19 C-353.1 511.48 -353.1 511.48 -351.89 512.8 C-341.26 524.02 -328.31 532.64 -315.07 540.5 C-306.71 545.54 -306.71 545.54 -304.27 549.19 C-303.8 553.96 -303.8 556.25 -305.96 560.56 C-309.4 564.46 -311.72 565.08 -316.84 565.44 C-320.11 565.2 -321.48 564.68 -324.27 563.19 C-328.36 562.62 -331.3 563.95 -335.08 565.39 C-359.82 574.36 -388.61 572.39 -412.42 561.62 C-427.96 553.81 -444.43 543.95 -454.27 529.19 C-457.74 527.41 -460.42 526.65 -464.27 527.19 C-467.08 528.76 -469.59 530.69 -472.15 532.62 C-482.51 540.19 -493.3 546.66 -504.59 552.75 C-505.23 553.1 -505.87 553.44 -506.53 553.8 C-511.03 556.19 -511.03 556.19 -513.27 556.19 C-505.06 575.18 -494.56 593.28 -481.27 609.19 C-480.83 609.73 -480.38 610.26 -479.93 610.82 C-468.38 624.78 -456.52 637.92 -442.27 649.19 C-441.27 649.99 -440.27 650.8 -439.24 651.63 C-421.12 666.07 -400.01 678.15 -378.27 686.19 C-377.31 686.55 -376.35 686.92 -375.36 687.29 C-366.75 690.53 -366.75 690.53 -357.8 692.57 C-353.67 693.24 -350.74 693.9 -347.15 696.12 C-344.39 700.64 -344.38 705.03 -345.27 710.19 C-345.74 710.94 -346.21 711.69 -346.7 712.47 C-348.43 715.46 -349.19 718.09 -349.99 721.46 C-350.28 722.67 -350.57 723.88 -350.87 725.13 C-351.17 726.4 -351.47 727.68 -351.77 729 C-352.09 730.32 -352.4 731.64 -352.71 732.97 C-357.22 752.21 -360.32 771.38 -361.4 791.12 C-361.44 791.88 -361.48 792.63 -361.52 793.4 C-363.54 831.35 -362.65 869.3 -358.79 907.1 C-358.71 907.83 -358.64 908.57 -358.56 909.33 C-358.36 911.27 -358.36 911.27 -357.27 913.19 C-357.02 914.77 -356.81 916.37 -356.62 917.96 C-356.51 918.94 -356.39 919.92 -356.27 920.93 C-356.15 921.99 -356.03 923.04 -355.9 924.12 C-354.01 939.68 -351.87 954.92 -347.82 970.07 C-347.24 972.33 -346.69 974.59 -346.15 976.86 C-340.21 1002.25 -340.21 1002.25 -330.27 1026.25 C-329.04 1028.59 -327.97 1030.92 -326.94 1033.36 C-325.05 1037.82 -322.84 1042.09 -320.59 1046.38 C-320.15 1047.21 -319.71 1048.04 -319.27 1048.89 C-316.07 1054.9 -312.58 1060.55 -308.67 1066.13 C-307.27 1068.19 -307.27 1068.19 -307.27 1069.19 C-316.51 1069.19 -325.75 1069.19 -335.27 1069.19 C-338.84 1062.06 -338.84 1062.06 -340.03 1059.66 C-341.68 1056.36 -343.33 1053.08 -345.05 1049.82 C-389.14 965.25 -396.63 843.34 -379.27 748.19 C-379.08 747.17 -378.9 746.16 -378.7 745.11 C-378.07 741.76 -377.43 738.41 -376.77 735.06 C-376.57 734.03 -376.37 733 -376.16 731.93 C-374.87 725.56 -373.26 719.38 -371.27 713.19 C-373.13 712.57 -373.13 712.57 -375.02 711.94 C-376.27 711.52 -376.27 711.52 -377.55 711.09 C-379.31 710.51 -381.07 709.95 -382.84 709.41 C-409.74 701.07 -434.71 686.12 -456.27 668.19 C-458.17 666.65 -460.06 665.1 -461.96 663.56 C-463.73 662.11 -465.5 660.65 -467.27 659.19 C-467.95 658.64 -468.62 658.09 -469.31 657.53 C-472.83 654.62 -475.84 651.55 -478.72 648 C-480.78 645.6 -483.03 643.42 -485.27 641.19 C-492.26 633.9 -498.52 626.5 -504.27 618.19 C-504.84 617.39 -505.42 616.59 -506 615.77 C-516.76 600.68 -526.2 584.88 -534.27 568.19 C-535.51 568.6 -536.75 569.01 -538.02 569.44 C-539.26 569.84 -539.26 569.84 -540.53 570.25 C-542.38 570.89 -544.23 571.56 -546.05 572.28 C-553.73 575.17 -561.08 576.32 -569.27 575.19 C-574.79 572.6 -577.17 568.92 -579.32 563.36 C-579.69 562.43 -580.06 561.49 -580.43 560.52 C-581 559.03 -581 559.03 -581.59 557.5 C-581.98 556.47 -582.38 555.43 -582.79 554.37 C-585.84 546.44 -588.77 538.48 -591.51 530.44 C-592.06 528.82 -592.61 527.2 -593.17 525.58 C-594.13 522.81 -595.08 520.03 -596.02 517.25 C-596.32 516.4 -596.61 515.55 -596.91 514.67 C-603.28 495.75 -603.28 495.75 -600.15 487.06 C-597.58 483.12 -594.53 480.32 -590.27 478.19 C-588.27 478.15 -586.27 478.14 -584.27 478.19 C-584.83 476.3 -584.83 476.3 -585.4 474.38 C-587.84 462.82 -582.42 451.76 -576.27 442.19 C-569.6 433.75 -561.27 428.01 -551.27 424.19 C-551.48 423.59 -551.68 423 -551.89 422.39 C-555.96 409.87 -556.19 399.31 -550.84 387.19 C-545.47 377.05 -536.74 370.5 -526.27 366.19 C-526.7 365.11 -527.12 364.03 -527.56 362.92 C-531.94 351.73 -536.17 340.48 -540.27 329.19 C-540.63 328.2 -540.99 327.22 -541.36 326.2 C-545.26 315.48 -549.14 304.75 -552.77 293.94 C-553.14 292.86 -553.14 292.86 -553.51 291.76 C-556.01 284.22 -558.11 276.52 -554.9 268.94 C-549.04 262.8 -540.42 260.03 -532.27 258.19 C-531.28 258.19 -530.29 258.19 -529.27 258.19 C-529.43 257.32 -529.43 257.32 -529.6 256.43 C-530.2 252.52 -530.42 249.72 -529.34 245.88 C-524.19 239.17 -514.02 237.31 -506.27 234.94 C-505.14 234.57 -504 234.21 -502.83 233.84 C-489.39 229.69 -489.39 229.69 -482.52 232.19 C-479.35 235 -477.91 238.33 -476.27 242.19 C-475.17 242.1 -475.17 242.1 -474.04 242.01 C-465.99 241.64 -465.99 241.64 -462.15 244.56 C-459.42 248.38 -458.72 250.46 -459.27 255.19 C-461.77 258.06 -461.77 258.06 -464.27 260.19 C-463.89 261.77 -463.49 263.36 -463.09 264.94 C-462.87 265.82 -462.65 266.7 -462.42 267.61 C-461.07 271.84 -459.36 275.85 -457.63 279.94 C-455.41 285.25 -453.38 290.62 -451.34 296 C-448.64 303.05 -445.94 310.08 -443.09 317.06 C-440.58 323.28 -438.36 329.57 -436.17 335.9 C-433.51 343.59 -430.72 351.24 -427.9 358.88 C-427.46 360.08 -427.02 361.28 -426.56 362.51 C-426.15 363.63 -425.74 364.74 -425.31 365.89 C-424.94 366.89 -424.57 367.88 -424.19 368.91 C-423.47 371.12 -423.47 371.12 -422.27 372.19 C-422.11 371.58 -421.96 370.97 -421.79 370.34 C-411.42 331.37 -392.92 298.3 -368.61 266.27 C-366.88 263.99 -365.17 261.69 -363.47 259.39 C-357.95 251.9 -352.29 244.65 -346.11 237.7 C-343.73 235.01 -341.65 232.53 -340.27 229.19 C-339.61 229.19 -338.95 229.19 -338.27 229.19 C-338.27 228.53 -338.27 227.87 -338.27 227.19 C-339.85 227.77 -339.85 227.77 -341.46 228.36 C-350.95 231.8 -360.41 235.02 -370.27 237.19 C-371.09 237.37 -371.9 237.55 -372.73 237.74 C-398.66 243.36 -429.6 244.74 -455.27 237.19 C-456.38 236.87 -456.38 236.87 -457.51 236.55 C-477.93 230.59 -496.39 219.52 -507.6 201 C-515.68 186.25 -516.89 171.59 -512.57 155.57 C-506.44 136.28 -490.32 122.89 -473.27 113.19 C-469.93 111.54 -466.52 110.07 -463.09 108.62 C-462.15 108.23 -461.22 107.84 -460.26 107.43 C-425 92.77 -386.52 90.4 -348.84 93.19 C-306.68 96.14 -268.17 93.51 -228.04 79.29 C-225.48 78.38 -222.91 77.48 -220.34 76.58 C-212.21 73.73 -204.13 70.78 -196.12 67.62 C-187.36 64.17 -178.51 61.08 -169.59 58.12 C-168.81 57.87 -168.03 57.61 -167.22 57.34 C-154.36 53.08 -141.47 49.28 -128.27 46.19 C-126.99 45.88 -125.72 45.58 -124.4 45.27 C-115.7 43.21 -106.99 41.18 -98.27 39.19 C-98.91 38.57 -99.55 37.95 -100.22 37.32 C-103.38 34.05 -104.03 30.66 -104.27 26.19 C-102.81 20.94 -100.83 18.15 -96.27 15.19 C-90.21 13.16 -84.15 13.66 -78.3 16.16 C-73.42 18.64 -68.79 21.34 -65.29 25.61 C-62.23 29.21 -59.69 31.89 -54.81 32.49 C-48.85 32.6 -42.95 32.03 -37.03 31.43 C-33.28 31.1 -29.6 31.09 -25.84 31.12 C-24.74 31.13 -23.65 31.14 -22.53 31.15 C-21.41 31.17 -21.41 31.17 -20.27 31.19 C-20.56 30.58 -20.85 29.98 -21.15 29.35 C-24.21 22.44 -25.78 16.34 -23.61 8.92 C-21.83 4.75 -19.61 1.84 -15.39 -0.18 C-10.25 -1.71 -5.07 -1.81 0 0 Z M-509.27 408.19 C-511.25 409.18 -513.23 410.17 -515.27 411.19 C-515.6 415.29 -515.6 415.29 -514.21 419.06 C-511.21 420.81 -508.67 420.5 -505.27 420.19 C-504.61 419.53 -503.95 418.87 -503.27 418.19 C-503.38 414.43 -504.26 413.2 -506.84 410.38 C-507.64 409.65 -508.44 408.93 -509.27 408.19 Z M-503.27 436.19 C-502.2 439.1 -501.5 440.97 -499.27 443.19 C-498.94 440.22 -498.61 437.25 -498.27 434.19 C-500.6 434 -500.6 434 -503.27 436.19 Z M-409.46 502.94 C-416.85 510.62 -419.01 517.89 -421.27 528.19 C-401.57 542.64 -378.69 549.85 -354.27 546.19 C-353.28 545.53 -352.29 544.87 -351.27 544.19 C-352.77 542.83 -354.27 541.48 -355.77 540.12 C-356.69 539.29 -357.61 538.46 -358.56 537.61 C-360.75 535.66 -362.97 533.76 -365.21 531.88 C-376.95 521.6 -386.89 508.84 -395.21 495.7 C-395.56 495.2 -395.91 494.7 -396.27 494.19 C-401.15 494.19 -406.28 499.88 -409.46 502.94 Z " fill="#030303" transform="translate(653.2734375,184.8125)"/>
+                <path d="M0 0 C1.13 -0.02 2.25 -0.04 3.41 -0.06 C14.98 -0.12 25.57 1.51 34.56 9.25 C37.91 12.84 38.81 15.46 39 20.25 C38.73 26.09 37.18 29.55 33.12 33.81 C27.34 38.3 19.72 41.04 12.56 42.25 C12.13 53.95 14.1 63.18 22.27 72.11 C28.22 77.52 34.21 79.8 42.26 79.54 C45.31 79.15 47.21 78.23 49.56 76.25 C51.89 73.39 51.89 73.39 51.44 69.94 C50.49 65.93 48.84 63.63 46.56 60.25 C46 57.69 46 57.69 46.56 55.25 C49 52.5 49 52.5 51.56 50.25 C51.89 49.92 52.22 49.59 52.56 49.25 C57.85 48.79 61.51 49.02 66.02 51.91 C70.32 55.66 72.37 61.08 72.87 66.66 C73.31 76.91 71.9 84.04 64.99 92.08 C63.28 93.72 61.56 94.97 59.56 96.25 C58.81 96.73 58.05 97.22 57.27 97.72 C48.18 102.67 38.15 102.55 28.19 100.59 C15.99 96.94 7.58 89.89 -0.44 80.25 C-1.1 79.59 -1.76 78.93 -2.44 78.25 C-3.09 78.99 -3.09 78.99 -3.77 79.75 C-13.85 90.56 -25.85 96.09 -40.57 96.6 C-52.16 96.74 -57.73 94.4 -66.24 86.5 C-71.95 80.65 -73.47 74.91 -73.88 66.88 C-73.69 58.87 -70.32 52.76 -64.75 47.12 C-60.86 44 -57.65 43.36 -52.71 43.77 C-49.18 44.51 -47.59 45.31 -45.44 48.25 C-44.72 51.4 -44.72 54.1 -45.44 57.25 C-47.08 59.27 -48.75 61.27 -50.44 63.25 C-51.07 66.21 -50.84 68.17 -50.44 71.25 C-49.35 73.07 -49.35 73.07 -47.44 74.25 C-39.46 75.69 -33.13 74.47 -26.52 69.88 C-18.7 63.74 -13.25 55.79 -10.44 46.25 C-10.18 42.92 -10.18 42.92 -10.44 40.25 C-11.07 40.04 -11.7 39.83 -12.34 39.62 C-20 36.87 -25.87 33.1 -30.44 26.25 C-31.25 20.98 -31.65 15.6 -29.15 10.76 C-21.25 1.22 -11.69 0.05 0 0 Z " fill="#050505" transform="translate(609.4375,479.75)"/>
+                <path d="M0 0 C1.62 1.16 3.2 2.37 4.75 3.62 C5.42 4.17 6.1 4.72 6.79 5.28 C12.27 10.23 16.17 16.29 17.16 23.69 C17.45 33.76 14.29 39.93 7.46 47.2 C2.73 51.44 -2.45 54.11 -8.25 56.62 C-9.72 57.28 -9.72 57.28 -11.21 57.94 C-29.12 64.42 -51.55 62.11 -68.96 55.17 C-78.85 50.53 -86.76 43.8 -91.12 33.69 C-93.43 26.63 -92.88 20.44 -89.56 13.82 C-82.84 2.58 -72.55 -3.16 -60.2 -6.65 C-40.96 -11.39 -17.31 -10.36 0 0 Z " fill="#FDA6A7" transform="translate(890.25,517.375)"/>
+                <path d="M0 0 C7.42 4 10.97 10.17 13.81 17.94 C14.15 20.73 14.34 23.21 14.31 26 C14.31 26.73 14.31 27.47 14.3 28.22 C14.07 36.04 12.42 44.96 7.02 50.91 C4.77 52.97 2.51 54.62 -0.05 56.29 C-0.99 56.91 -1.93 57.53 -2.9 58.17 C-3.9 58.81 -4.91 59.46 -5.94 60.12 C-6.97 60.79 -8 61.46 -9.07 62.15 C-16.65 67.03 -24.31 71.64 -32.26 75.9 C-34.3 77 -36.32 78.13 -38.35 79.27 C-47.41 84.3 -56.46 88.07 -66.31 91.28 C-68.19 91.94 -70.02 92.75 -71.84 93.56 C-74.95 94.84 -77.3 95.4 -80.62 95.62 C-81.49 95.69 -82.35 95.76 -83.25 95.82 C-84.21 95.88 -84.21 95.88 -85.19 95.94 C-85.57 94.83 -85.96 93.72 -86.36 92.57 C-89.63 83.13 -89.63 83.13 -93.25 73.81 C-95.18 69.12 -96.75 64.31 -98.32 59.49 C-99.82 54.91 -101.54 50.49 -103.49 46.09 C-104.29 43.61 -104.31 41.53 -104.19 38.94 C-101.44 37.74 -98.69 36.55 -95.94 35.38 C-94.77 34.86 -94.77 34.86 -93.58 34.34 C-92.83 34.02 -92.07 33.7 -91.3 33.37 C-90.26 32.92 -90.26 32.92 -89.2 32.47 C-86.21 31.68 -84.17 32.53 -81.39 33.69 C-72.5 37.37 -60.34 37.65 -51.39 33.97 C-50.66 33.63 -49.94 33.29 -49.19 32.94 C-48.25 32.54 -47.3 32.13 -46.33 31.72 C-33.28 25.76 -26.31 18.3 -21.19 4.94 C-20.68 3.56 -20.68 3.56 -20.16 2.16 C-19.19 -0.06 -19.19 -0.06 -17.12 -1.94 C-11.14 -4.23 -5.7 -2.53 0 0 Z " fill="#6D6D6D" transform="translate(175.1875,646.0625)"/>
+                <path d="M0 0 C1.75 0.81 1.75 0.81 3.54 1.64 C13.14 6.45 21.31 12.53 25 23 C26.2 30.21 25.31 36.35 21.66 42.69 C13.16 54.53 -1.06 60.45 -15 63 C-19.26 63.41 -23.47 63.48 -27.75 63.44 C-28.88 63.43 -30.02 63.42 -31.19 63.41 C-47.69 63.09 -63.76 58.98 -76.02 47.26 C-80.74 41.88 -84.29 36.1 -84.56 28.81 C-83.81 18.88 -79.3 12.69 -72 6 C-69.12 4.01 -66.17 2.47 -63 1 C-61.57 0.25 -61.57 0.25 -60.12 -0.52 C-42.95 -8.66 -16.88 -8.11 0 0 Z " fill="#FDA6A7" transform="translate(403,483)"/>
+                <path d="M0 0 C3.38 7.62 6.47 15.15 9.02 23.09 C10.35 27.02 11.96 30.8 13.59 34.62 C19.56 48.92 25.28 63.51 30.06 78.25 C31.68 83.21 33.62 87.97 35.66 92.77 C40.03 103.3 43.74 114.08 47.46 124.85 C49.03 129.34 50.67 133.76 52.56 138.12 C54.75 143.21 56.56 148.38 58.31 153.62 C58.58 154.42 58.85 155.22 59.12 156.04 C61 161.74 61 161.74 61 164 C41.14 171.45 41.14 171.45 32 174 C28.59 166.78 25.66 159.52 23 152 C21.84 148.79 20.67 145.58 19.5 142.38 C19.22 141.59 18.93 140.8 18.64 139.99 C18.35 139.22 18.07 138.44 17.78 137.65 C17.53 136.97 17.29 136.29 17.03 135.59 C16.11 133.28 15.12 131.04 14.09 128.78 C12.06 124.23 10.39 119.62 8.79 114.91 C5.15 104.35 1.31 93.86 -2.57 83.39 C-3.7 80.34 -4.82 77.3 -5.95 74.25 C-6.68 72.28 -7.41 70.31 -8.14 68.34 C-8.63 67 -8.63 67 -9.13 65.63 C-11.06 60.45 -13.05 55.31 -15.13 50.19 C-16.35 47.11 -17.46 44 -18.56 40.88 C-20.49 35.42 -20.49 35.42 -22.5 30 C-22.83 29.11 -22.83 29.11 -23.17 28.2 C-23.88 26.31 -24.6 24.43 -25.33 22.55 C-25.8 21.28 -26.28 20.02 -26.75 18.75 C-27.2 17.57 -27.65 16.39 -28.11 15.17 C-29.38 10.66 -29.38 10.66 -28 8 C-24.99 6.78 -22.12 5.89 -19 5 C-17.65 4.57 -16.3 4.14 -14.95 3.7 C-13.51 3.24 -12.07 2.78 -10.62 2.31 C-9.92 2.09 -9.22 1.86 -8.5 1.63 C-5.55 0.7 -3.11 0 0 0 Z " fill="#818181" transform="translate(169,443)"/>
+                <path d="M0 0 C8.01 4.81 14.83 11.27 17.41 20.45 C18.91 30.33 17.19 38.28 11.41 46.45 C4.33 54.26 -2.6 57.91 -13.1 58.72 C-23.08 58.99 -29.57 57.94 -37.09 51.21 C-44.11 43.97 -46.61 37.98 -47.09 28.01 C-46.83 19.07 -43.45 13.17 -37.52 6.64 C-27.26 -2.93 -12.95 -6.01 0 0 Z " fill="#050504" transform="translate(791.5859375,443.55078125)"/>
+                <path d="M0 0 C6.62 4.63 12.44 10.84 14 19 C15.37 29.06 12.55 36.8 7 45 C1.56 50.72 -5.33 54.99 -13.34 55.4 C-14.87 55.41 -16.41 55.4 -17.94 55.38 C-18.7 55.39 -19.46 55.4 -20.24 55.41 C-29.8 55.36 -35.94 52.01 -42.79 45.43 C-48.61 39.03 -49.67 32.53 -49.61 24.03 C-49.18 15.28 -45.43 8.99 -39.19 3.06 C-28.03 -5.64 -12.48 -7.59 0 0 Z " fill="#040404" transform="translate(478,429)"/>
+                <path d="M0 0 C2.83 5.98 5.04 11.99 7.08 18.28 C8.71 23.26 10.63 28.04 12.69 32.86 C15.04 38.48 17.11 44.21 19.23 49.93 C19.99 51.97 20.76 54.01 21.54 56.05 C24.03 62.6 26.41 69.15 28.56 75.81 C30.32 81.18 32.39 86.22 34.81 91.31 C36.49 95.11 37.71 99.01 38.91 102.98 C39.99 105.98 41.38 108.71 42.83 111.55 C45.38 116.9 47.42 122.48 49.56 128 C50.05 129.24 50.53 130.49 51.02 131.73 C52.35 135.15 53.68 138.58 55 142 C55.49 143.25 55.49 143.25 56 144.52 C57.7 148.91 58.46 152.27 58 157 C57.34 158.32 56.68 159.64 56 161 C49.4 159.02 42.8 157.04 36 155 C34.91 149.53 34.91 149.53 35.94 145.88 C38.4 134.55 39.05 120.23 33 110 C29.08 104.62 24.78 100.32 19 97 C19.99 96.34 20.98 95.68 22 95 C22.25 92.42 22.25 92.42 22 90 C20.35 89.67 18.7 89.34 17 89 C16.34 90.98 15.68 92.96 15 95 C11.7 94.34 8.4 93.68 5 93 C5.16 92.26 5.33 91.51 5.5 90.75 C6.2 85.47 6.11 80.32 6 75 C6 73.84 6 73.84 5.99 72.66 C6.1 57.74 6.1 57.74 -1 45 C-1.51 44.53 -2.02 44.05 -2.54 43.56 C-5.76 40.11 -7.22 35.31 -9 31 C-9.4 30.06 -9.8 29.11 -10.21 28.14 C-13.35 19.92 -13.43 12.68 -13 4 C-11.21 3.33 -9.42 2.66 -7.62 2 C-6.63 1.63 -5.63 1.26 -4.6 0.88 C-2 0 -2 0 0 0 Z " fill="#4D4D4D" transform="translate(161,541)"/>
+                <path d="M0 0 C3.09 7.49 6.06 14.98 8.56 22.69 C10.36 28.2 12.4 33.51 14.68 38.84 C17.06 44.53 19.17 50.33 21.3 56.12 C21.95 57.86 22.61 59.59 23.27 61.32 C23.63 62.29 24 63.26 24.38 64.25 C24.69 65.08 25.01 65.91 25.34 66.77 C26 69 26 69 26 73 C24.59 73.65 23.17 74.29 21.75 74.94 C20.96 75.3 20.17 75.66 19.36 76.03 C17.24 76.9 15.23 77.51 13 78 C12.67 77.08 12.35 76.16 12.01 75.22 C9.08 67 6.14 58.8 2.86 50.71 C0.34 44.5 -1.94 38.29 -4 31.91 C-5.41 27.8 -7.13 23.83 -8.83 19.83 C-10.96 14.67 -12.69 9.43 -14 4 C-12.23 3.33 -10.46 2.66 -8.69 2 C-7.7 1.63 -6.72 1.26 -5.7 0.88 C-3 0 -3 0 0 0 Z " fill="#6D6D6D" transform="translate(130,457)"/>
+                <path d="M0 0 C5.32 -0.34 9.67 1.13 14 4.25 C16.75 7.19 17.41 9.18 17.38 13.18 C17.13 19.57 14.93 22.51 10.44 26.87 C3.72 32.5 -3.9 33.85 -12.51 33.61 C-16.13 33.08 -18.31 31.66 -21 29.25 C-23.72 25.17 -23.74 22.03 -23 17.25 C-20.36 10.58 -14.59 4.25 -7.99 1.37 C-5.34 0.62 -2.73 0.34 0 0 Z " fill="#F8F8F8" transform="translate(118,629.75390625)"/>
+                <path d="M0 0 C0.67 1.6 1.34 3.21 2 4.81 C2.37 5.71 2.74 6.6 3.12 7.52 C4 10 4 10 4 13 C3.26 13.24 2.53 13.48 1.77 13.73 C-5.5 16.23 -11.4 18.5 -15.29 25.59 C-16.92 31.12 -16.27 37.28 -16 43 C-17.86 42.79 -17.86 42.79 -20 42 C-24.77 34.55 -25.3 24.53 -24 16 C-18.98 6.99 -10.68 -0.31 0 0 Z " fill="#818080" transform="translate(139,565)"/>
+                <path d="M0 0 C2.64 7.08 2.64 7.08 2 11 C-0.34 12.77 -0.34 12.77 -3.5 14.38 C-9.73 17.75 -15.4 21.39 -19.59 27.21 C-20.06 27.8 -20.52 28.39 -21 29 C-21.66 29 -22.32 29 -23 29 C-24.03 26.42 -25.05 23.84 -26.06 21.25 C-26.36 20.52 -26.65 19.79 -26.96 19.04 C-27.23 18.33 -27.5 17.62 -27.79 16.89 C-28.04 16.24 -28.3 15.59 -28.56 14.92 C-29.1 12.57 -28.9 11.23 -28 9 C-25.38 7.88 -25.38 7.88 -22 7 C-17.03 5.62 -12.46 4.04 -7.8 1.83 C-5.06 0.57 -3.04 0 0 0 Z " fill="#7A7A7A" transform="translate(248,654)"/>
+                <path d="M0 0 C0.33 1.65 0.66 3.3 1 5 C-21.68 14.6 -21.68 14.6 -28 16 C-28.33 14.02 -28.66 12.04 -29 10 C-22.38 7.1 -15.72 4.47 -8.88 2.19 C-8.22 1.97 -7.57 1.75 -6.9 1.52 C-2.26 0 -2.26 0 0 0 Z " fill="#7C7C7C" transform="translate(243,641)"/>
+                <path d="M0 0 C0 1.32 0 2.64 0 4 C-3.7 5.49 -7.41 6.96 -11.12 8.44 C-12.17 8.86 -13.22 9.28 -14.3 9.71 C-15.32 10.12 -16.33 10.52 -17.38 10.93 C-18.31 11.31 -19.25 11.68 -20.21 12.06 C-23.13 13.04 -25.95 13.57 -29 14 C-29.33 12.02 -29.66 10.04 -30 8 C-29.31 7.76 -28.63 7.53 -27.92 7.28 C-24.82 6.21 -21.72 5.14 -18.62 4.06 C-17.54 3.69 -16.46 3.32 -15.35 2.93 C-14.32 2.57 -13.29 2.22 -12.23 1.85 C-11.27 1.52 -10.32 1.19 -9.34 0.85 C-5.47 -0.55 -4.13 -0.98 0 0 Z " fill="#818180" transform="translate(239,629)"/>
+                <path d="M0 0 C0.33 1.65 0.66 3.3 1 5 C-2.79 6.43 -6.58 7.85 -10.37 9.27 C-11.66 9.76 -12.95 10.24 -14.24 10.73 C-16.09 11.43 -17.95 12.12 -19.8 12.81 C-20.92 13.23 -22.03 13.65 -23.18 14.08 C-26 15 -26 15 -29 15 C-29.33 13.02 -29.66 11.04 -30 9 C-28.87 8.6 -27.73 8.2 -26.56 7.79 C-25.04 7.26 -23.52 6.72 -22 6.19 C-21.26 5.93 -20.51 5.67 -19.75 5.4 C-16.02 4.08 -12.31 2.74 -8.62 1.31 C-5.4 0.14 -3.37 -0.32 0 0 Z " fill="#7D7C7C" transform="translate(234,615)"/>
+                <path d="M0 0 C0 0.99 0 1.98 0 3 C-7.92 5.64 -15.84 8.28 -24 11 C-23.67 9.35 -23.34 7.7 -23 6 C-19.54 5 -16.08 4 -12.62 3 C-11.64 2.71 -10.66 2.43 -9.64 2.13 C-8.7 1.86 -7.76 1.59 -6.79 1.31 C-5.92 1.06 -5.05 0.81 -4.15 0.55 C-2 0 -2 0 0 0 Z " fill="#4B4B4A" transform="translate(163,430)"/>
+                <path d="M0 0 C0 1.32 0 2.64 0 4 C-1.43 4.53 -2.87 5.05 -4.31 5.56 C-5.51 6 -5.51 6 -6.74 6.44 C-9 7 -9 7 -12 6 C-12 4.68 -12 3.36 -12 2 C-4.71 -1.57 -4.71 -1.57 0 0 Z " fill="#757574" transform="translate(239,629)"/>
+                <path d="M0 0 C0 0.99 0 1.98 0 3 C-4.95 4.49 -4.95 4.49 -10 6 C-9.67 4.35 -9.34 2.7 -9 1 C-5.93 0.09 -3.2 -0.09 0 0 Z " fill="#565656" transform="translate(149,435)"/>
+                <path d="M0 0 C-0.66 3.63 -1.32 7.26 -2 11 C-2.33 11 -2.66 11 -3 11 C-3.33 8.03 -3.66 5.06 -4 2 C-6.31 2.33 -8.62 2.66 -11 3 C-6.83 0.22 -5.15 0 0 0 Z " fill="#B6B6B6" transform="translate(416,293)"/>
+                <path d="M0 0 C0.66 0.33 1.32 0.66 2 1 C-6.26 7.7 -6.26 7.7 -11 8 C-7.72 4.32 -4.37 2.19 0 0 Z " fill="#CDCCCD" transform="translate(470,280)"/>
+                <path d="M0 0 C0.33 0 0.66 0 1 0 C1.33 4.29 1.66 8.58 2 13 C0.68 12.67 -0.64 12.34 -2 12 C-1.34 8.04 -0.68 4.08 0 0 Z " fill="#777776" transform="translate(121,595)"/>
+                <path d="M0 0 C2.06 0.44 2.06 0.44 4 1 C2.86 1.65 2.86 1.65 1.69 2.31 C-2.17 4.74 -4.14 6.84 -6 11 C-6.31 8.81 -6.31 8.81 -6 6 C-3.56 3.25 -3.56 3.25 -1 1 C-0.67 0.67 -0.34 0.34 0 0 Z " fill="#3E3E3E" transform="translate(662,529)"/>
+                <path d="M0 0 C0.99 0.33 1.98 0.66 3 1 C1.02 3.97 1.02 3.97 -1 7 C-1.66 6.67 -2.32 6.34 -3 6 C-2.67 4.68 -2.34 3.36 -2 2 C-1.34 2 -0.68 2 0 2 C0 1.34 0 0.68 0 0 Z " fill="#E6E6E6" transform="translate(1160,503)"/>
+                <path d="M0 0 C0.33 0 0.66 0 1 0 C1.25 3.25 1.25 3.25 1 7 C-0.32 8.32 -1.64 9.64 -3 11 C-2.01 7.37 -1.02 3.74 0 0 Z " fill="#444444" transform="translate(926,1190)"/>
+                <path d="M0 0 C0.66 0.33 1.32 0.66 2 1 C2 1.66 2 2.32 2 3 C2.66 3.33 3.32 3.66 4 4 C2.56 3.89 1.12 3.76 -0.31 3.62 C-1.11 3.56 -1.91 3.49 -2.74 3.41 C-5 3 -5 3 -8 1 C-5.36 1.33 -2.72 1.66 0 2 C0 1.34 0 0.68 0 0 Z " fill="#3C3C3C" transform="translate(258,748)"/>
+                <path d="M0 0 C0.66 0.33 1.32 0.66 2 1 C-2.75 5.88 -2.75 5.88 -5 7 C-5.66 6.34 -6.32 5.68 -7 5 C-4.69 3.35 -2.38 1.7 0 0 Z " fill="#CECECF" transform="translate(182,716)"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. The Manifesto (Story-Driven GEO & Engineering Narrative) -->
+    <section class="story" id="manifesto" aria-labelledby="manifesto-title">
+      <div class="wrap story-grid reveal">
+        <div>
+          <div class="eyebrow">The Origin Story</div>
+          <h2 id="manifesto-title">Why build 12 local-first tools instead of another $99/month cloud SaaS?</h2>
+          <div class="freshness-note">Archive verified · <time datetime="2026-11-29">Nov 29, 2026</time></div>
+        </div>
+        <div class="story-body">
+          <p class="answer-capsule">
+            <strong>Waterdolphin</strong> is an independent open-source archive of <strong>12 local-first engineering tools</strong> and <strong>8 native Model Context Protocol (MCP) servers</strong> built for US developers, Shopify and QuickBooks operators, forensic SEO teams, and CTV ad agencies. Every system runs strictly on your machine with zero PII cloud uploads and $0 mandatory LLM API fees.
+          </p>
+          <p>
+            This archive started out of quiet frustration with modern software bloat. A US e-commerce operator should not have to upload a 40,000-row customer spreadsheet to a third-party cloud cleaner just to stop Excel from stripping East Coast ZIP code leading zeros. A media buyer should not pay agency retainers to verify <strong>ATSC A/85</strong> Connected TV loudness or TikTok safe zones, and an engineering team should not burn metered OpenAI tokens to catch invisible <code>U+202F</code> AI watermarks or broken UX layout shifts in CI.
+          </p>
+          <p>
+            Each repository here replaces a fragile cloud wrapper with a deterministic local engine. From <strong>canarycat</strong>—a zero-dependency <code>127.0.0.1</code> loopback firewall guarding <strong>Claude Code</strong> and <strong>Cursor</strong> in under 5 milliseconds—to <strong>pawtest</strong> running 16 pure-code optical QA agents at zero API cost, the rule is simple: <strong>your data stays on your disk, your latency stays sub-second, and your tools plug straight into MCP.</strong>
+          </p>
+          <div class="proof-strip" aria-label="Archive engineering metrics">
+            <div class="proof-stat">
+              <span class="proof-num">12</span>
+              <span class="proof-label">Open-Source Systems</span>
+            </div>
+            <div class="proof-stat">
+              <span class="proof-num">8 / 12</span>
+              <span class="proof-label">Native MCP Servers</span>
+            </div>
+            <div class="proof-stat">
+              <span class="proof-num">$0</span>
+              <span class="proof-label">Mandatory LLM API Cost</span>
+            </div>
+            <div class="proof-stat">
+              <span class="proof-num">&lt;5ms</span>
+              <span class="proof-label">Loopback Guard Latency</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Complete 12-Project Catalogue -->
+    <section class="catalogue" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Complete Index</div>
+            <h2 id="catalogue-title">Selected Works (01 — 12)</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-filter="all">All (12)</button>
+            <button class="filter-btn" type="button" data-filter="mcp">AI &amp; MCP</button>
+            <button class="filter-btn" type="button" data-filter="qa">Forensic QA</button>
+            <button class="filter-btn" type="button" data-filter="data">Data &amp; Finance</button>
+            <button class="filter-btn" type="button" data-filter="creative">3D &amp; Creative</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 01 -->
+          <article class="card reveal" data-category="mcp">
+            <div>
+              <div class="card-top">
+                <span class="card-index">01</span>
+                <span class="card-version">v3.7.0</span>
+              </div>
+              <h3>ai-context-workbench</h3>
+              <p>Local-first context engineering workbench (ContextForge) with PDF, Office, web, GitHub, and YouTube parsers, smart chunking, compression, and a native MCP server.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">MCP Server</span>
+                <span class="tag">Desktop</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/ai-context-workbench" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="card reveal" data-category="qa">
+            <div>
+              <div class="card-top">
+                <span class="card-index">02</span>
+                <span class="card-version">v6.2.2</span>
+              </div>
+              <h3>briefgate</h3>
+              <p>Automated creative QA and delivery compliance engine validating video, audio, HTML5, and subtitle assets against US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads specs.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">US CTV / Ads QC</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/briefgate" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="card reveal" data-category="mcp">
+            <div>
+              <div class="card-top">
+                <span class="card-index">03</span>
+                <span class="card-version">v7.0</span>
+              </div>
+              <h3>canarycat</h3>
+              <p>Zero-dependency local MCP firewall and prompt-injection crash-test lab for Claude Code and Cursor. Runs strictly on 127.0.0.1 with sub-5ms semantic intent guards.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">MCP Firewall</span>
+                <span class="tag">AI Security</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/canarycat" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="card reveal" data-category="data">
+            <div>
+              <div class="card-top">
+                <span class="card-index">04</span>
+                <span class="card-version">Open Source</span>
+              </div>
+              <h3>csv-rescue</h3>
+              <p>Offline CSV and multi-sheet XLSX diagnostic and repair engine. Fixes UTF-8 mojibake, preserves US ZIP code leading zeros, blocks OWASP formula injection, and cleans Shopify/QuickBooks imports.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">PII-Safe ETL</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/csv-rescue" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="card reveal" data-category="data">
+            <div>
+              <div class="card-top">
+                <span class="card-index">05</span>
+                <span class="card-version">v2.4</span>
+              </div>
+              <h3>data-workbench</h3>
+              <p>Local-first visual data studio and CLI for cleaning CSV, JSON, and XLSX files without cloud uploads. Includes PII redaction, primary-key diffing, schema generation, and MCP workflows.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Data Studio</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/data-workbench" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 06 -->
+          <article class="card reveal" data-category="data">
+            <div>
+              <div class="card-top">
+                <span class="card-index">06</span>
+                <span class="card-version">v0.8.1</span>
+              </div>
+              <h3>ideastress</h3>
+              <p>Venture and unit-economics stress-testing engine powered by Monte Carlo simulations, reverse-CAC solvers, SaaS LTV/CAC calculators, geo-arbitrage CPC scanners, and AI token margin models.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Unit Economics</span>
+                <span class="tag">Monte Carlo</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/ideastress" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 07 -->
+          <article class="card reveal" data-category="qa">
+            <div>
+              <div class="card-top">
+                <span class="card-index">07</span>
+                <span class="card-version">v2.1.0</span>
+              </div>
+              <h3>livechatlens</h3>
+              <p>Forensic live-chat AI disclosure and automation detector built for US consumer transparency. Ships with a Chrome sidepanel extension and cryptographic TSA/PDF dispute evidence.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">Chrome Ext</span>
+                <span class="tag">Forensics</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/livechatlens" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 08 -->
+          <article class="card reveal" data-category="qa">
+            <div>
+              <div class="card-top">
+                <span class="card-index">08</span>
+                <span class="card-version">CLI &amp; MCP</span>
+              </div>
+              <h3>pawtest</h3>
+              <p>Zero-dependency CLI and 3-tool MCP server running 16 pure-code optical QA agents that audit Human UX (0–100) and 2026 AI Agent Readiness (0–100) at $0 LLM API cost.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Optical QA</span>
+                <span class="tag">Zero-LLM</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/pawtest" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 09 -->
+          <article class="card reveal" data-category="data">
+            <div>
+              <div class="card-top">
+                <span class="card-index">09</span>
+                <span class="card-version">v1.9.5</span>
+              </div>
+              <h3>shelfsignal</h3>
+              <p>Compliant US e-commerce landed-price monitoring and COGS margin defense engine featuring spec-aware SKU matching, Shopify/WooCommerce/BigCommerce adapters, and an MCP server.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">E-Commerce Intel</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/shelfsignal" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="card reveal" data-category="mcp">
+            <div>
+              <div class="card-top">
+                <span class="card-index">10</span>
+                <span class="card-version">v6.1.0</span>
+              </div>
+              <h3>slimepulse</h3>
+              <p>Lightweight 3D WebGL desktop companion built with Tauri and Rust for Claude Code, Codex, Cursor, and Gemini CLI. Reacts to agent hooks in real time, blocks rm -rf, and hides on Zoom.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">Rust / Tauri</span>
+                <span class="tag">WebGL</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/slimepulse" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="card reveal" data-category="qa">
+            <div>
+              <div class="card-top">
+                <span class="card-index">11</span>
+                <span class="card-version">Zero-LLM</span>
+              </div>
+              <h3>slop-inspector</h3>
+              <p>Forensic SEO auditor and GitHub Action detecting AI slop, invisible Unicode watermarks (U+202F), ChatGPT UTM leaks, ghost E-E-A-T schema, and C2PA metadata anomalies.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Forensic SEO</span>
+                <span class="tag">CI Gate</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/slop-inspector" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="card reveal" data-category="creative">
+            <div>
+              <div class="card-top">
+                <span class="card-index">12</span>
+                <span class="card-version">Studio &amp; MCP</span>
+              </div>
+              <h3>sprite-terrain</h3>
+              <p>Procedural 47-tile autotile terrain studio featuring Oklab perceptual color blending, marching squares geometry, automated normal-map synthesis, CLI, and MCP server.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">Procedural 2D/3D</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <a class="card-link" href="https://github.com/waterdolphinkiller/sprite-terrain" target="_blank" rel="noopener">
+                <span>View on GitHub</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Semantic HTML Table: Local-First Alternatives to Cloud SaaS -->
+    <section class="matrix-section" id="replacements" aria-labelledby="matrix-title">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Built to Replace</div>
+            <h2 id="matrix-title">Which cloud SaaS tools can these local-first repositories replace?</h2>
+          </div>
+        </div>
+        <p class="section-capsule">
+          Each open-source repository in the Waterdolphin archive targets a high-friction category where US teams typically overpay for cloud SaaS seats or expose customer PII—delivering local, scriptable, MCP-compatible replacements at $0 recurring cost.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Legacy Cloud Workflow</th>
+                <th>Local-First Replacement</th>
+                <th>Key Engineering Advantage</th>
+                <th>Cost &amp; Privacy Model</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cloud CSV cleaners &amp; Excel uploaders</td>
+                <td><a href="https://github.com/waterdolphinkiller/csv-rescue" target="_blank" rel="noopener">csv-rescue</a> &amp; <a href="https://github.com/waterdolphinkiller/data-workbench" target="_blank" rel="noopener">data-workbench</a></td>
+                <td><strong>Zero PII uploads.</strong> Preserves US ZIP leading zeros, blocks OWASP formula injection, and repairs Shopify/QuickBooks imports offline.</td>
+                <td><strong>$0 local</strong> · 100% offline</td>
+              </tr>
+              <tr>
+                <td>Paid e-commerce price trackers (Prisync, etc.)</td>
+                <td><a href="https://github.com/waterdolphinkiller/shelfsignal" target="_blank" rel="noopener">shelfsignal</a></td>
+                <td><strong>Self-hosted &amp; compliant.</strong> Spec-aware SKU matching and US landed-price COGS margin defense for Shopify, WooCommerce, and BigCommerce.</td>
+                <td><strong>$0 self-hosted</strong> · Native MCP</td>
+              </tr>
+              <tr>
+                <td>Paid AI-content detectors &amp; SEO crawlers</td>
+                <td><a href="https://github.com/waterdolphinkiller/slop-inspector" target="_blank" rel="noopener">slop-inspector</a> &amp; <a href="https://github.com/waterdolphinkiller/pawtest" target="_blank" rel="noopener">pawtest</a></td>
+                <td><strong>Deterministic pure-code QA.</strong> Detects invisible <code>U+202F</code> watermarks, ChatGPT UTM leaks, Human UX (0–100), and 2026 AI Agent Readiness.</td>
+                <td><strong>$0 LLM API cost</strong> · CI ready</td>
+              </tr>
+              <tr>
+                <td>Manual agency ad-spec spreadsheets</td>
+                <td><a href="https://github.com/waterdolphinkiller/briefgate" target="_blank" rel="noopener">briefgate</a></td>
+                <td><strong>Automated pre-delivery gate.</strong> Validates US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads safe zones locally.</td>
+                <td><strong>$0 local</strong> · Native MCP</td>
+              </tr>
+              <tr>
+                <td>Unprotected AI coding agent terminals</td>
+                <td><a href="https://github.com/waterdolphinkiller/canarycat" target="_blank" rel="noopener">canarycat</a> &amp; <a href="https://github.com/waterdolphinkiller/slimepulse" target="_blank" rel="noopener">slimepulse</a></td>
+                <td><strong>Sub-5ms loopback guard.</strong> Stops prompt injection on <code>127.0.0.1</code> and intercepts destructive <code>rm -rf</code> agent hooks in real time.</td>
+                <td><strong>$0 loopback</strong> · Zero telemetry</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ / AEO Section (100% synced with FAQPage JSON-LD) -->
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Architecture Notes</div>
+            <h2 id="faq-title">Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How can US teams clean messy Shopify or QuickBooks CSVs without uploading customer PII to cloud SaaS?</h3>
+            <p><code>csv-rescue</code> and <code>data-workbench</code> execute 100% locally in your browser or terminal with zero external servers. They repair UTF-8 mojibake, preserve US ZIP code leading zeros, neutralize OWASP spreadsheet formula injection, and redact PII before files touch Shopify or QuickBooks.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Which open-source MCP servers here work out of the box with Claude Code and Cursor?</h3>
+            <p>Eight of the twelve repositories ship with native Model Context Protocol (MCP) servers: <code>canarycat</code> (127.0.0.1 MCP firewall), <code>ai-context-workbench</code> (context packing), <code>pawtest</code> (16 optical QA agents), <code>csv-rescue</code>, <code>data-workbench</code>, <code>shelfsignal</code>, <code>briefgate</code>, and <code>sprite-terrain</code>.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do these forensic SEO and optical QA tools require paid OpenAI or Anthropic API keys?</h3>
+            <p>No. Core engines including <code>pawtest</code>, <code>slop-inspector</code>, <code>canarycat</code>, and <code>livechatlens</code> run on deterministic pure-code heuristics rather than paid LLM wrappers, keeping execution sub-second and $0 in API fees across CI pipelines.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do you validate US Connected TV (CTV) ads against ATSC A/85 loudness and safe-zone specs locally?</h3>
+            <p><code>briefgate</code> automates local creative QA for video, audio, HTML5, and subtitles against US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads specifications, turning manual agency spec sheets into an automated pre-delivery gate.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is the safest way to stop prompt injection and destructive rm -rf commands in AI coding agents?</h3>
+            <p>Pair <code>canarycat</code> with <code>slimepulse</code>. <code>canarycat</code> runs a zero-dependency <code>127.0.0.1</code> loopback MCP firewall with sub-5ms semantic intent guards for Claude Code and Cursor, while <code>slimepulse</code> monitors live agent hooks on your desktop and intercepts destructive shell commands like <code>rm -rf</code>.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Are these 12 repositories free for commercial US agency and startup workflows?</h3>
+            <p>Yes. All twelve projects are published as open-source repositories on GitHub under <code>github.com/waterdolphinkiller</code> with zero subscription walls, zero telemetry trackers, and zero mandatory cloud accounts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Footer -->
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© 2026 Waterdolphin (waterdolphinkiller). Static HTML, zero trackers, local-first by design.</div>
+      <div class="footer-links">
+        <a href="https://github.com/waterdolphinkiller" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://waterdolphinkiller.github.io/llms.txt">llms.txt</a>
+        <a href="https://waterdolphinkiller.github.io/sitemap.xml">sitemap.xml</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      try {
+        // ====================================================================
+        // 1. Scroll Reveal & 12-Project Category Filtering
+        // ====================================================================
+        const revealEls = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+          const io = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+          revealEls.forEach((el) => io.observe(el));
+        } else {
+          revealEls.forEach((el) => el.classList.add('is-visible'));
+        }
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = document.querySelectorAll('.card');
+
+        filterBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const cat = btn.dataset.filter;
+            filterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+            cards.forEach((card) => {
+              const match = cat === 'all' || card.dataset.category === cat;
+              card.classList.toggle('is-hidden', !match);
+              if (match) card.classList.add('is-visible');
+            });
+          });
+        });
+
+        // ====================================================================
+        // 2. Exaggerated Chain-Reaction Sakuga Cel-Shaded Explosion Engine
+        // ====================================================================
+        const hero = document.getElementById('hero-stage');
+        const heroCopy = document.querySelector('.hero-copy');
+        const canvas = document.getElementById('sakuga-canvas');
+        const mascot = document.getElementById('mascot-parallax');
+        const detonateBtn = document.getElementById('btn-detonate');
+        const sfxBtn = document.getElementById('btn-sfx');
+        const sfxLabel = document.getElementById('sfx-label');
+
+        // ====================================================================
+        // 2B. Cinematic Frame-Synced Explosion Audio Engine (Web Audio API)
+        // ====================================================================
+        const cinemaAudio = (function createCinemaAudio() {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          let ac = null;
+          let masterGain = null;
+          let pressureFilter = null;
+          let dryBus = null;
+          let wetBus = null;
+          let noiseBuf = null;
+          let crackleBuf = null;
+          let enabled = true;
+          let ready = false;
+
+          function makeSoftClipCurve(amount) {
+            const n = 2048;
+            const curve = new Float32Array(n);
+            const k = amount || 2.4;
+            for (let i = 0; i < n; i++) {
+              const x = (i * 2) / n - 1;
+              curve[i] = Math.tanh(x * k) / Math.tanh(k);
+            }
+            return curve;
+          }
+
+          function buildPinkBrownNoise(ctx, durationSec) {
+            const len = Math.floor(ctx.sampleRate * durationSec);
+            const buf = ctx.createBuffer(2, len, ctx.sampleRate);
+            for (let ch = 0; ch < 2; ch++) {
+              const out = buf.getChannelData(ch);
+              let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
+              let brown = 0;
+              for (let i = 0; i < len; i++) {
+                const white = Math.random() * 2 - 1;
+                b0 = 0.99886 * b0 + white * 0.0555179;
+                b1 = 0.99332 * b1 + white * 0.0750759;
+                b2 = 0.96900 * b2 + white * 0.1538520;
+                b3 = 0.86650 * b3 + white * 0.3104856;
+                b4 = 0.55000 * b4 + white * 0.5329522;
+                b5 = -0.7616 * b5 - white * 0.0168980;
+                const pink = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.11;
+                b6 = white * 0.115926;
+                brown = (brown + 0.035 * white) / 1.035;
+                out[i] = Math.max(-1, Math.min(1, pink * 0.72 + brown * 1.45));
+              }
+            }
+            return buf;
+          }
+
+          function buildCrackleNoise(ctx, durationSec) {
+            const len = Math.floor(ctx.sampleRate * durationSec);
+            const buf = ctx.createBuffer(2, len, ctx.sampleRate);
+            for (let ch = 0; ch < 2; ch++) {
+              const out = buf.getChannelData(ch);
+              for (let i = 0; i < len; i++) {
+                const r = Math.random();
+                if (r > 0.9965) {
+                  out[i] = (Math.random() * 2 - 1) * 0.95;
+                } else {
+                  out[i] = (Math.random() * 2 - 1) * 0.16;
+                }
+              }
+            }
+            return buf;
+          }
+
+          function buildCavernImpulse(ctx, durationSec) {
+            const sr = ctx.sampleRate;
+            const len = Math.floor(sr * durationSec);
+            const buf = ctx.createBuffer(2, len, sr);
+            const earlyTaps = [
+              [0.017, 0.42, 0.25],
+              [0.031, 0.24, 0.38],
+              [0.052, 0.28, 0.18],
+              [0.079, 0.16, 0.24]
+            ];
+            for (let ch = 0; ch < 2; ch++) {
+              const out = buf.getChannelData(ch);
+              let lp = 0;
+              for (let i = 0; i < len; i++) {
+                const t = i / len;
+                const env = Math.pow(1 - t, 2.65);
+                const white = (Math.random() * 2 - 1) * env;
+                // Progressive air-absorption darkening across reverb tail
+                const coeff = 0.06 + 0.34 * (1 - t);
+                lp += coeff * (white - lp);
+                out[i] = lp * 0.85;
+              }
+              earlyTaps.forEach(([sec, gL, gR]) => {
+                const idx = Math.floor(sec * sr);
+                if (idx < len) out[idx] += (ch === 0 ? gL : gR);
+              });
+            }
+            return buf;
+          }
+
+          function init() {
+            if (ready || !AudioCtx) return ready;
+            try {
+              ac = new AudioCtx();
+              masterGain = ac.createGain();
+              masterGain.gain.value = 0.88;
+
+              const compressor = ac.createDynamicsCompressor();
+              compressor.threshold.value = -11;
+              compressor.knee.value = 14;
+              compressor.ratio.value = 6;
+              compressor.attack.value = 0.003;
+              compressor.release.value = 0.22;
+
+              const shaper = ac.createWaveShaper();
+              shaper.curve = makeSoftClipCurve(2.2);
+              shaper.oversample = '2x';
+
+              const airTilt = ac.createBiquadFilter();
+              airTilt.type = 'highshelf';
+              airTilt.frequency.value = 6500;
+              airTilt.gain.value = -2.5;
+
+              dryBus = ac.createGain();
+              dryBus.gain.value = 1.0;
+
+              wetBus = ac.createGain();
+              wetBus.gain.value = 0.56;
+
+              const reverbHP = ac.createBiquadFilter();
+              reverbHP.type = 'highpass';
+              reverbHP.frequency.value = 42;
+
+              const convolver = ac.createConvolver();
+              convolver.buffer = buildCavernImpulse(ac, 3.1);
+
+              noiseBuf = buildPinkBrownNoise(ac, 3.4);
+              crackleBuf = buildCrackleNoise(ac, 1.9);
+
+              dryBus.connect(shaper);
+              wetBus.connect(convolver);
+              convolver.connect(reverbHP);
+              reverbHP.connect(shaper);
+
+              pressureFilter = ac.createBiquadFilter();
+              pressureFilter.type = 'lowpass';
+              pressureFilter.frequency.value = 20000;
+              pressureFilter.Q.value = 0.7;
+
+              shaper.connect(airTilt);
+              airTilt.connect(pressureFilter);
+              pressureFilter.connect(compressor);
+              compressor.connect(masterGain);
+              masterGain.connect(ac.destination);
+
+              ready = true;
+            } catch (e) {
+              ready = false;
+            }
+            return ready;
+          }
+
+          function unlock() {
+            if (!enabled) return false;
+            if (!init()) return false;
+            if (ac && ac.state === 'suspended') {
+              ac.resume().catch(() => {});
+            }
+            return ac && ac.state !== 'closed';
+          }
+
+          function createPanner(panVal) {
+            if (ac && typeof ac.createStereoPanner === 'function') {
+              const p = ac.createStereoPanner();
+              p.pan.value = Math.max(-0.75, Math.min(0.75, panVal || 0));
+              return p;
+            }
+            return ac.createGain();
+          }
+
+          // Reverse-envelope vacuum inhale right before primary detonation
+          function playPreSuck(durationSec) {
+            if (!enabled) return;
+            if (!init() || !ac) return;
+            if (ac.state === 'suspended') {
+              ac.resume().catch(() => {});
+            }
+            if (ac.state !== 'running') return;
+
+            const dur = durationSec || 0.075;
+            const now = ac.currentTime;
+
+            // Rising sub-vacuum inhale
+            const vacOsc = ac.createOscillator();
+            vacOsc.type = 'sine';
+            vacOsc.frequency.setValueAtTime(34, now);
+            vacOsc.frequency.exponentialRampToValueAtTime(128, now + dur * 0.88);
+
+            const vacGain = ac.createGain();
+            vacGain.gain.setValueAtTime(0.0001, now);
+            vacGain.gain.exponentialRampToValueAtTime(0.42, now + dur * 0.84);
+            vacGain.gain.linearRampToValueAtTime(0.0001, now + dur);
+
+            vacOsc.connect(vacGain);
+            vacGain.connect(dryBus);
+            vacOsc.start(now);
+            vacOsc.stop(now + dur + 0.01);
+
+            // Air-suck swept noise cutting sharply to pre-drop silence
+            const airSrc = ac.createBufferSource();
+            airSrc.buffer = noiseBuf;
+            const airBP = ac.createBiquadFilter();
+            airBP.type = 'bandpass';
+            airBP.frequency.setValueAtTime(360, now);
+            airBP.frequency.exponentialRampToValueAtTime(3200, now + dur * 0.86);
+            airBP.Q.value = 1.6;
+
+            const airGain = ac.createGain();
+            airGain.gain.setValueAtTime(0.0001, now);
+            airGain.gain.exponentialRampToValueAtTime(0.36, now + dur * 0.84);
+            airGain.gain.linearRampToValueAtTime(0.0001, now + dur);
+
+            airSrc.connect(airBP);
+            airBP.connect(airGain);
+            airGain.connect(dryBus);
+            airSrc.start(now, Math.random() * 0.4, dur + 0.02);
+          }
+
+          function playStage(opts) {
+            if (!enabled) return;
+            if (!init() || !ac) return;
+            if (ac.state === 'suspended') {
+              ac.resume().catch(() => {});
+            }
+            if (ac.state !== 'running') return;
+
+            const now = ac.currentTime;
+            const isPrimary = !!opts.isPrimary;
+            const power = opts.power || 1.0;
+            const pan = opts.pan || 0;
+            const stageIndex = opts.stageIndex || 0;
+
+            const stageOut = ac.createGain();
+            stageOut.gain.value = isPrimary ? 1.0 : 0.74 * power;
+
+            const panner = createPanner(pan);
+            stageOut.connect(panner);
+            panner.connect(dryBus);
+
+            const wetSend = ac.createGain();
+            wetSend.gain.value = isPrimary ? 0.62 : 0.48;
+            panner.connect(wetSend);
+            wetSend.connect(wetBus);
+
+            // Near-field barometric pressure dip: crisp 45ms crack, brief ear-compression muffle, slow cinematic release
+            if (isPrimary && pressureFilter) {
+              pressureFilter.frequency.cancelScheduledValues(now);
+              pressureFilter.frequency.setValueAtTime(20000, now);
+              pressureFilter.frequency.setValueAtTime(20000, now + 0.042);
+              pressureFilter.frequency.exponentialRampToValueAtTime(920, now + 0.115);
+              pressureFilter.frequency.exponentialRampToValueAtTime(20000, now + 1.25);
+            }
+
+            // 1. Frame-Locked Crisp Shockwave Transient Crack (0ms - 65ms)
+            const crackSrc = ac.createBufferSource();
+            crackSrc.buffer = crackleBuf;
+            const crackFilter = ac.createBiquadFilter();
+            crackFilter.type = 'bandpass';
+            crackFilter.frequency.setValueAtTime(isPrimary ? 2100 : 1750, now);
+            crackFilter.frequency.exponentialRampToValueAtTime(340, now + 0.085);
+            crackFilter.Q.value = 0.85;
+
+            const crackGain = ac.createGain();
+            crackGain.gain.setValueAtTime(0.0001, now);
+            crackGain.gain.linearRampToValueAtTime(isPrimary ? 0.92 : 0.65, now + 0.004);
+            crackGain.gain.exponentialRampToValueAtTime(0.0001, now + (isPrimary ? 0.14 : 0.1));
+
+            crackSrc.connect(crackFilter);
+            crackFilter.connect(crackGain);
+            crackGain.connect(stageOut);
+            crackSrc.start(now, Math.random() * 0.4, 0.18);
+
+            // 2. Seismic IMAX Sub-Bass Drop (Chest Punch + LFE Rumble)
+            const subOsc = ac.createOscillator();
+            subOsc.type = 'sine';
+            const subStartHz = isPrimary ? 142 : (stageIndex === 1 ? 118 : 104);
+            const subMidHz = isPrimary ? 44 : (stageIndex === 1 ? 37 : 32);
+            const subEndHz = isPrimary ? 23 : 21;
+            const subDur = isPrimary ? 2.05 : 1.15;
+
+            subOsc.frequency.setValueAtTime(subStartHz, now);
+            subOsc.frequency.exponentialRampToValueAtTime(subMidHz, now + 0.075);
+            subOsc.frequency.exponentialRampToValueAtTime(subEndHz, now + subDur);
+
+            const subGain = ac.createGain();
+            subGain.gain.setValueAtTime(0.0001, now);
+            subGain.gain.linearRampToValueAtTime(isPrimary ? 0.95 : 0.72, now + 0.008);
+            subGain.gain.exponentialRampToValueAtTime(0.32, now + 0.24);
+            subGain.gain.exponentialRampToValueAtTime(0.0001, now + subDur);
+
+            // Subtle upper-octave triangle harmonic so sub punch translates on laptop speakers
+            const punchOsc = ac.createOscillator();
+            punchOsc.type = 'triangle';
+            punchOsc.frequency.setValueAtTime(subStartHz * 1.5, now);
+            punchOsc.frequency.exponentialRampToValueAtTime(subMidHz * 1.15, now + 0.09);
+
+            const punchGain = ac.createGain();
+            punchGain.gain.setValueAtTime(0.0001, now);
+            punchGain.gain.linearRampToValueAtTime(isPrimary ? 0.28 : 0.2, now + 0.005);
+            punchGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.22);
+
+            subOsc.connect(subGain);
+            subGain.connect(stageOut);
+            punchOsc.connect(punchGain);
+            punchGain.connect(stageOut);
+
+            subOsc.start(now);
+            subOsc.stop(now + subDur + 0.05);
+            punchOsc.start(now);
+            punchOsc.stop(now + 0.26);
+
+            // 3. Billowing Fireball Body Roar (Turbulent Modulated Low-Pass Pink/Brown Noise)
+            const roarSrc = ac.createBufferSource();
+            roarSrc.buffer = noiseBuf;
+            const roarLP = ac.createBiquadFilter();
+            roarLP.type = 'lowpass';
+            roarLP.Q.value = isPrimary ? 1.45 : 1.25;
+            const roarDur = isPrimary ? 2.55 : 1.55;
+            roarLP.frequency.setValueAtTime(isPrimary ? 2900 : 2100, now);
+            roarLP.frequency.exponentialRampToValueAtTime(isPrimary ? 390 : 310, now + 0.28);
+            roarLP.frequency.exponentialRampToValueAtTime(78, now + roarDur);
+
+            // Subtle LFO flame turbulence flutter
+            const lfo = ac.createOscillator();
+            lfo.type = 'sine';
+            lfo.frequency.value = isPrimary ? 7.2 : 9.4;
+            const lfoDepth = ac.createGain();
+            lfoDepth.gain.setValueAtTime(95, now);
+            lfoDepth.gain.exponentialRampToValueAtTime(12, now + roarDur);
+            lfo.connect(lfoDepth);
+            lfoDepth.connect(roarLP.frequency);
+
+            const roarGain = ac.createGain();
+            roarGain.gain.setValueAtTime(0.0001, now);
+            roarGain.gain.linearRampToValueAtTime(isPrimary ? 0.88 : 0.64, now + 0.018);
+            roarGain.gain.exponentialRampToValueAtTime(isPrimary ? 0.42 : 0.25, now + 0.36);
+            roarGain.gain.exponentialRampToValueAtTime(0.0001, now + roarDur);
+
+            roarSrc.connect(roarLP);
+            roarLP.connect(roarGain);
+            roarGain.connect(stageOut);
+
+            roarSrc.start(now, Math.random() * 0.5, roarDur + 0.08);
+            lfo.start(now);
+            lfo.stop(now + roarDur + 0.05);
+
+            // 4. Dark Atmospheric Cinema Brass Swell ("BRAAAM" Undertone on Primary Blast)
+            if (isPrimary) {
+              const swellFilter = ac.createBiquadFilter();
+              swellFilter.type = 'lowpass';
+              swellFilter.Q.value = 1.6;
+              swellFilter.frequency.setValueAtTime(460, now + 0.02);
+              swellFilter.frequency.exponentialRampToValueAtTime(115, now + 2.75);
+
+              const swellGain = ac.createGain();
+              swellGain.gain.setValueAtTime(0.0001, now + 0.015);
+              swellGain.gain.linearRampToValueAtTime(0.24, now + 0.14);
+              swellGain.gain.exponentialRampToValueAtTime(0.0001, now + 2.85);
+
+              // D1 (36.71Hz) + A1 (55.00Hz) + D2 (73.42Hz) subtle cinematic detune
+              const notes = [
+                { f: 36.71, type: 'sawtooth', detune: -5, g: 0.42 },
+                { f: 55.00, type: 'sawtooth', detune: 4, g: 0.30 },
+                { f: 73.42, type: 'triangle', detune: -3, g: 0.28 }
+              ];
+              notes.forEach((n) => {
+                const o = ac.createOscillator();
+                o.type = n.type;
+                o.frequency.value = n.f;
+                o.detune.value = n.detune;
+                const og = ac.createGain();
+                og.gain.value = n.g;
+                o.connect(og);
+                og.connect(swellFilter);
+                o.start(now + 0.015);
+                o.stop(now + 2.95);
+              });
+
+              swellFilter.connect(swellGain);
+              swellGain.connect(dryBus);
+              const swellWet = ac.createGain();
+              swellWet.gain.value = 0.85;
+              swellGain.connect(swellWet);
+              swellWet.connect(wetBus);
+            }
+
+            // 5. Stereo Shrapnel & Ember Sizzle Tail
+            const debrisCount = isPrimary ? 3 : 1;
+            for (let d = 0; d < debrisCount; d++) {
+              const dStart = now + 0.08 + d * 0.11 + Math.random() * 0.04;
+              const dDur = 0.55 + Math.random() * 0.45;
+              const dSrc = ac.createBufferSource();
+              dSrc.buffer = crackleBuf;
+
+              const dHP = ac.createBiquadFilter();
+              dHP.type = 'bandpass';
+              dHP.frequency.value = 2600 + Math.random() * 2600;
+              dHP.Q.value = 1.4;
+
+              const dGain = ac.createGain();
+              dGain.gain.setValueAtTime(0.0001, dStart);
+              dGain.gain.linearRampToValueAtTime(isPrimary ? 0.22 : 0.15, dStart + 0.02);
+              dGain.gain.exponentialRampToValueAtTime(0.0001, dStart + dDur);
+
+              const dPan = createPanner(isPrimary ? (d - 1) * 0.55 : pan);
+              dSrc.connect(dHP);
+              dHP.connect(dGain);
+              dGain.connect(dPan);
+              dPan.connect(dryBus);
+              dPan.connect(wetBus);
+
+              dSrc.start(dStart, Math.random() * 0.7, dDur + 0.05);
+            }
+          }
+
+          function setEnabled(next) {
+            enabled = !!next;
+            if (sfxBtn) {
+              sfxBtn.classList.toggle('is-muted', !enabled);
+              sfxBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+            }
+            if (sfxLabel) {
+              sfxLabel.textContent = enabled ? 'SFX: ON' : 'SFX: OFF';
+            }
+            if (enabled) unlock();
+          }
+
+          function isEnabled() {
+            return enabled;
+          }
+
+          return { unlock, playPreSuck, playStage, setEnabled, isEnabled };
+        })();
+
+        // Warm up AudioContext on first user gesture anywhere on page
+        const armAudioOnce = () => {
+          cinemaAudio.unlock();
+        };
+        window.addEventListener('pointerdown', armAudioOnce, { once: true, passive: true });
+        window.addEventListener('keydown', armAudioOnce, { once: true, passive: true });
+
+        if (!hero || !canvas || !canvas.getContext) return;
+
+        const ctx = canvas.getContext('2d', { alpha: true });
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        const PALETTE = {
+          ink: '#141413',
+          bronze: '#8C7355',
+          whiteHot: '#FFFBEB',
+          lemon: '#FDE047',
+          amber: '#F59E0B',
+          vermilion: '#EA580C',
+          crimson: '#B91C1C',
+          obsidian: '#1C1917',
+          smokeMid: '#44403C'
+        };
+
+        let width = 0;
+        let height = 0;
+        let dpr = Math.min(window.devicePixelRatio || 1, 2);
+        let originX = 0;
+        let originY = 0;
+
+        // Simulation state
+        let blastTime = 99;
+        let flashFrames = 0;
+        let subFlashFrames = 0;
+        let hitstopTimer = 0;
+        let implosionTimer = 0;
+        let implosionMax = 0.085;
+        let shakeAmp = 0;
+        let mascotRecoil = 0;
+        let mascotWindTilt = 0;
+        let muzzleX = 0;
+        let muzzleY = 0;
+        let groundY = 0;
+        let parallaxX = 0;
+        let parallaxY = 0;
+        let parallaxRot = 0;
+        let lastTs = performance.now();
+        let chainTimers = [];
+
+        const puffs = [];
+        const rings = [];
+        const shards = [];
+        const yutaponCubes = [];
+        const flybyDebris = [];
+        const lightningBolts = [];
+        const groundDust = [];
+        const smokeColumn = [];
+        const ashFlakes = [];
+        const muzzleSmoke = [];
+        const sparks = [];
+        const starbursts = [];
+        const idleFlames = [];
+        const ambientEmbers = [];
+
+        // Lock explosion origin directly behind the dog's center
+        function syncGeometry() {
+          const heroRect = hero.getBoundingClientRect();
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = heroRect.width + 36;
+          height = heroRect.height + 36;
+          canvas.width = Math.max(1, Math.floor(width * dpr));
+          canvas.height = Math.max(1, Math.floor(height * dpr));
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          if (mascot) {
+            const mRect = mascot.getBoundingClientRect();
+            originX = (mRect.left - heroRect.left) + mRect.width * 0.52 + 18;
+            originY = (mRect.top - heroRect.top) + mRect.height * 0.46 + 18;
+            // Track pistol barrel tip & floor line for muzzle smoke and ground dust wave
+            muzzleX = (mRect.left - heroRect.left) + mRect.width * 0.14 + 18;
+            muzzleY = (mRect.top - heroRect.top) + mRect.height * 0.34 + 18;
+            groundY = (mRect.top - heroRect.top) + mRect.height * 0.94 + 18;
+          } else {
+            originX = width * 0.72;
+            originY = height * 0.5;
+            muzzleX = originX - 110;
+            muzzleY = originY - 30;
+            groundY = height * 0.84;
+          }
+        }
+
+        function createStarburstShape(spikes) {
+          const pts = [];
+          for (let i = 0; i < spikes * 2; i++) {
+            const angle = (i / (spikes * 2)) * Math.PI * 2 + (Math.random() - 0.5) * 0.14;
+            const isTip = i % 2 === 0;
+            const r = isTip ? (0.95 + Math.random() * 0.65) : (0.24 + Math.random() * 0.16);
+            pts.push({ angle, r });
+          }
+          return pts;
+        }
+
+        // Spawn one stage of the chain-reaction blast (visual + frame-synced cinematic audio)
+        function spawnBlastStage(ox, oy, power, isPrimary, stageIndex) {
+          const scale = Math.min(width, height) * power;
+          const stereoPan = Math.max(-0.68, Math.min(0.68, (ox - originX) / Math.max(180, width * 0.28)));
+
+          cinemaAudio.playStage({
+            isPrimary,
+            power,
+            pan: stereoPan,
+            stageIndex: stageIndex || 0
+          });
+
+          if (isPrimary) {
+            flashFrames = reducedMotion ? 0 : 3;
+            hitstopTimer = reducedMotion ? 0 : 0.052;
+            shakeAmp = reducedMotion ? 0 : 25;
+            mascotRecoil = reducedMotion ? 0 : 0.045;
+            mascotWindTilt = reducedMotion ? 0 : -2.6;
+          } else {
+            subFlashFrames = reducedMotion ? 0 : 1;
+            shakeAmp = reducedMotion ? 0 : Math.max(shakeAmp, 15 * power);
+            mascotRecoil = reducedMotion ? 0 : Math.max(mascotRecoil, 0.028 * power);
+            mascotWindTilt = reducedMotion ? 0 : (stageIndex === 1 ? 2.1 : -2.1);
+          }
+
+          // Sakuga jagged white/yellow impact lightning cracks
+          const boltCount = isPrimary ? 5 : 2;
+          for (let b = 0; b < boltCount; b++) {
+            const baseAngle = (b / boltCount) * Math.PI * 2 + (Math.random() - 0.5) * 0.55;
+            const segs = 5 + Math.floor(Math.random() * 3);
+            const boltLen = scale * (isPrimary ? (0.85 + Math.random() * 0.55) : (0.55 + Math.random() * 0.35));
+            const pts = [{ x: ox, y: oy }];
+            for (let s = 1; s <= segs; s++) {
+              const frac = s / segs;
+              const jitter = (1 - frac * 0.3) * (scale * 0.14) * (s % 2 === 0 ? 1 : -1) * (0.6 + Math.random() * 0.7);
+              const perp = baseAngle + Math.PI * 0.5;
+              pts.push({
+                x: ox + Math.cos(baseAngle) * boltLen * frac + Math.cos(perp) * jitter,
+                y: oy + Math.sin(baseAngle) * boltLen * frac + Math.sin(perp) * jitter
+              });
+            }
+            lightningBolts.push({
+              pts,
+              life: 0,
+              maxLife: isPrimary ? (0.20 + Math.random() * 0.10) : (0.14 + Math.random() * 0.07),
+              color: b % 2 === 0 ? PALETTE.whiteHot : PALETTE.lemon
+            });
+          }
+
+          // Yutapon-style tumbling cel-shaded debris cubes with bold ink outlines
+          const cubeCount = isPrimary ? 14 : 6;
+          for (let c = 0; c < cubeCount; c++) {
+            const angle = Math.random() * Math.PI * 2;
+            const speed = scale * (0.75 + Math.random() * 1.55);
+            yutaponCubes.push({
+              x: ox + (Math.random() - 0.5) * 44,
+              y: oy + (Math.random() - 0.5) * 44,
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed - scale * 0.42,
+              size: 11 + Math.random() * 18,
+              rot: Math.random() * Math.PI * 2,
+              vRot: (Math.random() - 0.5) * 14,
+              tilt: Math.random() * Math.PI,
+              vTilt: (Math.random() - 0.5) * 11,
+              life: 0,
+              maxLife: 0.95 + Math.random() * 0.75,
+              litColor: Math.random() > 0.45 ? '#E7E2D8' : PALETTE.amber
+            });
+          }
+
+          // Primary-only: Foreground fly-by silhouette chunks + Ground Dust Plume + Aftermath Smoke & Ash + Muzzle Smoke
+          if (isPrimary && !reducedMotion) {
+            // 2 fast foreground silhouette chunks whipping across viewport edges for depth
+            for (let fb = 0; fb < 2; fb++) {
+              const dir = fb === 0 ? -1 : 1;
+              flybyDebris.push({
+                x: ox + dir * 24,
+                y: oy + (fb === 0 ? -20 : 35),
+                vx: dir * width * (1.75 + Math.random() * 0.65),
+                vy: (fb === 0 ? -height * 0.35 : height * 0.25),
+                size: 46 + Math.random() * 32,
+                rot: Math.random() * Math.PI * 2,
+                vRot: dir * (10 + Math.random() * 8),
+                life: 0,
+                maxLife: 0.34
+              });
+            }
+
+            // Ground-hugging Sakuga rolling dust billows (clustered circular curls, zero flat ellipses)
+            for (const side of [-1, 1]) {
+              for (let g = 0; g < 11; g++) {
+                const isHead = g >= 7;
+                const speed = (170 + g * 68 + Math.random() * 45) * side;
+                groundDust.push({
+                  x: ox + side * (22 + g * 9),
+                  y: groundY - (isHead ? 10 + Math.random() * 16 : Math.random() * 10),
+                  vx: speed,
+                  vy: -(isHead ? 38 + Math.random() * 36 : 12 + Math.random() * 22),
+                  maxR: isHead ? (24 + Math.random() * 18) : (16 + Math.random() * 16),
+                  side,
+                  life: 0,
+                  maxLife: 0.72 + Math.random() * 0.42
+                });
+              }
+            }
+
+            // Slow-rising unified cel-shaded aftermath smoke column (blooms as fireball cools)
+            for (let sm = 0; sm < 16; sm++) {
+              const frac = sm / 15;
+              smokeColumn.push({
+                x: ox + (Math.random() - 0.5) * (scale * (0.28 + frac * 0.18)),
+                y: oy + (Math.random() - 0.35) * (scale * 0.16),
+                vx: (Math.random() - 0.5) * 24,
+                vy: -(52 + Math.random() * 62),
+                maxR: 30 + Math.random() * 38,
+                delay: 0.42 + sm * 0.048,
+                age: 0,
+                life: 0,
+                maxLife: 1.75 + Math.random() * 0.85
+              });
+            }
+
+            // Drifting burnt ash flakes fluttering across Hero for 4+ seconds
+            for (let af = 0; af < 32; af++) {
+              ashFlakes.push({
+                x: ox + (Math.random() - 0.5) * width * 0.85,
+                y: oy + (Math.random() - 0.7) * height * 0.65,
+                vx: (Math.random() - 0.5) * 44,
+                vy: 18 + Math.random() * 34,
+                wobblePhase: Math.random() * Math.PI * 2,
+                wobbleFreq: 1.8 + Math.random() * 2.4,
+                wobbleAmp: 22 + Math.random() * 36,
+                size: 3.5 + Math.random() * 5.5,
+                rot: Math.random() * Math.PI * 2,
+                vRot: (Math.random() - 0.5) * 4.5,
+                life: 0,
+                maxLife: 3.2 + Math.random() * 2.4,
+                color: af % 3 === 0 ? PALETTE.bronze : (af % 2 === 0 ? PALETTE.obsidian : PALETTE.smokeMid)
+              });
+            }
+
+            // Innocent hand-drawn curling Bézier smoke ribbon drifting lazily from pistol barrel
+            muzzleSmoke.push({
+              x: muzzleX,
+              y: muzzleY,
+              phase: Math.random() * Math.PI * 2,
+              delay: 0.28,
+              age: 0,
+              life: 0,
+              maxLife: 2.35
+            });
+          }
+
+          // Huge jagged anime flame starburst
+          starbursts.push({
+            x: ox,
+            y: oy,
+            pts: createStarburstShape(isPrimary ? 20 : 14),
+            life: 0,
+            maxLife: isPrimary ? 0.58 : 0.46,
+            maxR: scale * (isPrimary ? 1.15 : 0.82)
+          });
+
+          // Triple expanding concentric shockwave rings on primary, single on secondary
+          if (isPrimary) {
+            rings.push({
+              x: ox, y: oy, r: scale * 0.08, maxR: Math.max(width, height) * 1.15,
+              speed: scale * 3.1, lineWidth: 16, color: PALETTE.whiteHot, delay: 0, age: 0
+            });
+            rings.push({
+              x: ox, y: oy, r: scale * 0.05, maxR: Math.max(width, height) * 0.95,
+              speed: scale * 2.35, lineWidth: 11, color: PALETTE.amber, delay: 0.05, age: 0
+            });
+            rings.push({
+              x: ox, y: oy, r: scale * 0.03, maxR: Math.max(width, height) * 0.78,
+              speed: scale * 1.75, lineWidth: 8, color: PALETTE.ink, delay: 0.11, age: 0
+            });
+          } else {
+            rings.push({
+              x: ox, y: oy, r: scale * 0.05, maxR: Math.max(width, height) * 0.65,
+              speed: scale * 2.1, lineWidth: 9, color: PALETTE.lemon, delay: 0, age: 0
+            });
+          }
+
+          // Massive billowing cel-shaded fireball plumes
+          const puffCount = isPrimary ? 34 : 18;
+          for (let i = 0; i < puffCount; i++) {
+            const angle = (i / puffCount) * Math.PI * 2 + (Math.random() - 0.5) * 0.38;
+            const radialSpeed = scale * (0.42 + Math.random() * 1.05);
+            puffs.push({
+              x: ox + Math.cos(angle) * (scale * 0.04),
+              y: oy + Math.sin(angle) * (scale * 0.04),
+              vx: Math.cos(angle) * radialSpeed,
+              vy: Math.sin(angle) * radialSpeed - scale * 0.22,
+              maxR: scale * (0.16 + Math.random() * 0.22),
+              life: 0,
+              maxLife: 1.15 + Math.random() * 0.95,
+              tier: i % 3
+            });
+          }
+
+          // Black comic debris chunks
+          const shardCount = isPrimary ? 26 : 12;
+          for (let i = 0; i < shardCount; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const speed = scale * (0.95 + Math.random() * 1.75);
+            shards.push({
+              x: ox + (Math.random() - 0.5) * 36,
+              y: oy + (Math.random() - 0.5) * 36,
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed - scale * 0.3,
+              size: 8 + Math.random() * 15,
+              rot: Math.random() * Math.PI * 2,
+              vRot: (Math.random() - 0.5) * 18,
+              life: 0,
+              maxLife: 0.8 + Math.random() * 0.75,
+              color: Math.random() > 0.35 ? PALETTE.obsidian : PALETTE.crimson
+            });
+          }
+
+          // High-velocity glowing sparks with trails
+          const sparkCount = isPrimary ? 64 : 28;
+          for (let i = 0; i < sparkCount; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const speed = scale * (0.7 + Math.random() * 1.85);
+            sparks.push({
+              x: ox,
+              y: oy,
+              px: ox,
+              py: oy,
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed - scale * 0.32,
+              size: 3 + Math.random() * 5.5,
+              life: 0,
+              maxLife: 0.75 + Math.random() * 0.95,
+              color: Math.random() > 0.45 ? PALETTE.whiteHot : (Math.random() > 0.4 ? PALETTE.lemon : PALETTE.amber)
+            });
+          }
+        }
+
+        function detonate(fromUserGesture) {
+          if (fromUserGesture) {
+            cinemaAudio.unlock();
+          }
+          syncGeometry();
+          chainTimers.forEach((id) => clearTimeout(id));
+          chainTimers = [];
+
+          puffs.length = 0;
+          rings.length = 0;
+          starbursts.length = 0;
+          lightningBolts.length = 0;
+          groundDust.length = 0;
+
+          if (reducedMotion) {
+            blastTime = 0;
+            spawnBlastStage(originX, originY, 1.0, true, 0);
+            return;
+          }
+
+          // Phase 0: 78ms Vacuum Anticipation Inhale (sucks idle flames inward + sub-suck audio)
+          implosionMax = 0.078;
+          implosionTimer = implosionMax;
+          mascotRecoil = -0.022; // subtle pre-blast tension tuck
+          cinemaAudio.playPreSuck(implosionMax);
+
+          const offset = Math.min(width, height) * 0.16;
+
+          // Stage 1: +78ms Primary Colossal Blast + Hitstop Impact Frame (Beat 1)
+          chainTimers.push(setTimeout(() => {
+            blastTime = 0;
+            spawnBlastStage(originX, originY, 1.0, true, 0);
+          }, 78));
+
+          // Stage 2: +208ms (+130ms after primary) Secondary Blast, upper-left (Beat 2)
+          chainTimers.push(setTimeout(() => {
+            spawnBlastStage(originX - offset * 0.85, originY - offset * 0.6, 0.76, false, 1);
+          }, 208));
+
+          // Stage 3: +348ms (+270ms after primary) Tertiary Blast, upper-right (Beat 3)
+          chainTimers.push(setTimeout(() => {
+            spawnBlastStage(originX + offset * 0.9, originY - offset * 0.45, 0.72, false, 2);
+          }, 348));
+        }
+
+        // Continuous roaring / smoldering cel-shaded idle flames behind mascot
+        function spawnIdleFlame() {
+          const spread = Math.min(width, height) * 0.24;
+          const angle = -Math.PI * 0.5 + (Math.random() - 0.5) * 1.4;
+          const speed = 55 + Math.random() * 95;
+          idleFlames.push({
+            x: originX + (Math.random() - 0.5) * spread * 1.15,
+            y: originY + (Math.random() - 0.35) * spread * 0.65,
+            vx: Math.cos(angle) * speed * 0.45,
+            vy: Math.sin(angle) * speed,
+            maxR: 26 + Math.random() * 38,
+            life: 0,
+            maxLife: 0.7 + Math.random() * 0.55
+          });
+        }
+
+        function spawnAmbientEmber() {
+          const spread = Math.min(width, height) * 0.55;
+          ambientEmbers.push({
+            x: originX + (Math.random() - 0.5) * spread,
+            y: originY + (Math.random() - 0.2) * spread * 0.45,
+            vx: (Math.random() - 0.5) * 42,
+            vy: -(55 + Math.random() * 95),
+            size: 2.5 + Math.random() * 4.5,
+            life: 0,
+            maxLife: 0.95 + Math.random() * 1.0
+          });
+        }
+
+        // Full-viewport radial manga speedlines
+        function drawMangaSpeedlines(intensity, inverted) {
+          if (intensity <= 0.01) return;
+          ctx.save();
+          ctx.translate(originX, originY);
+          const rays = 56;
+          const outerR = Math.max(width, height) * 1.3;
+
+          for (let i = 0; i < rays; i++) {
+            const angle = (i / rays) * Math.PI * 2 + (i % 2) * 0.02;
+            const innerR = outerR * (0.16 + (i % 4) * 0.055);
+            const halfSpread = (i % 3 === 0 ? 0.015 : 0.008) * intensity;
+
+            ctx.beginPath();
+            ctx.moveTo(Math.cos(angle) * innerR, Math.sin(angle) * innerR);
+            ctx.lineTo(Math.cos(angle - halfSpread) * outerR, Math.sin(angle - halfSpread) * outerR);
+            ctx.lineTo(Math.cos(angle + halfSpread) * outerR, Math.sin(angle + halfSpread) * outerR);
+            ctx.closePath();
+
+            ctx.fillStyle = inverted ? PALETTE.whiteHot : (i % 3 === 0 ? PALETTE.bronze : PALETTE.ink);
+            ctx.globalAlpha = intensity * (inverted ? 0.72 : (i % 3 === 0 ? 0.42 : 0.34));
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        function drawStarburstPoly(sb, radius, fill, strokeWidth) {
+          if (radius <= 2) return;
+          ctx.save();
+          ctx.translate(sb.x, sb.y);
+          ctx.beginPath();
+          sb.pts.forEach((pt, idx) => {
+            const px = Math.cos(pt.angle) * pt.r * radius;
+            const py = Math.sin(pt.angle) * pt.r * radius;
+            if (idx === 0) ctx.moveTo(px, py);
+            else ctx.lineTo(px, py);
+          });
+          ctx.closePath();
+          ctx.fillStyle = fill;
+          ctx.fill();
+          if (strokeWidth > 0) {
+            ctx.lineWidth = strokeWidth;
+            ctx.lineJoin = 'miter';
+            ctx.strokeStyle = PALETTE.ink;
+            ctx.stroke();
+          }
+          ctx.restore();
+        }
+
+        function tick(ts) {
+          const rawDt = Math.min((ts - lastTs) / 1000, 0.05);
+          lastTs = ts;
+
+          // Brief Sakuga Hitstop freeze right after impact flash for dramatic weight
+          let dt = rawDt;
+          if (hitstopTimer > 0 && flashFrames === 0) {
+            hitstopTimer = Math.max(0, hitstopTimer - rawDt);
+            dt = rawDt * 0.12;
+          }
+          blastTime += dt;
+
+          // Punchy damped camera shake on explosion canvas + subtle UI shake
+          if (shakeAmp > 0.15) {
+            const sx = (Math.random() - 0.5) * 2 * shakeAmp;
+            const sy = (Math.random() - 0.5) * 2 * shakeAmp;
+            shakeAmp *= Math.pow(0.014, dt);
+            canvas.style.transform = `translate3d(${sx.toFixed(1)}px, ${sy.toFixed(1)}px, 0)`;
+            if (heroCopy) {
+              // Subtle physical air-wave nudge as shockwave crosses left copy
+              const wavePush = (blastTime > 0.05 && blastTime < 0.30)
+                ? -Math.sin(((blastTime - 0.05) / 0.25) * Math.PI) * 3.2
+                : 0;
+              heroCopy.style.transform = `translate3d(${(sx * 0.22 + wavePush).toFixed(1)}px, ${(sy * 0.22).toFixed(1)}px, 0)`;
+            }
+          } else if (shakeAmp !== 0) {
+            shakeAmp = 0;
+            canvas.style.transform = 'translate3d(0, 0, 0)';
+            if (heroCopy) heroCopy.style.transform = 'translate3d(0, 0, 0)';
+          }
+
+          ctx.clearRect(0, 0, width, height);
+
+          // 3-Frame high-contrast Sakuga impact flash
+          if (flashFrames > 0) {
+            if (flashFrames === 3) {
+              ctx.fillStyle = 'rgba(20, 20, 19, 0.92)';
+              ctx.fillRect(0, 0, width, height);
+              drawMangaSpeedlines(1.0, true);
+            } else if (flashFrames === 2) {
+              ctx.fillStyle = 'rgba(255, 251, 235, 0.95)';
+              ctx.fillRect(0, 0, width, height);
+              drawMangaSpeedlines(1.0, false);
+            } else {
+              ctx.fillStyle = 'rgba(253, 224, 71, 0.65)';
+              ctx.fillRect(0, 0, width, height);
+              drawMangaSpeedlines(0.85, false);
+            }
+            flashFrames--;
+            if (!reducedMotion) requestAnimationFrame(tick);
+            return;
+          }
+
+          // Subtle 1-frame warm impact flash on secondary/tertiary beats
+          if (subFlashFrames > 0) {
+            ctx.fillStyle = 'rgba(255, 244, 214, 0.34)';
+            ctx.fillRect(0, 0, width, height);
+            subFlashFrames--;
+          }
+
+          // Vacuum anticipation ring & inward flame suction
+          if (implosionTimer > 0) {
+            implosionTimer = Math.max(0, implosionTimer - rawDt);
+            const p = implosionTimer / implosionMax; // 1 -> 0
+            const r = Math.min(width, height) * 0.36 * p + 10;
+            ctx.save();
+            ctx.beginPath();
+            ctx.arc(originX, originY, r, 0, Math.PI * 2);
+            ctx.strokeStyle = PALETTE.ink;
+            ctx.lineWidth = 4 + (1 - p) * 6;
+            ctx.globalAlpha = 0.72 * (1 - p * 0.35);
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.arc(originX, originY, Math.max(6, r * 0.42), 0, Math.PI * 2);
+            ctx.fillStyle = PALETTE.whiteHot;
+            ctx.globalAlpha = (1 - p) * 0.85;
+            ctx.fill();
+            ctx.restore();
+
+            idleFlames.forEach((f) => {
+              f.vx += (originX - f.x) * 18 * rawDt;
+              f.vy += (originY - f.y) * 18 * rawDt;
+            });
+          }
+
+          // Damped bass-thump scale recoil + restrained wind-tilt on deadpan mascot
+          if (mascot && (Math.abs(mascotRecoil) > 0.0008 || Math.abs(mascotWindTilt) > 0.04)) {
+            mascotRecoil *= Math.pow(0.0025, rawDt);
+            mascotWindTilt *= Math.pow(0.008, rawDt);
+            const sc = (1 + mascotRecoil).toFixed(4);
+            const rot = (parallaxRot + mascotWindTilt).toFixed(2);
+            mascot.style.transform = `translate3d(${parallaxX.toFixed(1)}px, ${parallaxY.toFixed(1)}px, 0) rotate(${rot}deg) scale(${sc})`;
+          } else if (mascot && (mascotRecoil !== 0 || mascotWindTilt !== 0)) {
+            mascotRecoil = 0;
+            mascotWindTilt = 0;
+            mascot.style.transform = `translate3d(${parallaxX.toFixed(1)}px, ${parallaxY.toFixed(1)}px, 0) rotate(${parallaxRot.toFixed(2)}deg)`;
+          }
+
+          // Continuous roaring idle flames & rising embers behind mascot
+          if (!reducedMotion) {
+            if (idleFlames.length < 18 && Math.random() < dt * 24) spawnIdleFlame();
+            if (ambientEmbers.length < 32 && Math.random() < dt * 18) spawnAmbientEmber();
+          }
+
+          for (let i = idleFlames.length - 1; i >= 0; i--) {
+            const f = idleFlames[i];
+            f.life += dt;
+            if (f.life >= f.maxLife) {
+              idleFlames.splice(i, 1);
+              continue;
+            }
+            f.x += f.vx * dt;
+            f.y += f.vy * dt;
+            f.vy -= 30 * dt;
+          }
+
+          // Render idle cel-shaded flames
+          ctx.fillStyle = PALETTE.ink;
+          idleFlames.forEach((f) => {
+            const t = f.life / f.maxLife;
+            const r = f.maxR * Math.sin(t * Math.PI);
+            if (r > 1.5) {
+              ctx.beginPath();
+              ctx.arc(f.x, f.y, r + 5.5, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          });
+          idleFlames.forEach((f) => {
+            const t = f.life / f.maxLife;
+            const r = f.maxR * Math.sin(t * Math.PI);
+            if (r > 1.5) {
+              ctx.fillStyle = t > 0.65 ? PALETTE.obsidian : PALETTE.crimson;
+              ctx.beginPath();
+              ctx.arc(f.x, f.y, r, 0, Math.PI * 2);
+              ctx.fill();
+              if (t < 0.6) {
+                ctx.fillStyle = PALETTE.vermilion;
+                ctx.beginPath();
+                ctx.arc(f.x, f.y + r * 0.08, r * 0.74, 0, Math.PI * 2);
+                ctx.fill();
+              }
+              if (t < 0.42) {
+                ctx.fillStyle = PALETTE.amber;
+                ctx.beginPath();
+                ctx.arc(f.x, f.y + r * 0.14, r * 0.48, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            }
+          });
+
+          // Manga speedlines during detonation window
+          if (blastTime < 0.65) {
+            drawMangaSpeedlines(Math.max(0, 1 - blastTime / 0.65), false);
+          }
+
+          // Unified 4-Pass Opaque Cel-Shaded Aftermath Smoke Column (zero overlapping borders)
+          for (let i = smokeColumn.length - 1; i >= 0; i--) {
+            const sm = smokeColumn[i];
+            sm.age += dt;
+            if (sm.age < sm.delay) continue;
+            sm.life += dt;
+            if (sm.life >= sm.maxLife) {
+              smokeColumn.splice(i, 1);
+              continue;
+            }
+            sm.x += sm.vx * dt;
+            sm.y += sm.vy * dt;
+            sm.vy *= Math.pow(0.52, dt);
+          }
+          if (smokeColumn.length > 0) {
+            // Helper envelope: pops in briskly, holds full cloud body, shrinks cleanly to zero
+            const getSmokeR = (sm) => {
+              if (sm.age < sm.delay) return 0;
+              const t = sm.life / sm.maxLife;
+              const env = t < 0.18
+                ? Math.sin((t / 0.18) * Math.PI * 0.5)
+                : Math.pow(Math.max(0, 1 - (t - 0.18) / 0.82), 1.35);
+              return sm.maxR * env;
+            };
+            // Pass 1: Unified solid bold-ink silhouette
+            ctx.fillStyle = PALETTE.ink;
+            smokeColumn.forEach((sm) => {
+              const r = getSmokeR(sm);
+              if (r > 2) {
+                ctx.beginPath();
+                ctx.arc(sm.x, sm.y, r + 6.5, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            });
+            // Pass 2: Deep cel-shaded shadow base
+            ctx.fillStyle = '#2B2825';
+            smokeColumn.forEach((sm) => {
+              const r = getSmokeR(sm);
+              if (r > 2) {
+                ctx.beginPath();
+                ctx.arc(sm.x, sm.y, r, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            });
+            // Pass 3: Warm mid-tone smoke mass shifted upward-left
+            ctx.fillStyle = '#57524A';
+            smokeColumn.forEach((sm) => {
+              const r = getSmokeR(sm);
+              if (r > 3.5) {
+                ctx.beginPath();
+                ctx.arc(sm.x - r * 0.10, sm.y - r * 0.14, r * 0.80, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            });
+            // Pass 4: Crisp warm rim highlight / bounce glow
+            smokeColumn.forEach((sm) => {
+              const r = getSmokeR(sm);
+              const t = sm.life / sm.maxLife;
+              if (r > 5 && t < 0.55) {
+                ctx.fillStyle = t < 0.25 ? PALETTE.amber : '#847D71';
+                ctx.beginPath();
+                ctx.arc(sm.x - r * 0.16, sm.y - r * 0.22, r * 0.44, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            });
+          }
+
+          // Exaggerated jagged flame spikes / starbursts
+          for (let i = starbursts.length - 1; i >= 0; i--) {
+            const sb = starbursts[i];
+            sb.life += dt;
+            if (sb.life >= sb.maxLife) {
+              starbursts.splice(i, 1);
+              continue;
+            }
+            const t = sb.life / sb.maxLife;
+            const easeOut = 1 - Math.pow(1 - t, 3);
+            const r = sb.maxR * (0.28 + easeOut * 0.85) * (1 - t * 0.32);
+            drawStarburstPoly(sb, r, PALETTE.crimson, 9);
+            drawStarburstPoly(sb, r * 0.86, PALETTE.vermilion, 6);
+            drawStarburstPoly(sb, r * 0.70, PALETTE.amber, 4);
+            drawStarburstPoly(sb, r * 0.54, PALETTE.lemon, 0);
+            if (t < 0.5) drawStarburstPoly(sb, r * 0.34, PALETTE.whiteHot, 0);
+          }
+
+          // Triple expanding concentric shockwave rings
+          for (let i = rings.length - 1; i >= 0; i--) {
+            const ring = rings[i];
+            ring.age += dt;
+            if (ring.age < ring.delay) continue;
+            ring.r += ring.speed * dt;
+            ring.speed *= Math.pow(0.14, dt);
+            const life = Math.max(0, 1 - ring.r / ring.maxR);
+            if (life <= 0.02) {
+              rings.splice(i, 1);
+              continue;
+            }
+            ctx.save();
+            ctx.globalAlpha = life;
+            ctx.beginPath();
+            ctx.arc(ring.x, ring.y, ring.r, 0, Math.PI * 2);
+            ctx.strokeStyle = PALETTE.ink;
+            ctx.lineWidth = ring.lineWidth * life + 7;
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.arc(ring.x, ring.y, ring.r, 0, Math.PI * 2);
+            ctx.strokeStyle = ring.color;
+            ctx.lineWidth = Math.max(2, ring.lineWidth * life);
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // Update cel-shaded fireball & smoke plumes
+          for (let i = puffs.length - 1; i >= 0; i--) {
+            const p = puffs[i];
+            p.life += dt;
+            if (p.life >= p.maxLife) {
+              puffs.splice(i, 1);
+              continue;
+            }
+            p.x += p.vx * dt;
+            p.y += p.vy * dt;
+            p.vx *= Math.pow(0.05, dt);
+            p.vy = p.vy * Math.pow(0.07, dt) - 34 * dt;
+          }
+
+          // 6-Pass Cel-Shaded Fireball Stack
+          ctx.fillStyle = PALETTE.ink;
+          puffs.forEach((p) => {
+            const t = p.life / p.maxLife;
+            const env = t < 0.18 ? (t / 0.18) : Math.max(0, 1 - (t - 0.18) / 0.82);
+            const r = p.maxR * (0.44 + 0.56 * env) * (t > 0.72 ? (1 - (t - 0.72) / 0.28) : 1);
+            if (r > 1.5) {
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, r + 8, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          });
+
+          puffs.forEach((p) => {
+            const t = p.life / p.maxLife;
+            const env = t < 0.18 ? (t / 0.18) : Math.max(0, 1 - (t - 0.18) / 0.82);
+            const r = p.maxR * (0.44 + 0.56 * env) * (t > 0.72 ? (1 - (t - 0.72) / 0.28) : 1);
+            if (r > 1.5) {
+              if (t > 0.65) ctx.fillStyle = PALETTE.smokeMid;
+              else if (t > 0.48) ctx.fillStyle = PALETTE.obsidian;
+              else ctx.fillStyle = PALETTE.crimson;
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          });
+
+          puffs.forEach((p) => {
+            const t = p.life / p.maxLife;
+            if (t > 0.54) return;
+            const r = p.maxR * (0.85 - t * 0.92);
+            if (r > 1.5) {
+              ctx.fillStyle = PALETTE.vermilion;
+              ctx.beginPath();
+              ctx.arc(p.x - r * 0.05, p.y - r * 0.05, r, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          });
+
+          puffs.forEach((p) => {
+            const t = p.life / p.maxLife;
+            if (t > 0.44) return;
+            const r = p.maxR * (0.68 - t * 1.05);
+            if (r > 1.5) {
+              ctx.fillStyle = PALETTE.amber;
+              ctx.beginPath();
+              ctx.arc(p.x - r * 0.08, p.y - r * 0.08, r, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          });
+
+          puffs.forEach((p) => {
+            const t = p.life / p.maxLife;
+            if (t > 0.34) return;
+            const r = p.maxR * (0.52 - t * 1.15);
+            if (r > 1.5) {
+              ctx.fillStyle = PALETTE.lemon;
+              ctx.beginPath();
+              ctx.arc(p.x - r * 0.1, p.y - r * 0.1, r, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          });
+
+          puffs.forEach((p) => {
+            const t = p.life / p.maxLife;
+            if (t > 0.24 || p.tier === 0) return;
+            const r = p.maxR * (0.34 - t * 1.2);
+            if (r > 1.5) {
+              ctx.fillStyle = PALETTE.whiteHot;
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          });
+
+          // Black comic debris chunks
+          for (let i = shards.length - 1; i >= 0; i--) {
+            const s = shards[i];
+            s.life += dt;
+            if (s.life >= s.maxLife) {
+              shards.splice(i, 1);
+              continue;
+            }
+            s.vy += 580 * dt;
+            s.vx *= Math.pow(0.42, dt);
+            s.x += s.vx * dt;
+            s.y += s.vy * dt;
+            s.rot += s.vRot * dt;
+
+            const sc = 1 - (s.life / s.maxLife) * 0.55;
+            ctx.save();
+            ctx.translate(s.x, s.y);
+            ctx.rotate(s.rot);
+            ctx.scale(sc, sc);
+            ctx.beginPath();
+            ctx.moveTo(-s.size, -s.size * 0.45);
+            ctx.lineTo(s.size * 0.95, -s.size * 0.18);
+            ctx.lineTo(s.size * 0.32, s.size * 0.8);
+            ctx.lineTo(-s.size * 0.72, s.size * 0.42);
+            ctx.closePath();
+            ctx.fillStyle = s.color;
+            ctx.fill();
+            ctx.lineWidth = 3.5;
+            ctx.strokeStyle = PALETTE.ink;
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // High-velocity sparks with glowing trails
+          for (let i = sparks.length - 1; i >= 0; i--) {
+            const sp = sparks[i];
+            sp.life += dt;
+            if (sp.life >= sp.maxLife) {
+              sparks.splice(i, 1);
+              continue;
+            }
+            sp.px = sp.x;
+            sp.py = sp.y;
+            sp.vy += 320 * dt;
+            sp.vx *= Math.pow(0.65, dt);
+            sp.x += sp.vx * dt;
+            sp.y += sp.vy * dt;
+
+            const r = sp.size * (1 - sp.life / sp.maxLife);
+            if (r > 0.6) {
+              ctx.beginPath();
+              ctx.moveTo(sp.px, sp.py);
+              ctx.lineTo(sp.x, sp.y);
+              ctx.strokeStyle = PALETTE.ink;
+              ctx.lineWidth = r * 2 + 3;
+              ctx.lineCap = 'round';
+              ctx.stroke();
+
+              ctx.beginPath();
+              ctx.moveTo(sp.px, sp.py);
+              ctx.lineTo(sp.x, sp.y);
+              ctx.strokeStyle = sp.color;
+              ctx.lineWidth = r * 1.6;
+              ctx.stroke();
+            }
+          }
+
+
+
+          // Unified 3-Pass Opaque Cel-Shaded Rolling Ground Dust Wave (zero translucent ovals)
+          for (let i = groundDust.length - 1; i >= 0; i--) {
+            const g = groundDust[i];
+            g.life += dt;
+            if (g.life >= g.maxLife) {
+              groundDust.splice(i, 1);
+              continue;
+            }
+            g.x += g.vx * dt;
+            g.y += g.vy * dt;
+            g.vx *= Math.pow(0.06, dt);
+            g.vy = g.vy * Math.pow(0.22, dt) - 18 * dt;
+          }
+          if (groundDust.length > 0) {
+            const getDustR = (g) => {
+              const t = g.life / g.maxLife;
+              const env = t < 0.16
+                ? (t / 0.16)
+                : Math.pow(Math.max(0, 1 - (t - 0.16) / 0.84), 1.4);
+              return g.maxR * env;
+            };
+            // Pass 1: Unified bold ink outline
+            ctx.fillStyle = PALETTE.ink;
+            groundDust.forEach((g) => {
+              const r = getDustR(g);
+              if (r > 1.8) {
+                ctx.beginPath();
+                ctx.arc(g.x, g.y, r + 6, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            });
+            // Pass 2: Warm taupe shadow base
+            ctx.fillStyle = '#8F877B';
+            groundDust.forEach((g) => {
+              const r = getDustR(g);
+              if (r > 1.8) {
+                ctx.beginPath();
+                ctx.arc(g.x, g.y, r, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            });
+            // Pass 3: Sunlit parchment-cream upper curl highlight
+            ctx.fillStyle = '#E8E2D6';
+            groundDust.forEach((g) => {
+              const r = getDustR(g);
+              if (r > 3) {
+                ctx.beginPath();
+                ctx.arc(g.x - g.side * r * 0.08, g.y - r * 0.18, r * 0.74, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            });
+          }
+
+          // Sakuga jagged impact lightning cracks
+          for (let i = lightningBolts.length - 1; i >= 0; i--) {
+            const b = lightningBolts[i];
+            b.life += dt;
+            if (b.life >= b.maxLife) {
+              lightningBolts.splice(i, 1);
+              continue;
+            }
+            // Brief Sakuga strobe flicker
+            if (Math.floor(b.life * 48) % 2 === 1 && b.life > b.maxLife * 0.45) continue;
+            const alpha = Math.max(0, 1 - b.life / b.maxLife);
+            ctx.save();
+            ctx.globalAlpha = alpha;
+            ctx.lineJoin = 'miter';
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            b.pts.forEach((pt, idx) => {
+              if (idx === 0) ctx.moveTo(pt.x, pt.y);
+              else ctx.lineTo(pt.x, pt.y);
+            });
+            ctx.strokeStyle = PALETTE.ink;
+            ctx.lineWidth = 9 * alpha + 2.5;
+            ctx.stroke();
+            ctx.strokeStyle = b.color;
+            ctx.lineWidth = 3.8 * alpha + 1.2;
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // Yutapon-style tumbling cel-shaded cubes (3-face pseudo-3D with bold ink edges)
+          for (let i = yutaponCubes.length - 1; i >= 0; i--) {
+            const c = yutaponCubes[i];
+            c.life += dt;
+            if (c.life >= c.maxLife) {
+              yutaponCubes.splice(i, 1);
+              continue;
+            }
+            c.vy += 640 * dt;
+            c.vx *= Math.pow(0.46, dt);
+            c.x += c.vx * dt;
+            c.y += c.vy * dt;
+            c.rot += c.vRot * dt;
+            c.tilt += c.vTilt * dt;
+
+            const t = c.life / c.maxLife;
+            const sc = (1 - t * 0.48);
+            const s = c.size * sc;
+            const d = s * (0.42 + 0.25 * Math.sin(c.tilt));
+
+            ctx.save();
+            ctx.translate(c.x, c.y);
+            ctx.rotate(c.rot);
+            ctx.lineJoin = 'round';
+            ctx.lineWidth = 3.2;
+            ctx.strokeStyle = PALETTE.ink;
+
+            // Front face (dark obsidian)
+            ctx.fillStyle = PALETTE.obsidian;
+            ctx.beginPath();
+            ctx.rect(-s * 0.5, -s * 0.5, s, s);
+            ctx.fill();
+            ctx.stroke();
+
+            // Top lit face (amber or warm stone)
+            ctx.fillStyle = c.litColor;
+            ctx.beginPath();
+            ctx.moveTo(-s * 0.5, -s * 0.5);
+            ctx.lineTo(-s * 0.5 + d, -s * 0.5 - d * 0.72);
+            ctx.lineTo(s * 0.5 + d, -s * 0.5 - d * 0.72);
+            ctx.lineTo(s * 0.5, -s * 0.5);
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+
+            // Right shadow face
+            ctx.fillStyle = PALETTE.smokeMid;
+            ctx.beginPath();
+            ctx.moveTo(s * 0.5, -s * 0.5);
+            ctx.lineTo(s * 0.5 + d, -s * 0.5 - d * 0.72);
+            ctx.lineTo(s * 0.5 + d, s * 0.5 - d * 0.72);
+            ctx.lineTo(s * 0.5, s * 0.5);
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // Innocent hand-drawn curling Bézier smoke ribbon drifting from pistol barrel
+          for (let i = muzzleSmoke.length - 1; i >= 0; i--) {
+            const ms = muzzleSmoke[i];
+            ms.age += dt;
+            if (ms.age < ms.delay) continue;
+            ms.life += dt;
+            if (ms.life >= ms.maxLife) {
+              muzzleSmoke.splice(i, 1);
+              continue;
+            }
+            const t = ms.life / ms.maxLife;
+            const rise = 24 + t * 72;
+            const alpha = t < 0.14
+              ? (t / 0.14)
+              : Math.pow(Math.max(0, 1 - (t - 0.14) / 0.86), 1.3);
+            const sway1 = Math.sin(ms.phase + t * 6.5) * (10 + t * 14);
+            const sway2 = Math.cos(ms.phase + t * 5.2) * (14 + t * 18);
+            const x0 = ms.x;
+            const y0 = ms.y - t * 14;
+            const cx1 = x0 - 12 + sway1;
+            const cy1 = y0 - rise * 0.38;
+            const cx2 = x0 + 8 + sway2;
+            const cy2 = y0 - rise * 0.72;
+            const x1 = x0 - 6 + sway1 * 0.8;
+            const y1 = y0 - rise;
+
+            ctx.save();
+            ctx.globalAlpha = alpha * 0.78;
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(x0, y0);
+            ctx.bezierCurveTo(cx1, cy1, cx2, cy2, x1, y1);
+            ctx.strokeStyle = PALETTE.ink;
+            ctx.lineWidth = 5.5 * (1 - t * 0.45);
+            ctx.stroke();
+
+            ctx.strokeStyle = '#F2EFE9';
+            ctx.lineWidth = 2.6 * (1 - t * 0.45);
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // Slow-fluttering charred ash flakes across Hero aftermath
+          for (let i = ashFlakes.length - 1; i >= 0; i--) {
+            const af = ashFlakes[i];
+            af.life += dt;
+            if (af.life >= af.maxLife) {
+              ashFlakes.splice(i, 1);
+              continue;
+            }
+            const t = af.life / af.maxLife;
+            const driftX = Math.sin(af.wobblePhase + af.life * af.wobbleFreq) * af.wobbleAmp;
+            af.x += (af.vx + driftX) * dt;
+            af.y += af.vy * dt;
+            af.rot += af.vRot * dt;
+
+            ctx.save();
+            ctx.globalAlpha = Math.min(1, t * 5) * Math.max(0, 1 - Math.pow(t, 2)) * 0.85;
+            ctx.translate(af.x, af.y);
+            ctx.rotate(af.rot);
+            ctx.fillStyle = af.color;
+            ctx.beginPath();
+            ctx.moveTo(-af.size, -af.size * 0.35);
+            ctx.lineTo(af.size * 0.8, -af.size * 0.55);
+            ctx.lineTo(af.size, af.size * 0.45);
+            ctx.lineTo(-af.size * 0.6, af.size * 0.5);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+          }
+
+          // High-speed foreground fly-by silhouette chunks for camera depth
+          for (let i = flybyDebris.length - 1; i >= 0; i--) {
+            const fb = flybyDebris[i];
+            fb.life += dt;
+            if (fb.life >= fb.maxLife) {
+              flybyDebris.splice(i, 1);
+              continue;
+            }
+            fb.x += fb.vx * dt;
+            fb.y += fb.vy * dt;
+            fb.rot += fb.vRot * dt;
+
+            const t = fb.life / fb.maxLife;
+            const sc = 0.65 + t * 1.1;
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, (1 - t) * 0.82);
+            ctx.translate(fb.x, fb.y);
+            ctx.rotate(fb.rot);
+            ctx.scale(sc, sc);
+            ctx.fillStyle = PALETTE.ink;
+            ctx.beginPath();
+            ctx.moveTo(-fb.size, -fb.size * 0.4);
+            ctx.lineTo(fb.size * 0.85, -fb.size * 0.25);
+            ctx.lineTo(fb.size * 0.45, fb.size * 0.72);
+            ctx.lineTo(-fb.size * 0.75, fb.size * 0.5);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+          }
+
+          // Ambient rising embers
+          for (let i = ambientEmbers.length - 1; i >= 0; i--) {
+            const a = ambientEmbers[i];
+            a.life += dt;
+            if (a.life >= a.maxLife) {
+              ambientEmbers.splice(i, 1);
+              continue;
+            }
+            a.x += a.vx * dt;
+            a.y += a.vy * dt;
+            const t = a.life / a.maxLife;
+            const r = a.size * (1 - t * 0.7);
+            ctx.save();
+            ctx.globalAlpha = (1 - t) * 0.9;
+            ctx.fillStyle = PALETTE.ink;
+            ctx.fillRect(a.x - r - 1.2, a.y - r - 1.2, (r + 1.2) * 2, (r + 1.2) * 2);
+            ctx.fillStyle = t < 0.45 ? PALETTE.lemon : PALETTE.vermilion;
+            ctx.fillRect(a.x - r, a.y - r, r * 2, r * 2);
+            ctx.restore();
+          }
+
+          if (!reducedMotion) {
+            requestAnimationFrame(tick);
+          }
+        }
+
+        // Smooth mouse-tracking 3D parallax on the calm mascot
+        hero.addEventListener('mousemove', (e) => {
+          if (reducedMotion || !mascot) return;
+          const rect = hero.getBoundingClientRect();
+          const nx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+          const ny = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+          parallaxX = nx * 14;
+          parallaxY = ny * 10;
+          parallaxRot = nx * 1.8;
+          const sc = (1 + mascotRecoil).toFixed(4);
+          const rot = (parallaxRot + mascotWindTilt).toFixed(2);
+          mascot.style.transform = `translate3d(${parallaxX.toFixed(1)}px, ${parallaxY.toFixed(1)}px, 0) rotate(${rot}deg) scale(${sc})`;
+        });
+
+        hero.addEventListener('mouseleave', () => {
+          parallaxX = 0;
+          parallaxY = 0;
+          parallaxRot = 0;
+          if (mascot) {
+            mascot.style.transform = 'translate3d(0, 0, 0) rotate(0deg)';
+          }
+        });
+
+        // Trigger detonation on Hero background click, mascot click, or DETONATE button
+        hero.addEventListener('click', (e) => {
+          if (e.target.closest('a') || e.target.closest('#btn-sfx')) return;
+          detonate(true);
+        });
+
+        if (mascot) {
+          mascot.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              detonate(true);
+            }
+          });
+        }
+
+        if (detonateBtn) {
+          detonateBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            detonate(true);
+          });
+        }
+
+        if (sfxBtn) {
+          sfxBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            cinemaAudio.setEnabled(!cinemaAudio.isEnabled());
+          });
+        }
+
+        window.addEventListener('resize', syncGeometry);
+        syncGeometry();
+
+        if (reducedMotion) {
+          starbursts.push({
+            x: originX, y: originY, pts: createStarburstShape(18),
+            life: 0.14, maxLife: 0.58, maxR: Math.min(width, height) * 0.95
+          });
+          blastTime = 0.14;
+          tick(performance.now());
+        } else {
+          requestAnimationFrame(tick);
+          setTimeout(detonate, 400);
+        }
+      } catch (err) {
+        console.error('Initialization error:', err);
+      }
+    })();
+  </script>
+</body>
+</html>
