@@ -2,13 +2,7 @@
 
 [](https://waterdolphinkiller.github.io/)
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://waterdolphinkiller.github.io/&quot;&gt;&lt;strong&gt;Live Interactive Archive&lt;/strong&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;#complete-12-project-index&quot;&gt;&lt;strong&gt;12 Open-Source Systems&lt;/strong&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;#quick-start-with-claude-code--cursor-mcp&quot;&gt;&lt;strong&gt;8 Native MCP Servers&lt;/strong&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;#which-cloud-saas-tools-can-these-replace&quot;&gt;&lt;strong&gt;Cloud SaaS Replacements&lt;/strong&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;https://www.google.com/search?q=https://waterdolphinkiller.github.io/llms.txt&quot;&gt;&lt;strong&gt;llms.txt&lt;/strong&gt;&lt;/a&gt;
-&lt;/p&gt;
+**[Live Interactive Archive](https://waterdolphinkiller.github.io/)** · **[12 Open-Source Systems](#complete-12-project-index)** · **[8 Native MCP Servers](#quick-start-with-claude-code--cursor-mcp)** · **[Cloud SaaS Replacements](#which-cloud-saas-tools-can-these-replace)** · **[llms.txt](https://waterdolphinkiller.github.io/llms.txt)**
 
 > **Waterdolphin** (`waterdolphinkiller`) is an independent open-source engineering archive of **12 local-first utilities** and **8 native Model Context Protocol (MCP) servers** built for US developers, Shopify and QuickBooks operators, forensic SEO teams, and Connected TV (CTV) ad agencies. Every system runs strictly on your machine with **zero PII cloud uploads**, **zero telemetry**, and **$0 mandatory LLM API fees**.
 
@@ -32,8 +26,8 @@ Every repository in this archive replaces a fragile cloud wrapper with a fast, d
 | :-: | :--- | :--- | :--- | :-: | :--- |
 | 01 | [ai-context-workbench](https://github.com/waterdolphinkiller/ai-context-workbench) | `v3.7.0` | Python | **Yes** | Local-first context engineering studio (ContextForge) with PDF, Office, web, GitHub, and YouTube parsers, smart chunking, and compression. |
 | 02 | [briefgate](https://github.com/waterdolphinkiller/briefgate) | `v6.2.2` | Python | **Yes** | Automated creative QA validating video, audio, HTML5, and subtitles against **US CTV (ATSC A/85)**, EBU R128, Meta Reels, TikTok, and Google Ads specs. |
-| 03 | [canarycat](https://www.google.com/search?q=https://github.com/waterdolphinkiller/canarycat) | `v7.0` | JavaScript | **Yes** | Zero-dependency **`127.0.0.1` local MCP firewall** and prompt-injection crash-test lab for **Claude Code** and **Cursor** with sub-5ms semantic intent guards. |
-| 04 | [csv-rescue](https://www.google.com/search?q=https://github.com/waterdolphinkiller/csv-rescue) | Open Source | JavaScript | **Yes** | Offline CSV & multi-sheet XLSX repair engine fixing UTF-8 mojibake, preserving **US ZIP code leading zeros**, blocking OWASP formula injection, and cleaning **Shopify/QuickBooks** imports. |
+| 03 | [canarycat](https://github.com/waterdolphinkiller/canarycat) | `v7.0` | JavaScript | **Yes** | Zero-dependency **`127.0.0.1` local MCP firewall** and prompt-injection crash-test lab for **Claude Code** and **Cursor** with sub-5ms semantic intent guards. |
+| 04 | [csv-rescue](https://github.com/waterdolphinkiller/csv-rescue) | Open Source | JavaScript | **Yes** | Offline CSV & multi-sheet XLSX repair engine fixing UTF-8 mojibake, preserving **US ZIP code leading zeros**, blocking OWASP formula injection, and cleaning **Shopify/QuickBooks** imports. |
 | 05 | [data-workbench](https://github.com/waterdolphinkiller/data-workbench) | `v2.4` | JavaScript | **Yes** | Local-first visual data studio and CLI for cleaning CSV, JSON, and XLSX files without cloud uploads—includes PII redaction, primary-key diffing, and schema generation. |
 | 06 | [ideastress](https://www.google.com/search?q=https://github.com/waterdolphinkiller/ideastress) | `v0.8.1` | Python | — | Venture and unit-economics stress-testing engine powered by Monte Carlo simulations, reverse-CAC solvers, SaaS LTV/CAC calculators, geo-arbitrage CPC scanners, and AI token margin models. |
 | 07 | [livechatlens](https://www.google.com/search?q=https://github.com/waterdolphinkiller/livechatlens) | `v2.1.0` | TypeScript | — | Forensic live-chat AI disclosure and automation detector built for US consumer transparency—ships as a Chrome sidepanel extension with cryptographic TSA/PDF dispute evidence. |
@@ -51,11 +45,11 @@ Each repository targets a high-friction workflow where US teams routinely overpa
 
 | Legacy Cloud Workflow | Local-First Replacement | Key Engineering Advantage | Cost & Privacy Model |
 | :--- | :--- | :--- | :--- |
-| Cloud CSV cleaners & Excel uploaders | [csv-rescue](https://www.google.com/search?q=https://github.com/waterdolphinkiller/csv-rescue) & [data-workbench](https://github.com/waterdolphinkiller/data-workbench) | Preserves US ZIP leading zeros, blocks OWASP formula injection, and repairs Shopify/QuickBooks imports offline. | **$0 local** · Zero PII uploads |
+| Cloud CSV cleaners & Excel uploaders | [csv-rescue](https://github.com/waterdolphinkiller/csv-rescue) & [data-workbench](https://github.com/waterdolphinkiller/data-workbench) | Preserves US ZIP leading zeros, blocks OWASP formula injection, and repairs Shopify/QuickBooks imports offline. | **$0 local** · Zero PII uploads |
 | Paid e-commerce price trackers (Prisync, etc.) | [shelfsignal](https://www.google.com/search?q=https://github.com/waterdolphinkiller/shelfsignal) | Self-hosted landed-price COGS margin defense with spec-aware SKU matching. | **$0 self-hosted** · Native MCP |
 | Paid AI-content detectors & SEO crawlers | [slop-inspector](https://github.com/waterdolphinkiller/slop-inspector) & [pawtest](https://github.com/waterdolphinkiller/pawtest) | Pure-code forensic checks for `U+202F` watermarks, ChatGPT UTM leaks, Human UX, and AI readiness. | **$0 LLM API cost** · CI ready |
 | Manual agency ad-spec spreadsheets | [briefgate](https://github.com/waterdolphinkiller/briefgate) | Automated pre-delivery gate for US CTV (`ATSC A/85`), EBU R128, Meta Reels, and TikTok safe zones. | **$0 local** · Native MCP |
-| Unprotected AI coding agent terminals | [canarycat](https://www.google.com/search?q=https://github.com/waterdolphinkiller/canarycat) & [slimepulse](https://github.com/waterdolphinkiller/slimepulse) | Sub-5ms `127.0.0.1` loopback MCP firewall and real-time `rm -rf` agent hook guard. | **$0 loopback** · Zero telemetry |
+| Unprotected AI coding agent terminals | [canarycat](https://github.com/waterdolphinkiller/canarycat) & [slimepulse](https://github.com/waterdolphinkiller/slimepulse) | Sub-5ms `127.0.0.1` loopback MCP firewall and real-time `rm -rf` agent hook guard. | **$0 loopback** · Zero telemetry |
 
 ---
 
@@ -97,8 +91,8 @@ No. Core engines including `pawtest`, `slop-inspector`, `canarycat`, and `livech
 ## Machine-Readable Endpoints & Archive Structure
 
 - **Interactive Showcase**: [https://waterdolphinkiller.github.io/](https://waterdolphinkiller.github.io/) (`index.html` with embedded JSON-LD `@graph`: `WebSite`, `ProfilePage`, `Person`, `ItemList`, `FAQPage`)
-- **LLM Context Directory**: [https://waterdolphinkiller.github.io/llms.txt](https://www.google.com/search?q=https://waterdolphinkiller.github.io/llms.txt)
-- **Crawler Policy**: [https://waterdolphinkiller.github.io/robots.txt](https://www.google.com/search?q=https://waterdolphinkiller.github.io/robots.txt)
-- **XML Sitemap**: [https://waterdolphinkiller.github.io/sitemap.xml](https://www.google.com/search?q=https://waterdolphinkiller.github.io/sitemap.xml)
+- **LLM Context Directory**: [https://waterdolphinkiller.github.io/llms.txt](https://waterdolphinkiller.github.io/llms.txt)
+- **Crawler Policy**: [https://waterdolphinkiller.github.io/robots.txt](https://waterdolphinkiller.github.io/robots.txt)
+- **XML Sitemap**: [https://waterdolphinkiller.github.io/sitemap.xml](https://waterdolphinkiller.github.io/sitemap.xml)
 
 *Last verified: November 29, 2026. If these local-first tools save you a recurring SaaS bill or protect a production terminal, consider starring this archive or the individual repositories above.*
