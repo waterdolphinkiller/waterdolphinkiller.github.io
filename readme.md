@@ -4,7 +4,7 @@
 
 > **Waterdolphin** (`waterdolphinkiller`) is an independent open-source archive of **14 local-first tools**. **11 of them ship a native Model Context Protocol (MCP) server** for Claude Code, Cursor, Codex, and Gemini CLI. Every tool runs on your own machine: **no uploads, no telemetry, and no required LLM API key.** All are free under MIT or Apache-2.0.
 
-<img width="960" height="555" alt="Waterdolphin local-first open-source tools archive" src="https://github.com/user-attachments/assets/44e6854e-708d-4229-bf85-5241aa819a40" />
+[![Waterdolphin: 14 local-first open-source tools](https://waterdolphinkiller.github.io/og-image.png)](https://waterdolphinkiller.github.io/)
 
 ---
 
