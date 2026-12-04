@@ -1,100 +1,123 @@
-# Waterdolphin — 12 Local-First Open-Source Tools & Zero-LLM MCP Servers
+# Waterdolphin — 14 Local-First Open-Source Tools & MCP Servers
 
-[](https://waterdolphinkiller.github.io/)
+**[Live archive](https://waterdolphinkiller.github.io/)** · **[All 14 tools](#all-14-tools)** · **[Find a tool by job](#find-the-right-tool-by-job)** · **[MCP quick start](#quick-start-claude-code--cursor-mcp)** · **[FAQ](#faq)** · **[llms.txt](https://waterdolphinkiller.github.io/llms.txt)**
 
-**[Live Interactive Archive](https://waterdolphinkiller.github.io/)** · **[12 Open-Source Systems](#complete-12-project-index)** · **[8 Native MCP Servers](#quick-start-with-claude-code--cursor-mcp)** · **[Cloud SaaS Replacements](#which-cloud-saas-tools-can-these-replace)** · **[llms.txt](https://waterdolphinkiller.github.io/llms.txt)**
+> **Waterdolphin** (`waterdolphinkiller`) is an independent open-source archive of **14 local-first tools**. **11 of them ship a native Model Context Protocol (MCP) server** for Claude Code, Cursor, Codex, and Gemini CLI. Every tool runs on your own machine: **no uploads, no telemetry, and no required LLM API key.** All are free under MIT or Apache-2.0.
 
-> **Waterdolphin** (`waterdolphinkiller`) is an independent open-source engineering archive of **12 local-first utilities** and **8 native Model Context Protocol (MCP) servers** built for US developers, Shopify and QuickBooks operators, forensic SEO teams, and Connected TV (CTV) ad agencies. Every system runs strictly on your machine with **zero PII cloud uploads**, **zero telemetry**, and **$0 mandatory LLM API fees**.
-
-<img width="960" height="555" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/44e6854e-708d-4229-bf85-5241aa819a40" />
+<img width="960" height="555" alt="Waterdolphin local-first open-source tools archive" src="https://github.com/user-attachments/assets/44e6854e-708d-4229-bf85-5241aa819a40" />
 
 ---
 
-## Why Build 12 Local-First Tools Instead of Another $99/Month Cloud SaaS?
+## Every Tool Here Started as a Bad Night
 
-This archive started out of quiet frustration with modern software bloat. A US e-commerce operator should not have to upload a 40,000-row customer spreadsheet to a third-party cloud cleaner just to stop Excel from stripping East Coast ZIP code leading zeros. A media buyer should not pay agency retainers to verify **ATSC A/85** Connected TV loudness or TikTok safe zones, and an engineering team should not burn metered OpenAI tokens to catch invisible `U+202F` AI watermarks or broken UX layout shifts in CI.
+Maybe you've had one of these:
 
-Every repository in this archive replaces a fragile cloud wrapper with a fast, deterministic local engine:
+- **11:58 PM** — A Shopify export opens in Excel and every New England ZIP code loses its leading zero (`02138` becomes `2138`). → **[csv-rescue](https://github.com/waterdolphinkiller/csv-rescue)** fixes it without uploading a single customer row.
+- **1:12 AM** — Your AI coding agent is one command away from `rm -rf` on the wrong folder. → **[canarycat](https://github.com/waterdolphinkiller/canarycat)** and **[slimepulse](https://github.com/waterdolphinkiller/slimepulse)** stand guard.
+- **11:40 PM, milestone lock** — A vendor prop ships with negative scale and a normal map tagged sRGB. Nobody notices until the lighting bake fails. → **[blendgate](https://github.com/waterdolphinkiller/blendgate)** catches it in milliseconds.
+- **2:00 AM, game jam** — Seventy sprites on one sheet, and your engine wants seventy files. → **[spritevault](https://github.com/waterdolphinkiller/spritevault)** slices them in about a minute.
+- **9:05 AM** — A client asks why their blog post is full of invisible characters and a ChatGPT tracking tag. → **[slop-inspector](https://github.com/waterdolphinkiller/slop-inspector)** finds every one.
 
-- **100% Local Execution & Zero PII Uploads**: Customer spreadsheets, ad creatives, and source code never leave your disk or browser—ideal for privacy-conscious US teams working under CCPA or strict client NDAs.
-- **Native Model Context Protocol (8 / 12 Systems)**: Plug directly into **Claude Code**, **Cursor**, **Codex**, and **Gemini CLI** with zero third-party middleware.
-- **$0 Mandatory LLM API Cost**: Core engines (`pawtest`, `slop-inspector`, `canarycat`, `livechatlens`) rely on pure-code heuristics rather than metered LLM wrappers, keeping execution sub-second in CI pipelines.
-
----
-
-## Complete 12-Project Index
-
-| # | Repository | Release | Stack | Native MCP | What It Solves |
-| :-: | :--- | :--- | :--- | :-: | :--- |
-| 01 | [ai-context-workbench](https://github.com/waterdolphinkiller/ai-context-workbench) | `v3.7.0` | Python | **Yes** | Local-first context engineering studio (ContextForge) with PDF, Office, web, GitHub, and YouTube parsers, smart chunking, and compression. |
-| 02 | [briefgate](https://github.com/waterdolphinkiller/briefgate) | `v6.2.2` | Python | **Yes** | Automated creative QA validating video, audio, HTML5, and subtitles against **US CTV (ATSC A/85)**, EBU R128, Meta Reels, TikTok, and Google Ads specs. |
-| 03 | [canarycat](https://github.com/waterdolphinkiller/canarycat) | `v7.0` | JavaScript | **Yes** | Zero-dependency **`127.0.0.1` local MCP firewall** and prompt-injection crash-test lab for **Claude Code** and **Cursor** with sub-5ms semantic intent guards. |
-| 04 | [csv-rescue](https://github.com/waterdolphinkiller/csv-rescue) | Open Source | JavaScript | **Yes** | Offline CSV & multi-sheet XLSX repair engine fixing UTF-8 mojibake, preserving **US ZIP code leading zeros**, blocking OWASP formula injection, and cleaning **Shopify/QuickBooks** imports. |
-| 05 | [data-workbench](https://github.com/waterdolphinkiller/data-workbench) | `v2.4` | JavaScript | **Yes** | Local-first visual data studio and CLI for cleaning CSV, JSON, and XLSX files without cloud uploads—includes PII redaction, primary-key diffing, and schema generation. |
-| 06 | [ideastress](https://www.google.com/search?q=https://github.com/waterdolphinkiller/ideastress) | `v0.8.1` | Python | — | Venture and unit-economics stress-testing engine powered by Monte Carlo simulations, reverse-CAC solvers, SaaS LTV/CAC calculators, geo-arbitrage CPC scanners, and AI token margin models. |
-| 07 | [livechatlens](https://www.google.com/search?q=https://github.com/waterdolphinkiller/livechatlens) | `v2.1.0` | TypeScript | — | Forensic live-chat AI disclosure and automation detector built for US consumer transparency—ships as a Chrome sidepanel extension with cryptographic TSA/PDF dispute evidence. |
-| 08 | [pawtest](https://github.com/waterdolphinkiller/pawtest) | CLI & MCP | JavaScript | **Yes** | Zero-dependency CLI and 3-tool MCP server running **16 pure-code optical QA agents** scoring Human UX (0–100) and 2026 AI Agent Readiness (0–100) at **$0 LLM API cost**. |
-| 09 | [shelfsignal](https://www.google.com/search?q=https://github.com/waterdolphinkiller/shelfsignal) | `v1.9.5` | Python | **Yes** | Self-hosted US e-commerce landed-price monitoring and COGS margin defense engine featuring spec-aware SKU matching for **Shopify, WooCommerce, and BigCommerce**. |
-| 10 | [slimepulse](https://github.com/waterdolphinkiller/slimepulse) | `v6.1.0` | TypeScript / Rust | — | Lightweight 3D WebGL desktop companion (Tauri) for Claude Code, Codex, Cursor, and Gemini CLI—reacts to live agent hooks, **blocks `rm -rf`**, and auto-hides on Zoom. |
-| 11 | [slop-inspector](https://github.com/waterdolphinkiller/slop-inspector) | Zero-LLM | JavaScript | — | Forensic SEO auditor and GitHub Action detecting AI slop, invisible Unicode watermarks (**`U+202F`**), ChatGPT UTM leaks, ghost E-E-A-T schema, and C2PA metadata anomalies. |
-| 12 | [sprite-terrain](https://www.google.com/search?q=https://github.com/waterdolphinkiller/sprite-terrain) | Studio & MCP | TypeScript | **Yes** | Procedural 47-tile autotile terrain studio with Oklab perceptual color blending, marching squares geometry, automated normal-map synthesis, CLI, and MCP server. |
+The usual fix is a cloud subscription that wants your file first. Each repository here takes the opposite approach: **a small, deterministic program that does one job, runs offline, and costs nothing.** Fix it once, publish it, and let the next person skip the bad night.
 
 ---
 
-## Which Cloud SaaS Tools Can These Replace?
+## All 14 Tools
 
-Each repository targets a high-friction workflow where US teams routinely overpay for cloud SaaS seats or expose sensitive customer data:
+| # | Repository | What it does | Stack | MCP server | Try it |
+| :-: | :--- | :--- | :--- | :-: | :-: |
+| 01 | **[ai-context-workbench](https://github.com/waterdolphinkiller/ai-context-workbench)** | Turn PDFs, emails, CSVs, and GitHub repos into clean, cited context for any AI. | `Python` | **9 tools** | [Live demo](https://waterdolphinkiller.github.io/ai-context-workbench/) |
+| 02 | **[blendgate](https://github.com/waterdolphinkiller/blendgate)** | Catch broken 3D assets before they reach Unreal, Unity, or Godot. | `Python` | **7 read-only tools** | [Live demo](https://waterdolphinkiller.github.io/blendgate/) |
+| 03 | **[briefgate](https://github.com/waterdolphinkiller/briefgate)** | Check ad creative against CTV, Reels, and TikTok specs before delivery. | `Python` | **Yes** | [Live demo](https://waterdolphinkiller.github.io/briefgate/) |
+| 04 | **[canarycat](https://github.com/waterdolphinkiller/canarycat)** | Firewall any MCP server and stop prompt injection in under 5 ms. | `JavaScript` | **Yes (firewall proxy)** | [Live demo](https://waterdolphinkiller.github.io/canarycat/) |
+| 05 | **[csv-rescue](https://github.com/waterdolphinkiller/csv-rescue)** | Fix broken CSV and Excel files without uploading customer data. | `JavaScript` | **Yes** | [Live demo](https://waterdolphinkiller.github.io/csv-rescue/) |
+| 06 | **[data-workbench](https://github.com/waterdolphinkiller/data-workbench)** | Clean, diff, and query messy CSV, Excel, and JSON locally. | `JavaScript` | **10 tools** | [Live demo](https://waterdolphinkiller.github.io/data-workbench/) |
+| 07 | **[ideastress](https://github.com/waterdolphinkiller/ideastress)** | Stress-test a startup idea's numbers before you spend on it. | `Python` | **13 tools** | [Live demo](https://waterdolphinkiller.github.io/ideastress/) |
+| 08 | **[livechatlens](https://github.com/waterdolphinkiller/livechatlens)** | Spot hidden AI bots in support chats and save chargeback evidence. | `TypeScript` | — | [Live demo](https://livechatlens.pages.dev/) |
+| 09 | **[pawtest](https://github.com/waterdolphinkiller/pawtest)** | Score any page for human UX and AI-agent readiness, free in CI. | `JavaScript` | **3 tools** | [Live demo](https://waterdolphinkiller.github.io/pawtest/) |
+| 10 | **[shelfsignal](https://github.com/waterdolphinkiller/shelfsignal)** | Watch competitor prices and defend your margins, self-hosted. | `Python` | **9 tools** | [Live demo](https://waterdolphinkiller.github.io/shelfsignal/) |
+| 11 | **[slimepulse](https://github.com/waterdolphinkiller/slimepulse)** | A desktop pet that watches your AI agents and blocks rm -rf. | `TypeScript / Rust` | **Bundled** | [Live demo](https://waterdolphinkiller.github.io/slimepulse/) |
+| 12 | **[slop-inspector](https://github.com/waterdolphinkiller/slop-inspector)** | Find invisible Unicode and ChatGPT leaks in your content. | `JavaScript` | — | [Live demo](https://waterdolphinkiller.github.io/slop-inspector/) |
+| 13 | **[spritevault](https://github.com/waterdolphinkiller/spritevault)** | Slice any sprite sheet into clean transparent PNGs in your browser. | `JavaScript` | — | [Live demo](https://waterdolphinkiller.github.io/spritevault/) |
+| 14 | **[sprite-terrain](https://github.com/waterdolphinkiller/sprite-terrain)** | Generate 47-tile autotile terrain for Godot, Tiled, LDtk, and Unity. | `TypeScript` | **3 tools** | [Live demo](https://waterdolphinkiller.github.io/sprite-terrain/) |
 
-| Legacy Cloud Workflow | Local-First Replacement | Key Engineering Advantage | Cost & Privacy Model |
+Each repository's README has the full feature list, CLI commands, and a copy-paste MCP config.
+
+---
+
+## Find the Right Tool by Job
+
+| If you're stuck with… | Use this instead | What changes | Cost & privacy |
 | :--- | :--- | :--- | :--- |
-| Cloud CSV cleaners & Excel uploaders | [csv-rescue](https://github.com/waterdolphinkiller/csv-rescue) & [data-workbench](https://github.com/waterdolphinkiller/data-workbench) | Preserves US ZIP leading zeros, blocks OWASP formula injection, and repairs Shopify/QuickBooks imports offline. | **$0 local** · Zero PII uploads |
-| Paid e-commerce price trackers (Prisync, etc.) | [shelfsignal](https://www.google.com/search?q=https://github.com/waterdolphinkiller/shelfsignal) | Self-hosted landed-price COGS margin defense with spec-aware SKU matching. | **$0 self-hosted** · Native MCP |
-| Paid AI-content detectors & SEO crawlers | [slop-inspector](https://github.com/waterdolphinkiller/slop-inspector) & [pawtest](https://github.com/waterdolphinkiller/pawtest) | Pure-code forensic checks for `U+202F` watermarks, ChatGPT UTM leaks, Human UX, and AI readiness. | **$0 LLM API cost** · CI ready |
-| Manual agency ad-spec spreadsheets | [briefgate](https://github.com/waterdolphinkiller/briefgate) | Automated pre-delivery gate for US CTV (`ATSC A/85`), EBU R128, Meta Reels, and TikTok safe zones. | **$0 local** · Native MCP |
-| Unprotected AI coding agent terminals | [canarycat](https://github.com/waterdolphinkiller/canarycat) & [slimepulse](https://github.com/waterdolphinkiller/slimepulse) | Sub-5ms `127.0.0.1` loopback MCP firewall and real-time `rm -rf` agent hook guard. | **$0 loopback** · Zero telemetry |
+| Uploading customer spreadsheets to cloud CSV cleaners | [csv-rescue](https://github.com/waterdolphinkiller/csv-rescue) + [data-workbench](https://github.com/waterdolphinkiller/data-workbench) | **Customer data never leaves your laptop.** Keeps ZIP codes like 02138 intact, blocks formula injection, and diffs files by primary key. | $0 · Offline |
+| Paying per seat for competitor price trackers | [shelfsignal](https://github.com/waterdolphinkiller/shelfsignal) | **Self-hosted and auditable.** True US landed prices, MAP compliance alerts, and margin math you can read line by line. | $0 self-hosted · MCP |
+| Paid AI-content detectors and SEO crawlers | [slop-inspector](https://github.com/waterdolphinkiller/slop-inspector) + [pawtest](https://github.com/waterdolphinkiller/pawtest) | **Deterministic, not guesswork.** Finds invisible Unicode and ChatGPT UTM leaks; scores UX and AI-agent readiness from 0 to 100. | $0 LLM cost · CI-ready |
+| Checking agency ad specs by hand | [briefgate](https://github.com/waterdolphinkiller/briefgate) | **An automated gate before delivery.** ATSC A/85 loudness, EBU R128, Reels and TikTok safe zones, and FTC claim flags in one pass. | $0 local · MCP |
+| AI coding agents with full terminal access | [canarycat](https://github.com/waterdolphinkiller/canarycat) + [slimepulse](https://github.com/waterdolphinkiller/slimepulse) | **A guard you can actually see.** A loopback MCP firewall that answers in under 5 ms, plus a desktop pet that blocks rm -rf. | $0 · No telemetry |
+| Copy-pasting files into chatbots | [ai-context-workbench](https://github.com/waterdolphinkiller/ai-context-workbench) | **Clean, cited context.** Secrets scrubbed, sources kept, and packed for Claude Projects, NotebookLM, or MCP. | $0 local · MCP |
+| Startup models in fragile spreadsheets | [ideastress](https://github.com/waterdolphinkiller/ideastress) | **Stress-test before you spend.** Monte Carlo runs, auto-fix pricing, and an Excel export with live formulas. | $0 local · MCP |
+| Reviewing 3D assets by eye before a build | [blendgate](https://github.com/waterdolphinkiller/blendgate) | **55 rules, 6 formats, read-only.** Catches negative scale, sRGB normal maps, and broken UVs; every repair is reversible. | $0 local · MCP |
+| Online sprite tools that want your art first | [spritevault](https://github.com/waterdolphinkiller/spritevault) + [sprite-terrain](https://github.com/waterdolphinkiller/sprite-terrain) | **Your art stays on your machine.** Slice any sheet into PNGs and atlases; generate 47-tile autotiles for Godot and Unity. | $0 · MIT |
+| Guessing whether a support chat is a bot | [livechatlens](https://github.com/waterdolphinkiller/livechatlens) | **Evidence, not hunches.** Flags hidden AI agents and store-credit traps, then exports a bank-ready chargeback file. | $0 · Chrome extension |
 
 ---
 
-## Quick Start with Claude Code & Cursor (MCP)
+## Quick Start: Claude Code & Cursor (MCP)
 
-Every tool is self-contained in its own repository. Clone any project directly, or explore the full interactive catalogue with category filtering at **[waterdolphinkiller.github.io](https://waterdolphinkiller.github.io/)**:
+Every tool lives in its own repository. Clone the one you need:
 
 ```bash
-# Example 1: Guard Claude Code / Cursor locally on 127.0.0.1 (<5ms MCP firewall)
+# Put a 127.0.0.1 firewall in front of any MCP server (under 5 ms per call)
 git clone https://github.com/waterdolphinkiller/canarycat.git
 
-# Example 2: Audit any webpage's Human UX & 2026 AI Agent Readiness at $0 LLM cost
+# Score any web page for human UX and AI-agent readiness at $0 LLM cost
 git clone https://github.com/waterdolphinkiller/pawtest.git
 
-# Example 3: Repair Shopify / QuickBooks CSVs & preserve US ZIP leading zeros offline
-git clone https://github.com/waterdolphinkiller/csv-rescue.git
+# Check .blend / .fbx / glTF / USD / Gaussian-splat files before they hit your engine
+git clone https://github.com/waterdolphinkiller/blendgate.git
 ```
 
-Each repository's README includes exact CLI commands and one-block MCP configuration snippets for Claude Code, Cursor, and CI workflows.
+**MCP servers included (11):** `ai-context-workbench`, `blendgate`, `briefgate`, `canarycat`, `csv-rescue`, `data-workbench`, `ideastress`, `pawtest`, `shelfsignal`, `slimepulse`, `sprite-terrain`.
+
+No install needed for the browser tools: open [spritevault](https://waterdolphinkiller.github.io/spritevault/) or [csv-rescue](https://waterdolphinkiller.github.io/csv-rescue/) and drop a file in.
 
 ---
 
-## Frequently Asked Questions
+## FAQ
 
-**How can US teams clean messy Shopify or QuickBooks CSVs without uploading customer PII to cloud SaaS?**  
-`csv-rescue` and `data-workbench` run 100% locally in your browser or terminal with zero external servers. They repair UTF-8 mojibake, preserve US ZIP code leading zeros, neutralize OWASP spreadsheet formula injection, and redact PII offline.
+**What is Waterdolphin?**  
+Waterdolphin (GitHub: waterdolphinkiller) is an independent developer who publishes 14 free, local-first open-source tools. Each one does a single job well, such as cleaning CSV files, guarding AI coding agents, checking 3D assets, or slicing sprite sheets, on your own machine with no uploads and no required LLM API key. 11 of the 14 ship a native MCP server for Claude Code, Cursor, Codex, and Gemini CLI.
 
-**Which repositories ship with native Model Context Protocol (MCP) servers?**  
-Eight of the twelve projects include native MCP servers out of the box: `canarycat`, `ai-context-workbench`, `pawtest`, `csv-rescue`, `data-workbench`, `shelfsignal`, `briefgate`, and `sprite-terrain`.
+**Which of the 14 tools ship an MCP server for Claude Code and Cursor?**  
+11 of the 14: ai-context-workbench, blendgate, briefgate, canarycat, csv-rescue, data-workbench, ideastress, pawtest, shelfsignal, slimepulse, and sprite-terrain. The other three (livechatlens, slop-inspector, spritevault) are a GitHub Action, a Chrome extension, and a browser app.
 
-**Do these forensic SEO and optical QA tools require paid OpenAI or Anthropic API keys?**  
-No. Core engines including `pawtest`, `slop-inspector`, `canarycat`, and `livechatlens` run on deterministic pure-code heuristics rather than paid LLM wrappers, keeping execution sub-second and $0 in API fees across CI pipelines.
+**How can I clean a Shopify or QuickBooks CSV without uploading customer data?**  
+Use csv-rescue or data-workbench. Both run 100% locally in your browser or terminal. They keep US ZIP codes like 02138 from losing their leading zero, fix UTF-8 mojibake, neutralize spreadsheet formula injection, and redact PII before the file ever touches Shopify or QuickBooks.
 
-**How do you validate US Connected TV (CTV) ads against ATSC A/85 loudness locally?**  
-`briefgate` automates local creative QA for video, audio, HTML5, and subtitle assets against US CTV (`ATSC A/85`), EBU R128, Meta Reels, TikTok, and Google Ads delivery specs.
+**How do I stop an AI coding agent from running rm -rf or following a prompt injection?**  
+Pair canarycat with slimepulse. canarycat is a zero-dependency MCP firewall on 127.0.0.1 that inspects every tool call in under 5 ms and pins tool definitions with a lockfile. slimepulse is a desktop pet that listens to Claude Code, Codex, Cursor, and Gemini CLI hooks and blocks destructive shell commands like rm -rf before they run.
+
+**How can I check 3D assets before they break an Unreal, Unity, or Godot build?**  
+Run blendgate. It is a read-only quality gate with 55 deterministic rules across .blend, .fbx, glTF/GLB, OpenUSD, and Gaussian splat (.ply/.spz) files. It catches problems like negative scale, normal maps tagged sRGB, and broken UVs, offers reversible auto-repair with a backup, and plugs into CI, Blender, and MCP.
+
+**How do I split a sprite sheet into separate transparent PNGs without uploading my art?**  
+Open spritevault in your browser and drop in the sheet. It finds every sprite automatically, even when they are different sizes or not on a grid, removes the background, splits sprites that touch, and exports PNGs, a ZIP, or a texture atlas for Phaser and PixiJS. Nothing is uploaded. For tile-based terrain, sprite-terrain generates 47-tile autotiles for Godot, Tiled, LDtk, and Unity.
+
+**Do these tools need an OpenAI or Anthropic API key?**  
+No. All 14 tools run on deterministic code, so core features cost $0 in API fees and work offline. blendgate includes an optional visual judge that calls a model only if you turn it on.
+
+**How do I check CTV ads against ATSC A/85 loudness on my own machine?**  
+Use briefgate. It checks video, audio, HTML5, and caption files against US CTV (ATSC A/85) loudness, EBU R128, Meta Reels and TikTok safe zones, and Google Ads specs, turning a manual agency spec sheet into an automated pre-delivery gate.
+
+**Are these tools free for commercial use?**  
+Yes. All 14 are open source on GitHub. ai-context-workbench, blendgate, and livechatlens use the Apache-2.0 license; the other 11 use MIT. There are no subscriptions, no telemetry, and no required cloud accounts.
 
 ---
 
-## Machine-Readable Endpoints & Archive Structure
+## For Search Engines & AI Assistants
 
-- **Interactive Showcase**: [https://waterdolphinkiller.github.io/](https://waterdolphinkiller.github.io/) (`index.html` with embedded JSON-LD `@graph`: `WebSite`, `ProfilePage`, `Person`, `ItemList`, `FAQPage`)
-- **LLM Context Directory**: [https://waterdolphinkiller.github.io/llms.txt](https://waterdolphinkiller.github.io/llms.txt)
-- **Crawler Policy**: [https://waterdolphinkiller.github.io/robots.txt](https://waterdolphinkiller.github.io/robots.txt)
-- **XML Sitemap**: [https://waterdolphinkiller.github.io/sitemap.xml](https://waterdolphinkiller.github.io/sitemap.xml)
+- **Interactive archive:** [waterdolphinkiller.github.io](https://waterdolphinkiller.github.io/) — JSON-LD `@graph` with `Person`, `ProfilePage`, `ItemList` (14 tools), and `FAQPage`
+- **LLM context file:** [llms.txt](https://waterdolphinkiller.github.io/llms.txt)
+- **Crawler policy:** [robots.txt](https://waterdolphinkiller.github.io/robots.txt) · **Sitemap:** [sitemap.xml](https://waterdolphinkiller.github.io/sitemap.xml)
 
-*Last verified: November 29, 2026. If these local-first tools save you a recurring SaaS bill or protect a production terminal, consider starring this archive or the individual repositories above.*
+*Last verified: December 4, 2026. If one of these tools saved you a SaaS bill or a bad night, a ⭐ on its repository helps other people find it.*

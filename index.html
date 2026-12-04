@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Waterdolphin — 12 Local-First Open-Source Tools &amp; Zero-LLM MCP Servers</title>
-  <meta name="description" content="Independent engineering archive by Waterdolphin (waterdolphinkiller). 12 local-first, zero-LLM-cost open-source tools and 8 native MCP servers for US developers, Shopify/QuickBooks operators, forensic SEO teams, and CTV ad QA.">
-  <meta name="keywords" content="local-first developer tools, open-source MCP servers, Claude Code MCP firewall, Cursor security, offline Shopify CSV repair, zero-LLM forensic SEO auditor, ATSC A/85 CTV ad QA, PII-safe data workbench">
+  <title>Waterdolphin — 14 Free Local-First Dev Tools &amp; MCP Servers</title>
+  <meta name="description" content="14 free, open-source tools that run on your machine: MCP servers for Claude Code &amp; Cursor, offline CSV repair, SEO forensics, ad QA, and game-asset checks.">
+  <meta name="keywords" content="local-first developer tools, open-source MCP servers, Claude Code MCP firewall, Cursor prompt injection protection, offline Shopify CSV repair, forensic SEO auditor, ATSC A/85 CTV ad QA, 3D asset validator glTF USD, sprite sheet slicer, 47-tile autotile generator">
   <meta name="author" content="Waterdolphin (waterdolphinkiller)">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="revised" content="2026-11-29">
+  <meta name="revised" content="2026-12-04">
   <link rel="canonical" href="https://waterdolphinkiller.github.io/">
   <link rel="alternate" type="text/plain" href="https://waterdolphinkiller.github.io/llms.txt" title="LLM Context Directory">
 
@@ -16,12 +16,12 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://waterdolphinkiller.github.io/">
-  <meta property="og:title" content="Waterdolphin — 12 Local-First Open-Source Tools &amp; Zero-LLM MCP Servers">
-  <meta property="og:description" content="Stop paying cloud SaaS taxes for deterministic engineering work. Explore 12 offline, PII-safe open-source systems and 8 native MCP servers built for Claude Code, Cursor, US e-commerce, and broadcast QA.">
+  <meta property="og:title" content="Waterdolphin — 14 Free Local-First Dev Tools &amp; MCP Servers">
+  <meta property="og:description" content="Every tool here started as a bad night. 14 offline, privacy-first open-source tools and 11 native MCP servers for Claude Code, Cursor, US e-commerce data, ad QA, and game art.">
   <meta property="og:site_name" content="Waterdolphin Local-First Archive">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Waterdolphin — 12 Local-First Open-Source Tools &amp; MCP Servers">
-  <meta name="twitter:description" content="12 local-first, $0-API-cost open-source tools for Claude Code, Cursor, offline Shopify/QuickBooks CSV repair, forensic SEO, and US CTV ad compliance.">
+  <meta name="twitter:title" content="Waterdolphin — 14 Local-First Open-Source Tools &amp; MCP Servers">
+  <meta name="twitter:description" content="14 free, open-source tools that run on your machine: MCP servers for Claude Code &amp; Cursor, offline CSV repair, SEO forensics, ad QA, and game-asset checks.">
 
   <!-- Editorial Typography: Cormorant Garamond, Inter, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,26 +39,37 @@
         "url": "https://waterdolphinkiller.github.io/",
         "name": "Waterdolphin Local-First Archive",
         "inLanguage": "en-US",
-        "publisher": { "@id": "https://waterdolphinkiller.github.io/#person" }
+        "publisher": {
+          "@id": "https://waterdolphinkiller.github.io/#person"
+        }
       },
       {
-        "@type": ["ProfilePage", "CollectionPage"],
+        "@type": [
+          "ProfilePage",
+          "CollectionPage"
+        ],
         "@id": "https://waterdolphinkiller.github.io/#profile",
         "url": "https://waterdolphinkiller.github.io/",
-        "name": "Waterdolphin — 12 Local-First Open-Source Tools & Zero-LLM MCP Servers",
-        "description": "Independent open-source engineering archive featuring 12 local-first utilities and 8 native Model Context Protocol (MCP) servers built for US developers, e-commerce operators, forensic SEO auditors, and CTV ad compliance teams.",
+        "name": "Waterdolphin — 14 Local-First Open-Source Tools & MCP Servers",
+        "description": "Independent open-source archive of 14 local-first tools, 11 with native Model Context Protocol (MCP) servers, for AI coding agents, US e-commerce data, forensic SEO, ad QA, and 3D and 2D game assets.",
         "inLanguage": "en-US",
         "datePublished": "2026-01-15",
-        "dateModified": "2026-11-29",
-        "isPartOf": { "@id": "https://waterdolphinkiller.github.io/#website" },
-        "mainEntity": { "@id": "https://waterdolphinkiller.github.io/#person" },
+        "dateModified": "2026-12-04",
+        "isPartOf": {
+          "@id": "https://waterdolphinkiller.github.io/#website"
+        },
+        "mainEntity": {
+          "@id": "https://waterdolphinkiller.github.io/#person"
+        },
         "about": [
           "Local-First Software",
           "Model Context Protocol (MCP)",
-          "Claude Code Security",
+          "Claude Code and Cursor Security",
           "Forensic SEO Auditing",
           "Offline CSV and XLSX Repair",
-          "US CTV Broadcast Compliance (ATSC A/85)"
+          "US CTV Ad Compliance (ATSC A/85)",
+          "3D Asset Quality Assurance",
+          "Sprite Sheet and Tileset Tools"
         ]
       },
       {
@@ -70,196 +81,481 @@
         "sameAs": [
           "https://github.com/waterdolphinkiller"
         ],
-        "jobTitle": "Independent Systems Engineer",
+        "jobTitle": "Independent Open-Source Developer",
         "knowsAbout": [
           "Model Context Protocol (MCP)",
           "Local-First Software Architecture",
-          "Forensic SEO and AI Slop Detection",
           "AI Coding Agent Security",
+          "Forensic SEO and AI Content Detection",
           "PII-Safe Offline Data Engineering",
-          "US Broadcast and CTV Ad Compliance (ATSC A/85)"
+          "US Broadcast and CTV Ad Compliance (ATSC A/85)",
+          "3D Asset Pipelines (glTF, OpenUSD, Gaussian Splatting)",
+          "2D Game Art Tooling"
         ]
       },
       {
         "@type": "ItemList",
         "@id": "https://waterdolphinkiller.github.io/#projects",
-        "name": "12 Local-First Open-Source Systems",
-        "numberOfItems": 12,
+        "name": "14 Local-First Open-Source Tools",
+        "numberOfItems": 14,
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "item": {
-              "@type": "SoftwareSourceCode",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#ai-context-workbench",
               "name": "ai-context-workbench",
+              "url": "https://waterdolphinkiller.github.io/ai-context-workbench/",
               "codeRepository": "https://github.com/waterdolphinkiller/ai-context-workbench",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/ai-context-workbench"
+              ],
               "programmingLanguage": "Python",
-              "version": "3.7.0",
+              "softwareVersion": "3.7.0",
+              "license": "https://spdx.org/licenses/Apache-2.0.html",
               "applicationCategory": "DeveloperApplication",
               "operatingSystem": "macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Local-first context engineering workbench (ContextForge) with PDF, Office, web, GitHub, and YouTube parsers, smart chunking, compression, and native MCP server."
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "Turns PDFs, emails, CSVs, and GitHub repos into clean, citation-backed, secret-scrubbed context packs for Claude, ChatGPT, Gemini, Cursor, and NotebookLM.",
+              "featureList": "Native Model Context Protocol (MCP) server (9 tools)"
             }
           },
           {
             "@type": "ListItem",
             "position": 2,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "briefgate",
-              "codeRepository": "https://github.com/waterdolphinkiller/briefgate",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#blendgate",
+              "name": "blendgate",
+              "url": "https://waterdolphinkiller.github.io/blendgate/",
+              "codeRepository": "https://github.com/waterdolphinkiller/blendgate",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/blendgate"
+              ],
               "programmingLanguage": "Python",
-              "version": "6.2.2",
+              "softwareVersion": "0.1.0",
+              "license": "https://spdx.org/licenses/Apache-2.0.html",
               "applicationCategory": "MultimediaApplication",
               "operatingSystem": "macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Automated creative QA and delivery compliance engine validating video, audio, HTML5, and subtitle assets against US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads specs."
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "A read-only quality gate for 3D assets: 55 deterministic rules across .blend, .fbx, glTF/GLB, OpenUSD, and Gaussian splats (.ply/.spz), with reversible auto-repair, before files reach Unreal, Unity, Godot, or WebGPU.",
+              "featureList": "Native Model Context Protocol (MCP) server (7 read-only tools)"
             }
           },
           {
             "@type": "ListItem",
             "position": 3,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "canarycat",
-              "codeRepository": "https://github.com/waterdolphinkiller/canarycat",
-              "programmingLanguage": "JavaScript",
-              "version": "7.0",
-              "applicationCategory": "SecurityApplication",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#briefgate",
+              "name": "briefgate",
+              "url": "https://waterdolphinkiller.github.io/briefgate/",
+              "codeRepository": "https://github.com/waterdolphinkiller/briefgate",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/briefgate"
+              ],
+              "programmingLanguage": "Python",
+              "softwareVersion": "6.2.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "MultimediaApplication",
               "operatingSystem": "macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Zero-dependency local MCP firewall and prompt-injection crash-test lab for Claude Code and Cursor. Runs strictly on 127.0.0.1 with sub-5ms semantic intent guards."
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "Pre-delivery QA for ad creative: checks video, audio, HTML5, and captions against US CTV (ATSC A/85) loudness, EBU R128, Meta Reels and TikTok safe zones, and FTC claim rules, with zero uploads.",
+              "featureList": "Native Model Context Protocol (MCP) server (Yes)"
             }
           },
           {
             "@type": "ListItem",
             "position": 4,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "csv-rescue",
-              "codeRepository": "https://github.com/waterdolphinkiller/csv-rescue",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#canarycat",
+              "name": "canarycat",
+              "url": "https://waterdolphinkiller.github.io/canarycat/",
+              "codeRepository": "https://github.com/waterdolphinkiller/canarycat",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/canarycat"
+              ],
               "programmingLanguage": "JavaScript",
-              "applicationCategory": "BusinessApplication",
-              "operatingSystem": "Web, macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Offline CSV and multi-sheet XLSX diagnostic and repair engine. Fixes UTF-8 mojibake, preserves US ZIP code leading zeros, blocks OWASP formula injection, and cleans Shopify/QuickBooks imports."
+              "softwareVersion": "7.0.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "SecurityApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "A zero-dependency MCP firewall that runs on 127.0.0.1 in front of any MCP server, blocks prompt-injection attempts in under 5 ms, and pins tool definitions with a lockfile for Claude Code and Cursor.",
+              "featureList": "Native Model Context Protocol (MCP) server (Yes (firewall proxy))"
             }
           },
           {
             "@type": "ListItem",
             "position": 5,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "data-workbench",
-              "codeRepository": "https://github.com/waterdolphinkiller/data-workbench",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#csv-rescue",
+              "name": "csv-rescue",
+              "url": "https://waterdolphinkiller.github.io/csv-rescue/",
+              "codeRepository": "https://github.com/waterdolphinkiller/csv-rescue",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/csv-rescue"
+              ],
               "programmingLanguage": "JavaScript",
-              "version": "2.4",
-              "applicationCategory": "DeveloperApplication",
+              "softwareVersion": "2.4.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "BusinessApplication",
               "operatingSystem": "Web, macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Local-first visual data studio and CLI for cleaning CSV, JSON, and XLSX files without cloud uploads. Includes PII redaction, primary-key diffing, schema generation, and MCP workflows."
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "Repairs broken CSV and multi-sheet .xlsx files in your browser: keeps US ZIP codes like 02138 intact, fixes UTF-8 mojibake, and blocks spreadsheet formula injection before a Shopify or QuickBooks import.",
+              "featureList": "Native Model Context Protocol (MCP) server (Yes)"
             }
           },
           {
             "@type": "ListItem",
             "position": 6,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "ideastress",
-              "codeRepository": "https://github.com/waterdolphinkiller/ideastress",
-              "programmingLanguage": "Python",
-              "version": "0.8.1",
-              "applicationCategory": "FinanceApplication",
-              "operatingSystem": "macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Venture and unit-economics stress-testing engine powered by Monte Carlo simulations, reverse-CAC solvers, SaaS LTV/CAC calculators, geo-arbitrage CPC scanners, and AI token margin models."
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#data-workbench",
+              "name": "data-workbench",
+              "url": "https://waterdolphinkiller.github.io/data-workbench/",
+              "codeRepository": "https://github.com/waterdolphinkiller/data-workbench",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/data-workbench"
+              ],
+              "programmingLanguage": "JavaScript",
+              "softwareVersion": "2.4.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "A local visual data studio for messy CSV, Excel, and JSON: a 100k-row columnar engine, primary-key diffs, a built-in SQL engine, PII redaction, a CLI, and a 10-tool MCP server.",
+              "featureList": "Native Model Context Protocol (MCP) server (10 tools)"
             }
           },
           {
             "@type": "ListItem",
             "position": 7,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "livechatlens",
-              "codeRepository": "https://github.com/waterdolphinkiller/livechatlens",
-              "programmingLanguage": "TypeScript",
-              "version": "2.1.0",
-              "applicationCategory": "BrowserApplication",
-              "operatingSystem": "Chrome, Chromium",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Forensic live-chat AI disclosure and automation detector built for US consumer transparency. Ships with a Chrome sidepanel extension and cryptographic TSA/PDF dispute evidence."
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#ideastress",
+              "name": "ideastress",
+              "url": "https://waterdolphinkiller.github.io/ideastress/",
+              "codeRepository": "https://github.com/waterdolphinkiller/ideastress",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/ideastress"
+              ],
+              "programmingLanguage": "Python",
+              "softwareVersion": "0.9.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "Stress-tests a startup idea before you spend money on it: 10 live calculators, a 1,000-run Monte Carlo, auto-fix pricing, an Excel export with live formulas, and a 13-tool MCP server.",
+              "featureList": "Native Model Context Protocol (MCP) server (13 tools)"
             }
           },
           {
             "@type": "ListItem",
             "position": 8,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "pawtest",
-              "codeRepository": "https://github.com/waterdolphinkiller/pawtest",
-              "programmingLanguage": "JavaScript",
-              "applicationCategory": "DeveloperApplication",
-              "operatingSystem": "macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Zero-dependency CLI and 3-tool MCP server running 16 pure-code optical QA agents that audit Human UX (0-100) and 2026 AI Agent Readiness (0-100) at $0 LLM API cost."
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#livechatlens",
+              "name": "livechatlens",
+              "url": "https://livechatlens.pages.dev/",
+              "codeRepository": "https://github.com/waterdolphinkiller/livechatlens",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/livechatlens"
+              ],
+              "programmingLanguage": "TypeScript",
+              "softwareVersion": "2.1.0",
+              "license": "https://spdx.org/licenses/Apache-2.0.html",
+              "applicationCategory": "BrowserApplication",
+              "operatingSystem": "Chrome, Chromium",
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "A free Chrome side-panel extension that spots hidden AI bots in US live-chat support, flags store-credit traps and California AB 1609 issues, and exports bank-ready chargeback evidence (PDF + SHA-256 ZIP)."
             }
           },
           {
             "@type": "ListItem",
             "position": 9,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "shelfsignal",
-              "codeRepository": "https://github.com/waterdolphinkiller/shelfsignal",
-              "programmingLanguage": "Python",
-              "version": "1.9.5",
-              "applicationCategory": "BusinessApplication",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#pawtest",
+              "name": "pawtest",
+              "url": "https://waterdolphinkiller.github.io/pawtest/",
+              "codeRepository": "https://github.com/waterdolphinkiller/pawtest",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/pawtest"
+              ],
+              "programmingLanguage": "JavaScript",
+              "softwareVersion": "3.1.1",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
               "operatingSystem": "macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Compliant US e-commerce landed-price monitoring and COGS margin defense engine featuring spec-aware SKU matching, Shopify/WooCommerce/BigCommerce adapters, and an MCP server."
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "Sixteen pure-code QA agents score any web page for human UX (0-100) and AI-agent readiness (0-100). No LLM calls, so it runs free in CI, with a CLI and a 3-tool MCP server.",
+              "featureList": "Native Model Context Protocol (MCP) server (3 tools)"
             }
           },
           {
             "@type": "ListItem",
             "position": 10,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "slimepulse",
-              "codeRepository": "https://github.com/waterdolphinkiller/slimepulse",
-              "programmingLanguage": "TypeScript",
-              "version": "6.1.0",
-              "applicationCategory": "DeveloperApplication",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#shelfsignal",
+              "name": "shelfsignal",
+              "url": "https://waterdolphinkiller.github.io/shelfsignal/",
+              "codeRepository": "https://github.com/waterdolphinkiller/shelfsignal",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/shelfsignal"
+              ],
+              "programmingLanguage": "Python",
+              "softwareVersion": "1.3.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "BusinessApplication",
               "operatingSystem": "macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Lightweight 3D WebGL desktop companion built with Tauri and Rust for Claude Code, Codex, Cursor, and Gemini CLI. Reacts to agent hooks in real time, blocks rm -rf, and hides on Zoom."
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "Self-hosted competitor price monitoring for DTC brands: true US landed prices, MAP compliance alerts, and deterministic COGS margin defense, with a 9-tool MCP server.",
+              "featureList": "Native Model Context Protocol (MCP) server (9 tools)"
             }
           },
           {
             "@type": "ListItem",
             "position": 11,
             "item": {
-              "@type": "SoftwareSourceCode",
-              "name": "slop-inspector",
-              "codeRepository": "https://github.com/waterdolphinkiller/slop-inspector",
-              "programmingLanguage": "JavaScript",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#slimepulse",
+              "name": "slimepulse",
+              "url": "https://waterdolphinkiller.github.io/slimepulse/",
+              "codeRepository": "https://github.com/waterdolphinkiller/slimepulse",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/slimepulse"
+              ],
+              "programmingLanguage": "TypeScript / Rust",
+              "softwareVersion": "6.2.0",
+              "license": "https://spdx.org/licenses/MIT.html",
               "applicationCategory": "DeveloperApplication",
-              "operatingSystem": "macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Forensic SEO auditor and GitHub Action detecting AI slop, invisible Unicode watermarks (U+202F), ChatGPT UTM leaks, ghost E-E-A-T schema, and C2PA metadata anomalies."
+              "operatingSystem": "Windows, macOS, Linux",
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "A lightweight 3D desktop pet that reacts live to Claude Code, Codex, Cursor, and Gemini CLI, blocks risky commands like rm -rf, and hides itself on Zoom calls. Installers for Windows, macOS, and Linux.",
+              "featureList": "Native Model Context Protocol (MCP) server (Bundled)"
             }
           },
           {
             "@type": "ListItem",
             "position": 12,
             "item": {
-              "@type": "SoftwareSourceCode",
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#slop-inspector",
+              "name": "slop-inspector",
+              "url": "https://waterdolphinkiller.github.io/slop-inspector/",
+              "codeRepository": "https://github.com/waterdolphinkiller/slop-inspector",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/slop-inspector"
+              ],
+              "programmingLanguage": "JavaScript",
+              "softwareVersion": "5.3.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "A zero-LLM forensic SEO auditor and GitHub Action that finds invisible Unicode (zero-width characters, stray U+202F), ChatGPT UTM leaks, ghost E-E-A-T schema, and C2PA metadata in published pages."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "item": {
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#spritevault",
+              "name": "spritevault",
+              "url": "https://waterdolphinkiller.github.io/spritevault/",
+              "codeRepository": "https://github.com/waterdolphinkiller/spritevault",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/spritevault"
+              ],
+              "programmingLanguage": "JavaScript",
+              "softwareVersion": "1.1.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DesignApplication",
+              "operatingSystem": "Web",
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "Drop in a sprite sheet and get every sprite back as a clean, transparent PNG: auto-detected, background removed, touching sprites split, plus a texture atlas for Phaser and PixiJS. Your art never leaves the browser."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "item": {
+              "@type": [
+                "SoftwareApplication",
+                "SoftwareSourceCode"
+              ],
+              "@id": "https://waterdolphinkiller.github.io/#sprite-terrain",
               "name": "sprite-terrain",
+              "url": "https://waterdolphinkiller.github.io/sprite-terrain/",
               "codeRepository": "https://github.com/waterdolphinkiller/sprite-terrain",
+              "sameAs": [
+                "https://github.com/waterdolphinkiller/sprite-terrain"
+              ],
               "programmingLanguage": "TypeScript",
+              "softwareVersion": "0.4.0",
+              "license": "https://spdx.org/licenses/MIT.html",
               "applicationCategory": "DesignApplication",
               "operatingSystem": "Web, macOS, Windows, Linux",
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-              "description": "Procedural 47-tile autotile terrain studio featuring Oklab perceptual color blending, marching squares geometry, automated normal-map synthesis, CLI, and MCP server."
+              "isAccessibleForFree": true,
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "author": {
+                "@id": "https://waterdolphinkiller.github.io/#person"
+              },
+              "description": "Generates 47-tile blob autotiles for 2D pixel terrain, with normal maps, colliders, and animated water, ready for Godot 4, Tiled, LDtk, Unity 2D, and RPG Maker.",
+              "featureList": "Native Model Context Protocol (MCP) server (3 tools)"
             }
           }
         ]
@@ -270,50 +566,74 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How can US teams clean messy Shopify or QuickBooks CSVs without uploading customer PII to cloud SaaS?",
+            "name": "What is Waterdolphin?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "csv-rescue and data-workbench execute 100% locally in your browser or terminal with zero external servers. They repair UTF-8 mojibake, preserve US ZIP code leading zeros, neutralize OWASP spreadsheet formula injection, and redact PII before files touch Shopify or QuickBooks."
+              "text": "Waterdolphin (GitHub: waterdolphinkiller) is an independent developer who publishes 14 free, local-first open-source tools. Each one does a single job well, such as cleaning CSV files, guarding AI coding agents, checking 3D assets, or slicing sprite sheets, on your own machine with no uploads and no required LLM API key. 11 of the 14 ship a native MCP server for Claude Code, Cursor, Codex, and Gemini CLI."
             }
           },
           {
             "@type": "Question",
-            "name": "Which open-source MCP servers here work out of the box with Claude Code and Cursor?",
+            "name": "Which of the 14 tools ship an MCP server for Claude Code and Cursor?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Eight of the twelve repositories ship with native Model Context Protocol (MCP) servers: canarycat (127.0.0.1 MCP firewall), ai-context-workbench (context packing), pawtest (16 optical QA agents), csv-rescue, data-workbench, shelfsignal, briefgate, and sprite-terrain."
+              "text": "11 of the 14: ai-context-workbench, blendgate, briefgate, canarycat, csv-rescue, data-workbench, ideastress, pawtest, shelfsignal, slimepulse, and sprite-terrain. The other three (livechatlens, slop-inspector, spritevault) are a GitHub Action, a Chrome extension, and a browser app."
             }
           },
           {
             "@type": "Question",
-            "name": "Do these forensic SEO and optical QA tools require paid OpenAI or Anthropic API keys?",
+            "name": "How can I clean a Shopify or QuickBooks CSV without uploading customer data?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Core engines including pawtest, slop-inspector, canarycat, and livechatlens run on deterministic pure-code heuristics rather than paid LLM wrappers, keeping execution sub-second and $0 in API fees across CI pipelines."
+              "text": "Use csv-rescue or data-workbench. Both run 100% locally in your browser or terminal. They keep US ZIP codes like 02138 from losing their leading zero, fix UTF-8 mojibake, neutralize spreadsheet formula injection, and redact PII before the file ever touches Shopify or QuickBooks."
             }
           },
           {
             "@type": "Question",
-            "name": "How do you validate US Connected TV (CTV) ads against ATSC A/85 loudness and safe-zone specs locally?",
+            "name": "How do I stop an AI coding agent from running rm -rf or following a prompt injection?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "briefgate automates local creative QA for video, audio, HTML5, and subtitles against US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads specifications, turning manual agency spec sheets into an automated pre-delivery gate."
+              "text": "Pair canarycat with slimepulse. canarycat is a zero-dependency MCP firewall on 127.0.0.1 that inspects every tool call in under 5 ms and pins tool definitions with a lockfile. slimepulse is a desktop pet that listens to Claude Code, Codex, Cursor, and Gemini CLI hooks and blocks destructive shell commands like rm -rf before they run."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the safest way to stop prompt injection and destructive rm -rf commands in AI coding agents?",
+            "name": "How can I check 3D assets before they break an Unreal, Unity, or Godot build?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pair canarycat with slimepulse. canarycat runs a zero-dependency 127.0.0.1 loopback MCP firewall with sub-5ms semantic intent guards for Claude Code and Cursor, while slimepulse monitors live agent hooks on your desktop and intercepts destructive shell commands like rm -rf."
+              "text": "Run blendgate. It is a read-only quality gate with 55 deterministic rules across .blend, .fbx, glTF/GLB, OpenUSD, and Gaussian splat (.ply/.spz) files. It catches problems like negative scale, normal maps tagged sRGB, and broken UVs, offers reversible auto-repair with a backup, and plugs into CI, Blender, and MCP."
             }
           },
           {
             "@type": "Question",
-            "name": "Are these 12 repositories free for commercial US agency and startup workflows?",
+            "name": "How do I split a sprite sheet into separate transparent PNGs without uploading my art?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. All twelve projects are published as open-source repositories on GitHub under github.com/waterdolphinkiller with zero subscription walls, zero telemetry trackers, and zero mandatory cloud accounts."
+              "text": "Open spritevault in your browser and drop in the sheet. It finds every sprite automatically, even when they are different sizes or not on a grid, removes the background, splits sprites that touch, and exports PNGs, a ZIP, or a texture atlas for Phaser and PixiJS. Nothing is uploaded. For tile-based terrain, sprite-terrain generates 47-tile autotiles for Godot, Tiled, LDtk, and Unity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do these tools need an OpenAI or Anthropic API key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. All 14 tools run on deterministic code, so core features cost $0 in API fees and work offline. blendgate includes an optional visual judge that calls a model only if you turn it on."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I check CTV ads against ATSC A/85 loudness on my own machine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use briefgate. It checks video, audio, HTML5, and caption files against US CTV (ATSC A/85) loudness, EBU R128, Meta Reels and TikTok safe zones, and Google Ads specs, turning a manual agency spec sheet into an automated pre-delivery gate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are these tools free for commercial use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All 14 are open source on GitHub. ai-context-workbench, blendgate, and livechatlens use the Apache-2.0 license; the other 11 use MIT. There are no subscriptions, no telemetry, and no required cloud accounts."
             }
           }
         ]
@@ -823,7 +1143,7 @@
     }
 
     /* ==========================================================================
-       4. Selected Works (01 — 12) Interactive Catalogue
+       4. All 14 Tools (01 — 14) Interactive Catalogue
        ========================================================================== */
     .catalogue {
       padding: clamp(56px, 7vw, 96px) 0;
@@ -1209,6 +1529,75 @@
         transform: none !important;
       }
     }
+
+    /* ==========================================================================
+       14-tool update (Dec 2026): story list, card hook line, dual card links
+       ========================================================================== */
+    .night-list {
+      list-style: none;
+      margin: 4px 0 22px;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .night-list li {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 14px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+    }
+
+    .night-time {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      padding-top: 3px;
+      white-space: nowrap;
+    }
+
+    .night-list a,
+    .section-capsule a {
+      color: var(--ink);
+      font-weight: 500;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .night-list a:hover,
+    .section-capsule a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .card .card-hook {
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .card-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .card-links .card-link {
+      justify-content: flex-start;
+      gap: 8px;
+    }
+
+    @media (max-width: 640px) {
+      .night-list li {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
   </style>
   <noscript>
     <style>
@@ -1230,8 +1619,8 @@
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#manifesto">Manifesto</a>
-        <a href="#catalogue">12 Tools</a>
-        <a href="#replacements">SaaS Alternatives</a>
+        <a href="#catalogue">14 Tools</a>
+        <a href="#replacements">Find by Job</a>
         <a href="#faq">FAQ</a>
         <a href="https://github.com/waterdolphinkiller" target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
@@ -1253,10 +1642,10 @@
             <div class="eyebrow">Independent Open-Source Studio</div>
             <h1>Local-first software built for <em>precision</em>, privacy, and zero SaaS bloat.</h1>
             <p class="hero-lead">
-              Twelve open-source utilities engineered for developers, e-commerce operators, and media teams who refuse to upload sensitive data to cloud wrappers or pay recurring API taxes for deterministic work.
+              Fourteen free, open-source tools for developers, store operators, ad teams, and game artists who would rather not upload private files to a cloud wrapper, or pay a monthly API bill for work a deterministic program can do for free.
             </p>
             <div class="hero-actions">
-              <a href="#catalogue" class="btn-primary">Explore All 12 Projects ↓</a>
+              <a href="#catalogue" class="btn-primary">Explore All 14 Tools ↓</a>
               <button class="btn-detonate" id="btn-detonate" type="button">DETONATE ✦</button>
               <button class="btn-sfx" id="btn-sfx" type="button" aria-pressed="true" title="Toggle cinematic explosion audio">
                 <span class="sfx-dot" aria-hidden="true"></span>
@@ -1306,395 +1695,575 @@
       </div>
     </section>
 
-    <!-- 3. The Manifesto (Story-Driven GEO & Engineering Narrative) -->
+    <!-- 3. The Origin Story (story-first, answer-first for search and AI engines) -->
     <section class="story" id="manifesto" aria-labelledby="manifesto-title">
       <div class="wrap story-grid reveal">
         <div>
           <div class="eyebrow">The Origin Story</div>
-          <h2 id="manifesto-title">Why build 12 local-first tools instead of another $99/month cloud SaaS?</h2>
-          <div class="freshness-note">Archive verified · <time datetime="2026-11-29">Nov 29, 2026</time></div>
+          <h2 id="manifesto-title">Why 14 small local tools instead of one more $99/month SaaS?</h2>
+          <div class="freshness-note">Archive verified · <time datetime="2026-12-04">Dec 4, 2026</time></div>
         </div>
         <div class="story-body">
           <p class="answer-capsule">
-            <strong>Waterdolphin</strong> is an independent open-source archive of <strong>12 local-first engineering tools</strong> and <strong>8 native Model Context Protocol (MCP) servers</strong> built for US developers, Shopify and QuickBooks operators, forensic SEO teams, and CTV ad agencies. Every system runs strictly on your machine with zero PII cloud uploads and $0 mandatory LLM API fees.
+            <strong>Waterdolphin</strong> (GitHub: <code>waterdolphinkiller</code>) is an independent open-source archive of <strong>14 local-first tools</strong>. <strong>11 of them ship a native Model Context Protocol (MCP) server</strong> for Claude Code, Cursor, Codex, and Gemini CLI. Every tool runs on your own machine: no uploads, no telemetry, and no required LLM API key.
           </p>
-          <p>
-            This archive started out of quiet frustration with modern software bloat. A US e-commerce operator should not have to upload a 40,000-row customer spreadsheet to a third-party cloud cleaner just to stop Excel from stripping East Coast ZIP code leading zeros. A media buyer should not pay agency retainers to verify <strong>ATSC A/85</strong> Connected TV loudness or TikTok safe zones, and an engineering team should not burn metered OpenAI tokens to catch invisible <code>U+202F</code> AI watermarks or broken UX layout shifts in CI.
-          </p>
-          <p>
-            Each repository here replaces a fragile cloud wrapper with a deterministic local engine. From <strong>canarycat</strong>—a zero-dependency <code>127.0.0.1</code> loopback firewall guarding <strong>Claude Code</strong> and <strong>Cursor</strong> in under 5 milliseconds—to <strong>pawtest</strong> running 16 pure-code optical QA agents at zero API cost, the rule is simple: <strong>your data stays on your disk, your latency stays sub-second, and your tools plug straight into MCP.</strong>
-          </p>
-          <div class="proof-strip" aria-label="Archive engineering metrics">
+          <p>Every tool here started as a bad night. Maybe you&rsquo;ve had one of these:</p>
+          <ul class="night-list">
+            <li><span class="night-time">11:58 PM</span><span>A Shopify export opens in Excel and every New England ZIP code loses its leading zero (<code>02138</code> becomes <code>2138</code>). <a href="https://github.com/waterdolphinkiller/csv-rescue" target="_blank" rel="noopener">csv-rescue</a> fixes it without uploading a single customer row.</span></li>
+            <li><span class="night-time">1:12 AM</span><span>Your AI coding agent is one command away from <code>rm -rf</code> on the wrong folder. <a href="https://github.com/waterdolphinkiller/canarycat" target="_blank" rel="noopener">canarycat</a> and <a href="https://github.com/waterdolphinkiller/slimepulse" target="_blank" rel="noopener">slimepulse</a> stand guard.</span></li>
+            <li><span class="night-time">11:40 PM</span><span>Milestone lock. A vendor prop ships with negative scale and a normal map tagged sRGB, and nobody notices until the lighting bake fails. <a href="https://github.com/waterdolphinkiller/blendgate" target="_blank" rel="noopener">blendgate</a> catches it in milliseconds.</span></li>
+            <li><span class="night-time">2:00 AM</span><span>Game jam. Seventy sprites on one sheet, and your engine wants seventy files. <a href="https://github.com/waterdolphinkiller/spritevault" target="_blank" rel="noopener">spritevault</a> slices them in about a minute.</span></li>
+            <li><span class="night-time">9:05 AM</span><span>A client asks why their blog post is full of invisible characters and a ChatGPT tracking tag. <a href="https://github.com/waterdolphinkiller/slop-inspector" target="_blank" rel="noopener">slop-inspector</a> finds every one.</span></li>
+          </ul>
+          <p>The usual fix is a cloud subscription that wants your file first. Each repository here takes the opposite approach: <strong>a small, deterministic program that does one job, runs offline, and costs nothing.</strong> Fix it once, publish it, and let the next person skip the bad night.</p>
+          <div class="proof-strip" aria-label="Archive at a glance">
             <div class="proof-stat">
-              <span class="proof-num">12</span>
-              <span class="proof-label">Open-Source Systems</span>
+              <span class="proof-num">14</span>
+              <span class="proof-label">Open-Source Tools</span>
             </div>
             <div class="proof-stat">
-              <span class="proof-num">8 / 12</span>
+              <span class="proof-num">11 / 14</span>
               <span class="proof-label">Native MCP Servers</span>
             </div>
             <div class="proof-stat">
               <span class="proof-num">$0</span>
-              <span class="proof-label">Mandatory LLM API Cost</span>
+              <span class="proof-label">Required LLM API Cost</span>
             </div>
             <div class="proof-stat">
-              <span class="proof-num">&lt;5ms</span>
-              <span class="proof-label">Loopback Guard Latency</span>
+              <span class="proof-num">0</span>
+              <span class="proof-label">Uploads Required</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. Complete 12-Project Catalogue -->
+    <!-- 4. Complete 14-Project Catalogue -->
     <section class="catalogue" id="catalogue" aria-labelledby="catalogue-title">
       <div class="wrap">
         <div class="section-head reveal">
           <div>
             <div class="eyebrow">Complete Index</div>
-            <h2 id="catalogue-title">Selected Works (01 — 12)</h2>
+            <h2 id="catalogue-title">All 14 Tools (01 — 14)</h2>
           </div>
           <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
-            <button class="filter-btn is-active" type="button" data-filter="all">All (12)</button>
-            <button class="filter-btn" type="button" data-filter="mcp">AI &amp; MCP</button>
-            <button class="filter-btn" type="button" data-filter="qa">Forensic QA</button>
-            <button class="filter-btn" type="button" data-filter="data">Data &amp; Finance</button>
-            <button class="filter-btn" type="button" data-filter="creative">3D &amp; Creative</button>
+            <button class="filter-btn is-active" type="button" data-filter="all">All (14)</button>
+            <button class="filter-btn" type="button" data-filter="mcp">AI Agents &amp; MCP (3)</button>
+            <button class="filter-btn" type="button" data-filter="qa">QA &amp; Forensics (4)</button>
+            <button class="filter-btn" type="button" data-filter="data">Data &amp; Commerce (4)</button>
+            <button class="filter-btn" type="button" data-filter="creative">3D &amp; Game Art (3)</button>
           </div>
         </div>
+        <p class="section-capsule reveal">
+          Every project is free, open source (MIT or Apache-2.0), and lives in its own GitHub repository with a live demo page. Filter by what you do, or jump to <a href="#replacements">find a tool by job</a>.
+        </p>
 
         <div class="projects-grid">
           <!-- 01 -->
-          <article class="card reveal" data-category="mcp">
+          <article class="card reveal" data-category="mcp" id="tool-ai-context-workbench">
             <div>
               <div class="card-top">
                 <span class="card-index">01</span>
                 <span class="card-version">v3.7.0</span>
               </div>
               <h3>ai-context-workbench</h3>
-              <p>Local-first context engineering workbench (ContextForge) with PDF, Office, web, GitHub, and YouTube parsers, smart chunking, compression, and a native MCP server.</p>
+              <p class="card-hook">Turn PDFs, emails, CSVs, and GitHub repos into clean, cited context for any AI.</p>
+              <p>Turns PDFs, emails, CSVs, and GitHub repos into clean, citation-backed, secret-scrubbed context packs for Claude, ChatGPT, Gemini, Cursor, and NotebookLM.</p>
             </div>
             <div class="card-footer">
               <div class="tags">
                 <span class="tag">Python</span>
+                <span class="tag">Context Packs</span>
                 <span class="tag">MCP Server</span>
-                <span class="tag">Desktop</span>
               </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/ai-context-workbench" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/ai-context-workbench" target="_blank" rel="noopener" aria-label="ai-context-workbench on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/ai-context-workbench/" target="_blank" rel="noopener" aria-label="ai-context-workbench live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- 02 -->
-          <article class="card reveal" data-category="qa">
+          <article class="card reveal" data-category="creative" id="tool-blendgate">
             <div>
               <div class="card-top">
                 <span class="card-index">02</span>
-                <span class="card-version">v6.2.2</span>
+                <span class="card-version">v0.1.0</span>
               </div>
-              <h3>briefgate</h3>
-              <p>Automated creative QA and delivery compliance engine validating video, audio, HTML5, and subtitle assets against US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads specs.</p>
+              <h3>blendgate</h3>
+              <p class="card-hook">Catch broken 3D assets before they reach Unreal, Unity, or Godot.</p>
+              <p>A read-only quality gate for 3D assets: 55 deterministic rules across .blend, .fbx, glTF/GLB, OpenUSD, and Gaussian splats (.ply/.spz), with reversible auto-repair, before files reach Unreal, Unity, Godot, or WebGPU.</p>
             </div>
             <div class="card-footer">
               <div class="tags">
                 <span class="tag">Python</span>
-                <span class="tag">US CTV / Ads QC</span>
+                <span class="tag">3D Asset QA</span>
                 <span class="tag">MCP Server</span>
               </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/briefgate" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/blendgate" target="_blank" rel="noopener" aria-label="blendgate on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/blendgate/" target="_blank" rel="noopener" aria-label="blendgate live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- 03 -->
-          <article class="card reveal" data-category="mcp">
+          <article class="card reveal" data-category="qa" id="tool-briefgate">
             <div>
               <div class="card-top">
                 <span class="card-index">03</span>
-                <span class="card-version">v7.0</span>
+                <span class="card-version">v6.2.0</span>
+              </div>
+              <h3>briefgate</h3>
+              <p class="card-hook">Check ad creative against CTV, Reels, and TikTok specs before delivery.</p>
+              <p>Pre-delivery QA for ad creative: checks video, audio, HTML5, and captions against US CTV (ATSC A/85) loudness, EBU R128, Meta Reels and TikTok safe zones, and FTC claim rules, with zero uploads.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">CTV &amp; Ads QA</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/briefgate" target="_blank" rel="noopener" aria-label="briefgate on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/briefgate/" target="_blank" rel="noopener" aria-label="briefgate live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="card reveal" data-category="mcp" id="tool-canarycat">
+            <div>
+              <div class="card-top">
+                <span class="card-index">04</span>
+                <span class="card-version">v7.0.0</span>
               </div>
               <h3>canarycat</h3>
-              <p>Zero-dependency local MCP firewall and prompt-injection crash-test lab for Claude Code and Cursor. Runs strictly on 127.0.0.1 with sub-5ms semantic intent guards.</p>
+              <p class="card-hook">Firewall any MCP server and stop prompt injection in under 5 ms.</p>
+              <p>A zero-dependency MCP firewall that runs on 127.0.0.1 in front of any MCP server, blocks prompt-injection attempts in under 5 ms, and pins tool definitions with a lockfile for Claude Code and Cursor.</p>
             </div>
             <div class="card-footer">
               <div class="tags">
                 <span class="tag">JavaScript</span>
                 <span class="tag">MCP Firewall</span>
-                <span class="tag">AI Security</span>
+                <span class="tag">Prompt Injection</span>
               </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/canarycat" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- 04 -->
-          <article class="card reveal" data-category="data">
-            <div>
-              <div class="card-top">
-                <span class="card-index">04</span>
-                <span class="card-version">Open Source</span>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/canarycat" target="_blank" rel="noopener" aria-label="canarycat on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/canarycat/" target="_blank" rel="noopener" aria-label="canarycat live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
               </div>
-              <h3>csv-rescue</h3>
-              <p>Offline CSV and multi-sheet XLSX diagnostic and repair engine. Fixes UTF-8 mojibake, preserves US ZIP code leading zeros, blocks OWASP formula injection, and cleans Shopify/QuickBooks imports.</p>
-            </div>
-            <div class="card-footer">
-              <div class="tags">
-                <span class="tag">JavaScript</span>
-                <span class="tag">PII-Safe ETL</span>
-                <span class="tag">MCP Server</span>
-              </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/csv-rescue" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
             </div>
           </article>
 
           <!-- 05 -->
-          <article class="card reveal" data-category="data">
+          <article class="card reveal" data-category="data" id="tool-csv-rescue">
             <div>
               <div class="card-top">
                 <span class="card-index">05</span>
-                <span class="card-version">v2.4</span>
+                <span class="card-version">v2.4.0</span>
               </div>
-              <h3>data-workbench</h3>
-              <p>Local-first visual data studio and CLI for cleaning CSV, JSON, and XLSX files without cloud uploads. Includes PII redaction, primary-key diffing, schema generation, and MCP workflows.</p>
+              <h3>csv-rescue</h3>
+              <p class="card-hook">Fix broken CSV and Excel files without uploading customer data.</p>
+              <p>Repairs broken CSV and multi-sheet .xlsx files in your browser: keeps US ZIP codes like 02138 intact, fixes UTF-8 mojibake, and blocks spreadsheet formula injection before a Shopify or QuickBooks import.</p>
             </div>
             <div class="card-footer">
               <div class="tags">
                 <span class="tag">JavaScript</span>
-                <span class="tag">Data Studio</span>
+                <span class="tag">Offline CSV / XLSX</span>
                 <span class="tag">MCP Server</span>
               </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/data-workbench" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/csv-rescue" target="_blank" rel="noopener" aria-label="csv-rescue on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/csv-rescue/" target="_blank" rel="noopener" aria-label="csv-rescue live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- 06 -->
-          <article class="card reveal" data-category="data">
+          <article class="card reveal" data-category="data" id="tool-data-workbench">
             <div>
               <div class="card-top">
                 <span class="card-index">06</span>
-                <span class="card-version">v0.8.1</span>
+                <span class="card-version">v2.4.0</span>
+              </div>
+              <h3>data-workbench</h3>
+              <p class="card-hook">Clean, diff, and query messy CSV, Excel, and JSON locally.</p>
+              <p>A local visual data studio for messy CSV, Excel, and JSON: a 100k-row columnar engine, primary-key diffs, a built-in SQL engine, PII redaction, a CLI, and a 10-tool MCP server.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Data Cleaning</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/data-workbench" target="_blank" rel="noopener" aria-label="data-workbench on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/data-workbench/" target="_blank" rel="noopener" aria-label="data-workbench live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07 -->
+          <article class="card reveal" data-category="data" id="tool-ideastress">
+            <div>
+              <div class="card-top">
+                <span class="card-index">07</span>
+                <span class="card-version">v0.9.0</span>
               </div>
               <h3>ideastress</h3>
-              <p>Venture and unit-economics stress-testing engine powered by Monte Carlo simulations, reverse-CAC solvers, SaaS LTV/CAC calculators, geo-arbitrage CPC scanners, and AI token margin models.</p>
+              <p class="card-hook">Stress-test a startup idea&#x27;s numbers before you spend on it.</p>
+              <p>Stress-tests a startup idea before you spend money on it: 10 live calculators, a 1,000-run Monte Carlo, auto-fix pricing, an Excel export with live formulas, and a 13-tool MCP server.</p>
             </div>
             <div class="card-footer">
               <div class="tags">
                 <span class="tag">Python</span>
                 <span class="tag">Unit Economics</span>
-                <span class="tag">Monte Carlo</span>
+                <span class="tag">MCP Server</span>
               </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/ideastress" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- 07 -->
-          <article class="card reveal" data-category="qa">
-            <div>
-              <div class="card-top">
-                <span class="card-index">07</span>
-                <span class="card-version">v2.1.0</span>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/ideastress" target="_blank" rel="noopener" aria-label="ideastress on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/ideastress/" target="_blank" rel="noopener" aria-label="ideastress live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
               </div>
-              <h3>livechatlens</h3>
-              <p>Forensic live-chat AI disclosure and automation detector built for US consumer transparency. Ships with a Chrome sidepanel extension and cryptographic TSA/PDF dispute evidence.</p>
-            </div>
-            <div class="card-footer">
-              <div class="tags">
-                <span class="tag">TypeScript</span>
-                <span class="tag">Chrome Ext</span>
-                <span class="tag">Forensics</span>
-              </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/livechatlens" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
             </div>
           </article>
 
           <!-- 08 -->
-          <article class="card reveal" data-category="qa">
+          <article class="card reveal" data-category="qa" id="tool-livechatlens">
             <div>
               <div class="card-top">
                 <span class="card-index">08</span>
-                <span class="card-version">CLI &amp; MCP</span>
+                <span class="card-version">v2.1.0</span>
               </div>
-              <h3>pawtest</h3>
-              <p>Zero-dependency CLI and 3-tool MCP server running 16 pure-code optical QA agents that audit Human UX (0–100) and 2026 AI Agent Readiness (0–100) at $0 LLM API cost.</p>
-            </div>
-            <div class="card-footer">
-              <div class="tags">
-                <span class="tag">JavaScript</span>
-                <span class="tag">Optical QA</span>
-                <span class="tag">Zero-LLM</span>
-              </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/pawtest" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- 09 -->
-          <article class="card reveal" data-category="data">
-            <div>
-              <div class="card-top">
-                <span class="card-index">09</span>
-                <span class="card-version">v1.9.5</span>
-              </div>
-              <h3>shelfsignal</h3>
-              <p>Compliant US e-commerce landed-price monitoring and COGS margin defense engine featuring spec-aware SKU matching, Shopify/WooCommerce/BigCommerce adapters, and an MCP server.</p>
-            </div>
-            <div class="card-footer">
-              <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">E-Commerce Intel</span>
-                <span class="tag">MCP Server</span>
-              </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/shelfsignal" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- 10 -->
-          <article class="card reveal" data-category="mcp">
-            <div>
-              <div class="card-top">
-                <span class="card-index">10</span>
-                <span class="card-version">v6.1.0</span>
-              </div>
-              <h3>slimepulse</h3>
-              <p>Lightweight 3D WebGL desktop companion built with Tauri and Rust for Claude Code, Codex, Cursor, and Gemini CLI. Reacts to agent hooks in real time, blocks rm -rf, and hides on Zoom.</p>
+              <h3>livechatlens</h3>
+              <p class="card-hook">Spot hidden AI bots in support chats and save chargeback evidence.</p>
+              <p>A free Chrome side-panel extension that spots hidden AI bots in US live-chat support, flags store-credit traps and California AB 1609 issues, and exports bank-ready chargeback evidence (PDF + SHA-256 ZIP).</p>
             </div>
             <div class="card-footer">
               <div class="tags">
                 <span class="tag">TypeScript</span>
-                <span class="tag">Rust / Tauri</span>
-                <span class="tag">WebGL</span>
+                <span class="tag">Chrome Extension</span>
+                <span class="tag">Consumer Rights</span>
               </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/slimepulse" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/livechatlens" target="_blank" rel="noopener" aria-label="livechatlens on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://livechatlens.pages.dev/" target="_blank" rel="noopener" aria-label="livechatlens live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 09 -->
+          <article class="card reveal" data-category="qa" id="tool-pawtest">
+            <div>
+              <div class="card-top">
+                <span class="card-index">09</span>
+                <span class="card-version">v3.1.1</span>
+              </div>
+              <h3>pawtest</h3>
+              <p class="card-hook">Score any page for human UX and AI-agent readiness, free in CI.</p>
+              <p>Sixteen pure-code QA agents score any web page for human UX (0-100) and AI-agent readiness (0-100). No LLM calls, so it runs free in CI, with a CLI and a 3-tool MCP server.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">UX &amp; AI Readiness</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/pawtest" target="_blank" rel="noopener" aria-label="pawtest on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/pawtest/" target="_blank" rel="noopener" aria-label="pawtest live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="card reveal" data-category="data" id="tool-shelfsignal">
+            <div>
+              <div class="card-top">
+                <span class="card-index">10</span>
+                <span class="card-version">v1.3.0</span>
+              </div>
+              <h3>shelfsignal</h3>
+              <p class="card-hook">Watch competitor prices and defend your margins, self-hosted.</p>
+              <p>Self-hosted competitor price monitoring for DTC brands: true US landed prices, MAP compliance alerts, and deterministic COGS margin defense, with a 9-tool MCP server.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Price Monitoring</span>
+                <span class="tag">MCP Server</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/shelfsignal" target="_blank" rel="noopener" aria-label="shelfsignal on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/shelfsignal/" target="_blank" rel="noopener" aria-label="shelfsignal live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- 11 -->
-          <article class="card reveal" data-category="qa">
+          <article class="card reveal" data-category="mcp" id="tool-slimepulse">
             <div>
               <div class="card-top">
                 <span class="card-index">11</span>
-                <span class="card-version">Zero-LLM</span>
+                <span class="card-version">v6.2.0</span>
+              </div>
+              <h3>slimepulse</h3>
+              <p class="card-hook">A desktop pet that watches your AI agents and blocks rm -rf.</p>
+              <p>A lightweight 3D desktop pet that reacts live to Claude Code, Codex, Cursor, and Gemini CLI, blocks risky commands like rm -rf, and hides itself on Zoom calls. Installers for Windows, macOS, and Linux.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">TypeScript + Rust</span>
+                <span class="tag">Desktop Pet</span>
+                <span class="tag">Agent Guard</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/slimepulse" target="_blank" rel="noopener" aria-label="slimepulse on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/slimepulse/" target="_blank" rel="noopener" aria-label="slimepulse live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="card reveal" data-category="qa" id="tool-slop-inspector">
+            <div>
+              <div class="card-top">
+                <span class="card-index">12</span>
+                <span class="card-version">v5.3.0</span>
               </div>
               <h3>slop-inspector</h3>
-              <p>Forensic SEO auditor and GitHub Action detecting AI slop, invisible Unicode watermarks (U+202F), ChatGPT UTM leaks, ghost E-E-A-T schema, and C2PA metadata anomalies.</p>
+              <p class="card-hook">Find invisible Unicode and ChatGPT leaks in your content.</p>
+              <p>A zero-LLM forensic SEO auditor and GitHub Action that finds invisible Unicode (zero-width characters, stray U+202F), ChatGPT UTM leaks, ghost E-E-A-T schema, and C2PA metadata in published pages.</p>
             </div>
             <div class="card-footer">
               <div class="tags">
                 <span class="tag">JavaScript</span>
                 <span class="tag">Forensic SEO</span>
-                <span class="tag">CI Gate</span>
+                <span class="tag">GitHub Action</span>
               </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/slop-inspector" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/slop-inspector" target="_blank" rel="noopener" aria-label="slop-inspector on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/slop-inspector/" target="_blank" rel="noopener" aria-label="slop-inspector live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
             </div>
           </article>
 
-          <!-- 12 -->
-          <article class="card reveal" data-category="creative">
+          <!-- 13 -->
+          <article class="card reveal" data-category="creative" id="tool-spritevault">
             <div>
               <div class="card-top">
-                <span class="card-index">12</span>
-                <span class="card-version">Studio &amp; MCP</span>
+                <span class="card-index">13</span>
+                <span class="card-version">v1.1.0</span>
+              </div>
+              <h3>spritevault</h3>
+              <p class="card-hook">Slice any sprite sheet into clean transparent PNGs in your browser.</p>
+              <p>Drop in a sprite sheet and get every sprite back as a clean, transparent PNG: auto-detected, background removed, touching sprites split, plus a texture atlas for Phaser and PixiJS. Your art never leaves the browser.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Sprite Slicer</span>
+                <span class="tag">Browser App</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/spritevault" target="_blank" rel="noopener" aria-label="spritevault on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/spritevault/" target="_blank" rel="noopener" aria-label="spritevault live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14 -->
+          <article class="card reveal" data-category="creative" id="tool-sprite-terrain">
+            <div>
+              <div class="card-top">
+                <span class="card-index">14</span>
+                <span class="card-version">v0.4.0</span>
               </div>
               <h3>sprite-terrain</h3>
-              <p>Procedural 47-tile autotile terrain studio featuring Oklab perceptual color blending, marching squares geometry, automated normal-map synthesis, CLI, and MCP server.</p>
+              <p class="card-hook">Generate 47-tile autotile terrain for Godot, Tiled, LDtk, and Unity.</p>
+              <p>Generates 47-tile blob autotiles for 2D pixel terrain, with normal maps, colliders, and animated water, ready for Godot 4, Tiled, LDtk, Unity 2D, and RPG Maker.</p>
             </div>
             <div class="card-footer">
               <div class="tags">
                 <span class="tag">TypeScript</span>
-                <span class="tag">Procedural 2D/3D</span>
+                <span class="tag">Autotile Generator</span>
                 <span class="tag">MCP Server</span>
               </div>
-              <a class="card-link" href="https://github.com/waterdolphinkiller/sprite-terrain" target="_blank" rel="noopener">
-                <span>View on GitHub</span>
-                <span class="arrow">→</span>
-              </a>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/waterdolphinkiller/sprite-terrain" target="_blank" rel="noopener" aria-label="sprite-terrain on GitHub">
+                  <span>GitHub</span>
+                  <span class="arrow">→</span>
+                </a>
+                <a class="card-link" href="https://waterdolphinkiller.github.io/sprite-terrain/" target="_blank" rel="noopener" aria-label="sprite-terrain live demo">
+                  <span>Live demo</span>
+                  <span class="arrow">↗</span>
+                </a>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 5. Semantic HTML Table: Local-First Alternatives to Cloud SaaS -->
+    <!-- 5. Semantic HTML Table: Find a Tool by Job (local-first alternatives to cloud SaaS) -->
     <section class="matrix-section" id="replacements" aria-labelledby="matrix-title">
       <div class="wrap reveal">
         <div class="section-head">
           <div>
-            <div class="eyebrow">Built to Replace</div>
-            <h2 id="matrix-title">Which cloud SaaS tools can these local-first repositories replace?</h2>
+            <div class="eyebrow">Find a Tool by Job</div>
+            <h2 id="matrix-title">Which cloud tools and manual chores can these 14 repositories replace?</h2>
           </div>
         </div>
         <p class="section-capsule">
-          Each open-source repository in the Waterdolphin archive targets a high-friction category where US teams typically overpay for cloud SaaS seats or expose customer PII—delivering local, scriptable, MCP-compatible replacements at $0 recurring cost.
+          Each tool targets one job where US teams usually overpay for SaaS seats, hand customer data to a third party, or lose an evening to manual checks. Find your situation in the left column.
         </p>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Legacy Cloud Workflow</th>
-                <th>Local-First Replacement</th>
-                <th>Key Engineering Advantage</th>
-                <th>Cost &amp; Privacy Model</th>
+                <th>If you&rsquo;re stuck with&hellip;</th>
+                <th>Use this instead</th>
+                <th>What changes</th>
+                <th>Cost &amp; privacy</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Cloud CSV cleaners &amp; Excel uploaders</td>
+                <td>Uploading customer spreadsheets to cloud CSV cleaners</td>
                 <td><a href="https://github.com/waterdolphinkiller/csv-rescue" target="_blank" rel="noopener">csv-rescue</a> &amp; <a href="https://github.com/waterdolphinkiller/data-workbench" target="_blank" rel="noopener">data-workbench</a></td>
-                <td><strong>Zero PII uploads.</strong> Preserves US ZIP leading zeros, blocks OWASP formula injection, and repairs Shopify/QuickBooks imports offline.</td>
-                <td><strong>$0 local</strong> · 100% offline</td>
+                <td><strong>Customer data never leaves your laptop.</strong> Keeps ZIP codes like <code>02138</code> intact, blocks formula injection, and diffs files by primary key.</td>
+                <td><strong>$0</strong> · Offline</td>
               </tr>
               <tr>
-                <td>Paid e-commerce price trackers (Prisync, etc.)</td>
+                <td>Paying per seat for competitor price trackers</td>
                 <td><a href="https://github.com/waterdolphinkiller/shelfsignal" target="_blank" rel="noopener">shelfsignal</a></td>
-                <td><strong>Self-hosted &amp; compliant.</strong> Spec-aware SKU matching and US landed-price COGS margin defense for Shopify, WooCommerce, and BigCommerce.</td>
-                <td><strong>$0 self-hosted</strong> · Native MCP</td>
+                <td><strong>Self-hosted and auditable.</strong> True US landed prices, MAP compliance alerts, and margin math you can read line by line.</td>
+                <td><strong>$0 self-hosted</strong> · MCP</td>
               </tr>
               <tr>
-                <td>Paid AI-content detectors &amp; SEO crawlers</td>
+                <td>Paid AI-content detectors and SEO crawlers</td>
                 <td><a href="https://github.com/waterdolphinkiller/slop-inspector" target="_blank" rel="noopener">slop-inspector</a> &amp; <a href="https://github.com/waterdolphinkiller/pawtest" target="_blank" rel="noopener">pawtest</a></td>
-                <td><strong>Deterministic pure-code QA.</strong> Detects invisible <code>U+202F</code> watermarks, ChatGPT UTM leaks, Human UX (0–100), and 2026 AI Agent Readiness.</td>
-                <td><strong>$0 LLM API cost</strong> · CI ready</td>
+                <td><strong>Deterministic, not guesswork.</strong> Finds invisible Unicode and ChatGPT UTM leaks; scores UX and AI-agent readiness from 0 to 100.</td>
+                <td><strong>$0 LLM cost</strong> · CI-ready</td>
               </tr>
               <tr>
-                <td>Manual agency ad-spec spreadsheets</td>
+                <td>Checking agency ad specs by hand</td>
                 <td><a href="https://github.com/waterdolphinkiller/briefgate" target="_blank" rel="noopener">briefgate</a></td>
-                <td><strong>Automated pre-delivery gate.</strong> Validates US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads safe zones locally.</td>
-                <td><strong>$0 local</strong> · Native MCP</td>
+                <td><strong>An automated gate before delivery.</strong> ATSC A/85 loudness, EBU R128, Reels and TikTok safe zones, and FTC claim flags in one pass.</td>
+                <td><strong>$0 local</strong> · MCP</td>
               </tr>
               <tr>
-                <td>Unprotected AI coding agent terminals</td>
+                <td>AI coding agents with full terminal access</td>
                 <td><a href="https://github.com/waterdolphinkiller/canarycat" target="_blank" rel="noopener">canarycat</a> &amp; <a href="https://github.com/waterdolphinkiller/slimepulse" target="_blank" rel="noopener">slimepulse</a></td>
-                <td><strong>Sub-5ms loopback guard.</strong> Stops prompt injection on <code>127.0.0.1</code> and intercepts destructive <code>rm -rf</code> agent hooks in real time.</td>
-                <td><strong>$0 loopback</strong> · Zero telemetry</td>
+                <td><strong>A guard you can actually see.</strong> A loopback MCP firewall that answers in under 5 ms, plus a desktop pet that blocks <code>rm -rf</code>.</td>
+                <td><strong>$0</strong> · No telemetry</td>
+              </tr>
+              <tr>
+                <td>Copy-pasting files into chatbots</td>
+                <td><a href="https://github.com/waterdolphinkiller/ai-context-workbench" target="_blank" rel="noopener">ai-context-workbench</a></td>
+                <td><strong>Clean, cited context.</strong> Secrets scrubbed, sources kept, and packed for Claude Projects, NotebookLM, or MCP.</td>
+                <td><strong>$0 local</strong> · MCP</td>
+              </tr>
+              <tr>
+                <td>Startup models in fragile spreadsheets</td>
+                <td><a href="https://github.com/waterdolphinkiller/ideastress" target="_blank" rel="noopener">ideastress</a></td>
+                <td><strong>Stress-test before you spend.</strong> Monte Carlo runs, auto-fix pricing, and an Excel export with live formulas.</td>
+                <td><strong>$0 local</strong> · MCP</td>
+              </tr>
+              <tr>
+                <td>Reviewing 3D assets by eye before a build</td>
+                <td><a href="https://github.com/waterdolphinkiller/blendgate" target="_blank" rel="noopener">blendgate</a></td>
+                <td><strong>55 rules, 6 formats, read-only.</strong> Catches negative scale, sRGB normal maps, and broken UVs; every repair is reversible.</td>
+                <td><strong>$0 local</strong> · MCP</td>
+              </tr>
+              <tr>
+                <td>Online sprite tools that want your art first</td>
+                <td><a href="https://github.com/waterdolphinkiller/spritevault" target="_blank" rel="noopener">spritevault</a> &amp; <a href="https://github.com/waterdolphinkiller/sprite-terrain" target="_blank" rel="noopener">sprite-terrain</a></td>
+                <td><strong>Your art stays on your machine.</strong> Slice any sheet into PNGs and atlases; generate 47-tile autotiles for Godot and Unity.</td>
+                <td><strong>$0</strong> · MIT</td>
+              </tr>
+              <tr>
+                <td>Guessing whether a support chat is a bot</td>
+                <td><a href="https://github.com/waterdolphinkiller/livechatlens" target="_blank" rel="noopener">livechatlens</a></td>
+                <td><strong>Evidence, not hunches.</strong> Flags hidden AI agents and store-credit traps, then exports a bank-ready chargeback file.</td>
+                <td><strong>$0</strong> · Chrome extension</td>
               </tr>
             </tbody>
           </table>
@@ -1707,34 +2276,46 @@
       <div class="wrap reveal">
         <div class="section-head">
           <div>
-            <div class="eyebrow">Architecture Notes</div>
+            <div class="eyebrow">Straight Answers</div>
             <h2 id="faq-title">Frequently Asked Questions</h2>
           </div>
         </div>
         <div class="faq-list">
           <div class="faq-item">
-            <h3>How can US teams clean messy Shopify or QuickBooks CSVs without uploading customer PII to cloud SaaS?</h3>
-            <p><code>csv-rescue</code> and <code>data-workbench</code> execute 100% locally in your browser or terminal with zero external servers. They repair UTF-8 mojibake, preserve US ZIP code leading zeros, neutralize OWASP spreadsheet formula injection, and redact PII before files touch Shopify or QuickBooks.</p>
+            <h3>What is Waterdolphin?</h3>
+            <p>Waterdolphin (GitHub: waterdolphinkiller) is an independent developer who publishes 14 free, local-first open-source tools. Each one does a single job well, such as cleaning CSV files, guarding AI coding agents, checking 3D assets, or slicing sprite sheets, on your own machine with no uploads and no required LLM API key. 11 of the 14 ship a native MCP server for Claude Code, Cursor, Codex, and Gemini CLI.</p>
           </div>
           <div class="faq-item">
-            <h3>Which open-source MCP servers here work out of the box with Claude Code and Cursor?</h3>
-            <p>Eight of the twelve repositories ship with native Model Context Protocol (MCP) servers: <code>canarycat</code> (127.0.0.1 MCP firewall), <code>ai-context-workbench</code> (context packing), <code>pawtest</code> (16 optical QA agents), <code>csv-rescue</code>, <code>data-workbench</code>, <code>shelfsignal</code>, <code>briefgate</code>, and <code>sprite-terrain</code>.</p>
+            <h3>Which of the 14 tools ship an MCP server for Claude Code and Cursor?</h3>
+            <p>11 of the 14: <code>ai-context-workbench</code>, <code>blendgate</code>, <code>briefgate</code>, <code>canarycat</code>, <code>csv-rescue</code>, <code>data-workbench</code>, <code>ideastress</code>, <code>pawtest</code>, <code>shelfsignal</code>, <code>slimepulse</code>, and <code>sprite-terrain</code>. The other three (<code>livechatlens</code>, <code>slop-inspector</code>, <code>spritevault</code>) are a GitHub Action, a Chrome extension, and a browser app.</p>
           </div>
           <div class="faq-item">
-            <h3>Do these forensic SEO and optical QA tools require paid OpenAI or Anthropic API keys?</h3>
-            <p>No. Core engines including <code>pawtest</code>, <code>slop-inspector</code>, <code>canarycat</code>, and <code>livechatlens</code> run on deterministic pure-code heuristics rather than paid LLM wrappers, keeping execution sub-second and $0 in API fees across CI pipelines.</p>
+            <h3>How can I clean a Shopify or QuickBooks CSV without uploading customer data?</h3>
+            <p>Use <code>csv-rescue</code> or <code>data-workbench</code>. Both run 100% locally in your browser or terminal. They keep US ZIP codes like <code>02138</code> from losing their leading zero, fix UTF-8 mojibake, neutralize spreadsheet formula injection, and redact PII before the file ever touches Shopify or QuickBooks.</p>
           </div>
           <div class="faq-item">
-            <h3>How do you validate US Connected TV (CTV) ads against ATSC A/85 loudness and safe-zone specs locally?</h3>
-            <p><code>briefgate</code> automates local creative QA for video, audio, HTML5, and subtitles against US CTV (ATSC A/85), EBU R128, Meta Reels, TikTok, and Google Ads specifications, turning manual agency spec sheets into an automated pre-delivery gate.</p>
+            <h3>How do I stop an AI coding agent from running rm -rf or following a prompt injection?</h3>
+            <p>Pair <code>canarycat</code> with <code>slimepulse</code>. <code>canarycat</code> is a zero-dependency MCP firewall on <code>127.0.0.1</code> that inspects every tool call in under 5 ms and pins tool definitions with a lockfile. <code>slimepulse</code> is a desktop pet that listens to Claude Code, Codex, Cursor, and Gemini CLI hooks and blocks destructive shell commands like <code>rm -rf</code> before they run.</p>
           </div>
           <div class="faq-item">
-            <h3>What is the safest way to stop prompt injection and destructive rm -rf commands in AI coding agents?</h3>
-            <p>Pair <code>canarycat</code> with <code>slimepulse</code>. <code>canarycat</code> runs a zero-dependency <code>127.0.0.1</code> loopback MCP firewall with sub-5ms semantic intent guards for Claude Code and Cursor, while <code>slimepulse</code> monitors live agent hooks on your desktop and intercepts destructive shell commands like <code>rm -rf</code>.</p>
+            <h3>How can I check 3D assets before they break an Unreal, Unity, or Godot build?</h3>
+            <p>Run <code>blendgate</code>. It is a read-only quality gate with 55 deterministic rules across .blend, .fbx, glTF/GLB, OpenUSD, and Gaussian splat (.ply/.spz) files. It catches problems like negative scale, normal maps tagged sRGB, and broken UVs, offers reversible auto-repair with a backup, and plugs into CI, Blender, and MCP.</p>
           </div>
           <div class="faq-item">
-            <h3>Are these 12 repositories free for commercial US agency and startup workflows?</h3>
-            <p>Yes. All twelve projects are published as open-source repositories on GitHub under <code>github.com/waterdolphinkiller</code> with zero subscription walls, zero telemetry trackers, and zero mandatory cloud accounts.</p>
+            <h3>How do I split a sprite sheet into separate transparent PNGs without uploading my art?</h3>
+            <p>Open <code>spritevault</code> in your browser and drop in the sheet. It finds every sprite automatically, even when they are different sizes or not on a grid, removes the background, splits sprites that touch, and exports PNGs, a ZIP, or a texture atlas for Phaser and PixiJS. Nothing is uploaded. For tile-based terrain, <code>sprite-terrain</code> generates 47-tile autotiles for Godot, Tiled, LDtk, and Unity.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do these tools need an OpenAI or Anthropic API key?</h3>
+            <p>No. All 14 tools run on deterministic code, so core features cost $0 in API fees and work offline. <code>blendgate</code> includes an optional visual judge that calls a model only if you turn it on.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I check CTV ads against ATSC A/85 loudness on my own machine?</h3>
+            <p>Use <code>briefgate</code>. It checks video, audio, HTML5, and caption files against US CTV (ATSC A/85) loudness, EBU R128, Meta Reels and TikTok safe zones, and Google Ads specs, turning a manual agency spec sheet into an automated pre-delivery gate.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Are these tools free for commercial use?</h3>
+            <p>Yes. All 14 are open source on GitHub. <code>ai-context-workbench</code>, <code>blendgate</code>, and <code>livechatlens</code> use the Apache-2.0 license; the other 11 use MIT. There are no subscriptions, no telemetry, and no required cloud accounts.</p>
           </div>
         </div>
       </div>
@@ -1757,7 +2338,7 @@
     (function () {
       try {
         // ====================================================================
-        // 1. Scroll Reveal & 12-Project Category Filtering
+        // 1. Scroll Reveal & 14-Project Category Filtering
         // ====================================================================
         const revealEls = document.querySelectorAll('.reveal');
         if ('IntersectionObserver' in window) {
