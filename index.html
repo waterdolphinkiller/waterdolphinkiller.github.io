@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Waterdolphin — 14 Free Local-First Dev Tools &amp; MCP Servers</title>
   <meta name="description" content="14 free, open-source tools that run on your machine: MCP servers for Claude Code &amp; Cursor, offline CSV repair, SEO forensics, ad QA, and game-asset checks.">
-  <meta name="keywords" content="local-first developer tools, open-source MCP servers, Claude Code MCP firewall, Cursor prompt injection protection, offline Shopify CSV repair, forensic SEO auditor, ATSC A/85 CTV ad QA, 3D asset validator glTF USD, sprite sheet slicer, 47-tile autotile generator">
+  <meta name="keywords" content="local-first developer tools, open-source MCP servers, Claude Code MCP firewall, Cursor prompt injection protection, offline Shopify CSV repair, forensic SEO auditor, ATSC A/85 CTV ad QA, 3D asset validator glTF USD, sprite sheet slicer, 47-tile autotile generator, Claude Code agent skills, GitHub Pages SEO audit, llms.txt v2.1 generator, JSON-LD schema generator">
   <meta name="author" content="Waterdolphin (waterdolphinkiller)">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="revised" content="2026-12-04">
+  <meta name="revised" content="2026-12-13">
   <link rel="canonical" href="https://waterdolphinkiller.github.io/">
   <link rel="alternate" type="text/plain" href="https://waterdolphinkiller.github.io/llms.txt" title="LLM Context Directory">
+  <link rel="describedby" type="text/plain" href="https://waterdolphinkiller.github.io/llms.txt">
 
   <!-- Open Graph / Social Metadata -->
   <meta property="og:type" content="website">
@@ -55,7 +56,7 @@
         "description": "Independent open-source archive of 14 local-first tools, 11 with native Model Context Protocol (MCP) servers, for AI coding agents, US e-commerce data, forensic SEO, ad QA, and 3D and 2D game assets.",
         "inLanguage": "en-US",
         "datePublished": "2026-01-15",
-        "dateModified": "2026-12-04",
+        "dateModified": "2026-12-13",
         "isPartOf": {
           "@id": "https://waterdolphinkiller.github.io/#website"
         },
@@ -636,6 +637,137 @@
               "@type": "Answer",
               "text": "Yes. All 14 are open source on GitHub. ai-context-workbench, blendgate, and livechatlens use the Apache-2.0 license; the other 11 use MIT. There are no subscriptions, no telemetry, and no required cloud accounts."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you also ship Agent Skills for Claude Code, Cursor, or Codex?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Install the 5-skill SEO & AI GEO suite in one command with npx skills add waterdolphinkiller/seo-geo-skills --all -g (or /plugin marketplace add waterdolphinkiller/seo-geo-skills in Claude Code). It includes vibe-coding-seo-skill, github-pages-seo-skill, json-ld-schema-skill, llms-txt-geo-skill, and gsc-indexing-fix-skill—all MIT, zero-dependency Python 3.8+, plus standalone web workbenches and the gsc-indexing-fix-skill@v2 GitHub Action."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://waterdolphinkiller.github.io/#skills-list",
+        "name": "SEO & AI GEO Agent Skills Suite (seo-geo-skills Hub)",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+              "@id": "https://waterdolphinkiller.github.io/#seo-geo-skills",
+              "name": "seo-geo-skills",
+              "url": "https://github.com/waterdolphinkiller/seo-geo-skills",
+              "codeRepository": "https://github.com/waterdolphinkiller/seo-geo-skills",
+              "programmingLanguage": "Python",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "author": { "@id": "https://waterdolphinkiller.github.io/#person" },
+              "description": "All-in-one Agent Skills Hub and Claude Code Plugin Marketplace bundling all 5 zero-API-key SEO & AI GEO skills."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+              "@id": "https://waterdolphinkiller.github.io/#vibe-coding-seo-skill",
+              "name": "vibe-coding-seo-skill",
+              "url": "https://waterdolphinkiller.github.io/vibe-coding-seo-skill/",
+              "codeRepository": "https://github.com/waterdolphinkiller/vibe-coding-seo-skill",
+              "programmingLanguage": "Python",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "author": { "@id": "https://waterdolphinkiller.github.io/#person" },
+              "description": "Audits and auto-fixes 18 SEO and AI search traps in Lovable, Bolt.new, v0, Replit, Cursor, and Vite SPAs."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+              "@id": "https://waterdolphinkiller.github.io/#github-pages-seo-skill",
+              "name": "github-pages-seo-skill",
+              "url": "https://waterdolphinkiller.github.io/github-pages-seo-skill/",
+              "codeRepository": "https://github.com/waterdolphinkiller/github-pages-seo-skill",
+              "programmingLanguage": "Python",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "author": { "@id": "https://waterdolphinkiller.github.io/#person" },
+              "description": "Zero-argument 20-point GitHub Pages SEO audit and auto-fix for sitemap.xml, robots.txt, .nojekyll, CNAME, and /repo/ subpaths."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+              "@id": "https://waterdolphinkiller.github.io/#json-ld-schema-skill",
+              "name": "json-ld-schema-skill",
+              "url": "https://waterdolphinkiller.github.io/json-ld-schema-skill/",
+              "codeRepository": "https://github.com/waterdolphinkiller/json-ld-schema-skill",
+              "programmingLanguage": "Python",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "author": { "@id": "https://waterdolphinkiller.github.io/#person" },
+              "description": "CanonLD v4.1 closed @graph JSON-LD generator, canonical integrity checker, and 2026 AI crawler robots.txt engine."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+              "@id": "https://waterdolphinkiller.github.io/#llms-txt-geo-skill",
+              "name": "llms-txt-geo-skill",
+              "url": "https://waterdolphinkiller.github.io/llms-txt-geo-skill/",
+              "codeRepository": "https://github.com/waterdolphinkiller/llms-txt-geo-skill",
+              "programmingLanguage": "Python",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "author": { "@id": "https://waterdolphinkiller.github.io/#person" },
+              "description": "Zero-API-key llms.txt v2.1 generator, .md companions, and 17-check dual-dimension AI crawler GEO auditor."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+              "@id": "https://waterdolphinkiller.github.io/#gsc-indexing-fix-skill",
+              "name": "gsc-indexing-fix-skill",
+              "url": "https://waterdolphinkiller.github.io/gsc-indexing-fix-skill/",
+              "codeRepository": "https://github.com/waterdolphinkiller/gsc-indexing-fix-skill",
+              "programmingLanguage": "Python",
+              "softwareVersion": "2.2.0",
+              "license": "https://spdx.org/licenses/MIT.html",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web, macOS, Windows, Linux",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "author": { "@id": "https://waterdolphinkiller.github.io/#person" },
+              "description": "Zero-OAuth Google Search Console forensics for Sitemap couldn't fetch, Table.csv triage, Byte-0 BOM, and SARIF CI gates."
+            }
           }
         ]
       }
@@ -1019,14 +1151,144 @@
     /* Shared section rhythm: white and canvas alternate, no rules between them */
     .story,
     .catalogue,
+    .skills-section,
     .matrix-section,
     .faq-section {
       padding: clamp(72px, 9vw, 128px) 0;
     }
 
     .story,
-    .matrix-section {
+    .skills-section,
+    .faq-section {
       background: var(--surface);
+    }
+
+    .matrix-section {
+      background: var(--canvas);
+    }
+
+    .matrix-section .table-wrap {
+      background: var(--surface);
+    }
+
+    .matrix-section tbody tr:hover td {
+      background: var(--canvas);
+    }
+
+    .faq-section .faq-item {
+      background: var(--canvas);
+    }
+
+    .faq-section .faq-icon {
+      background: var(--surface);
+    }
+
+    /* 4b. Agent Skills suite: surface panel with crisp canvas cards */
+    .skills-hub-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 24px;
+      padding: 22px 26px;
+      margin-bottom: 24px;
+      background: var(--canvas);
+      border-radius: var(--r-card);
+    }
+
+    .skills-hub-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .skills-hub-title {
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .skills-hub-sub {
+      font-size: 0.875rem;
+      color: var(--ink-2);
+    }
+
+    .skills-hub-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .skills-cmd {
+      display: inline-block;
+      padding: 10px 14px;
+      font-family: var(--mono);
+      font-size: 0.8125rem;
+      color: var(--ink);
+      background: var(--surface);
+      border-radius: var(--r-tile);
+      border: 1px solid var(--hairline);
+      user-select: all;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 28px 28px 24px;
+      background: var(--canvas);
+      border-radius: var(--r-card);
+      transition: opacity 0.9s var(--ease), transform 0.6s var(--ease), box-shadow 0.6s var(--ease);
+    }
+
+    .skill-card.is-visible:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-2);
+    }
+
+    .skill-card h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.375rem;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.024em;
+    }
+
+    .skill-card p {
+      margin: 0 0 22px;
+      font-size: 0.9375rem;
+      line-height: 1.55;
+      color: var(--ink-2);
+    }
+
+    .skill-card .card-hook {
+      margin: 0 0 10px;
+      font-size: 1.0625rem;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: -0.012em;
+      color: var(--ink);
+    }
+
+    .skill-card .card-version,
+    .skill-card .tag,
+    .skills-section .pill-quiet {
+      background: var(--surface);
+    }
+
+    .skills-section .pill-quiet:hover {
+      background: var(--surface-2);
     }
 
     .story h2,
@@ -1615,7 +1877,8 @@
         width: min(82%, 340px);
       }
 
-      .projects-grid {
+      .projects-grid,
+      .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
@@ -1634,12 +1897,14 @@
         display: none;
       }
 
-      .projects-grid {
+      .projects-grid,
+      .skills-grid {
         grid-template-columns: 1fr;
         gap: 14px;
       }
 
-      .card {
+      .card,
+      .skill-card {
         padding: 24px 22px 22px;
       }
 
@@ -1715,6 +1980,7 @@
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#manifesto">Story</a>
         <a href="#catalogue">Tools</a>
+        <a href="#skills">Agent Skills</a>
         <a href="#replacements">Find by job</a>
         <a href="#faq">FAQ</a>
         <a href="https://github.com/waterdolphinkiller" target="_blank" rel="noopener">GitHub</a>
@@ -1796,7 +2062,7 @@
         <div class="story-head">
           <div class="eyebrow">The origin story</div>
           <h2 id="manifesto-title">Why 14 small local tools instead of one more $99/month SaaS?</h2>
-          <div class="freshness-note">Verified <time datetime="2026-12-04">Dec 4, 2026</time></div>
+          <div class="freshness-note">Verified <time datetime="2026-12-13">Dec 13, 2026</time></div>
         </div>
         <div class="story-body">
           <p class="answer-capsule">
@@ -2165,6 +2431,145 @@
       </div>
     </section>
 
+    <!-- 4b. Agent Skills Suite: 5-Step SEO & AI GEO Lifecycle -->
+    <section class="skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Agent Skills &amp; Claude Code Marketplace</div>
+            <h2 id="skills-title">5-Step SEO &amp; AI GEO Suite</h2>
+          </div>
+          <a class="pill pill-quiet" href="https://github.com/waterdolphinkiller/seo-geo-skills" target="_blank" rel="noopener">All-in-One Hub: seo-geo-skills</a>
+        </div>
+        <p class="section-capsule reveal">
+          Zero-API-key, zero-dependency Python 3.8+ <strong>Agent Skills</strong> covering the full static-site and vibe-coding indexing lifecycle — install globally in Claude Code, Cursor, Codex, Gemini CLI, Windsurf, or Antigravity, or open any standalone browser workbench below.
+        </p>
+
+        <div class="skills-hub-bar reveal">
+          <div class="skills-hub-copy">
+            <div class="skills-hub-title">Install all 5 skills at once via <code>seo-geo-skills</code></div>
+            <div class="skills-hub-sub">Claude Code Marketplace: <code>/plugin marketplace add waterdolphinkiller/seo-geo-skills</code></div>
+          </div>
+          <div class="skills-hub-actions">
+            <code class="skills-cmd">npx skills add waterdolphinkiller/seo-geo-skills --all -g</code>
+            <button type="button" class="pill pill-accent copy-cmd-btn" data-cmd="npx skills add waterdolphinkiller/seo-geo-skills --all -g">Copy install</button>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal" id="skill-vibe-coding-seo">
+            <div>
+              <div class="card-top">
+                <h3>vibe-coding-seo-skill</h3>
+                <span class="card-version">Step 01</span>
+              </div>
+              <p class="card-hook">Fix empty React &amp; Vite SPAs built with Lovable, Bolt.new, v0, or Cursor.</p>
+              <p>Audits 18 technical SEO &amp; AI-search blockers (empty <code>&lt;div id="root"&gt;</code>, HashRouter, soft 404s, prerender gaps), probes Googlebot/GPTBot live, and generates UI-locked prompts plus safe fixes.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python stdlib</span>
+                <span class="tag">SPA &amp; Lovable SEO</span>
+                <span class="tag">X-Ray Tool</span>
+              </div>
+              <div class="card-links">
+                <a class="pill pill-accent" href="https://waterdolphinkiller.github.io/vibe-coding-seo-skill/" target="_blank" rel="noopener" aria-label="Open vibe-coding-seo-skill workbench">Open workbench</a>
+                <a class="pill pill-quiet" href="https://github.com/waterdolphinkiller/vibe-coding-seo-skill" target="_blank" rel="noopener" aria-label="vibe-coding-seo-skill source code on GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" id="skill-github-pages-seo">
+            <div>
+              <div class="card-top">
+                <h3>github-pages-seo-skill</h3>
+                <span class="card-version">Step 02</span>
+              </div>
+              <p class="card-hook">20-point zero-argument audit &amp; auto-fix for GitHub Pages hosting.</p>
+              <p>Generates missing <code>sitemap.xml</code> and <code>robots.txt</code>, adds <code>.nojekyll</code>, cleans <code>.github.io</code> vs custom domain duplicate indexing, and fixes <code>/repo/</code> subpath canonicals in one CLI pass.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python stdlib</span>
+                <span class="tag">GitHub Pages</span>
+                <span class="tag">Auto-Fix CLI</span>
+              </div>
+              <div class="card-links">
+                <a class="pill pill-accent" href="https://waterdolphinkiller.github.io/github-pages-seo-skill/" target="_blank" rel="noopener" aria-label="Open github-pages-seo-skill workbench">Open workbench</a>
+                <a class="pill pill-quiet" href="https://github.com/waterdolphinkiller/github-pages-seo-skill" target="_blank" rel="noopener" aria-label="github-pages-seo-skill source code on GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" id="skill-json-ld-schema">
+            <div>
+              <div class="card-top">
+                <h3>json-ld-schema-skill</h3>
+                <span class="card-version">Step 03 · v4.1</span>
+              </div>
+              <p class="card-hook">CanonLD closed <code>@graph</code> JSON-LD generator, canonical checker &amp; robots.txt.</p>
+              <p>Builds valid 2026 Schema.org structured data without WordPress plugins, runs multi-signal canonical vs sitemap alignment checks, and configures AI search crawler policies locally.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python stdlib</span>
+                <span class="tag">JSON-LD @graph</span>
+                <span class="tag">CanonLD Studio</span>
+              </div>
+              <div class="card-links">
+                <a class="pill pill-accent" href="https://waterdolphinkiller.github.io/json-ld-schema-skill/" target="_blank" rel="noopener" aria-label="Open json-ld-schema-skill workbench">Open workbench</a>
+                <a class="pill pill-quiet" href="https://github.com/waterdolphinkiller/json-ld-schema-skill" target="_blank" rel="noopener" aria-label="json-ld-schema-skill source code on GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" id="skill-llms-txt-geo">
+            <div>
+              <div class="card-top">
+                <h3>llms-txt-geo-skill</h3>
+                <span class="card-version">Step 04 · v2.1</span>
+              </div>
+              <p class="card-hook">Free zero-API-key <code>llms.txt</code> v2.1 builder &amp; 17-check AI crawler auditor.</p>
+              <p>Local replacement for deprecated Firecrawl generators: builds <code>llms.txt</code>, <code>llms-full.txt</code>, and <code>.md</code> companions while testing OAI-SearchBot, Claude-SearchBot, and PerplexityBot access.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python stdlib</span>
+                <span class="tag">llms.txt v2.1</span>
+                <span class="tag">AI Crawler GEO</span>
+              </div>
+              <div class="card-links">
+                <a class="pill pill-accent" href="https://waterdolphinkiller.github.io/llms-txt-geo-skill/" target="_blank" rel="noopener" aria-label="Open llms-txt-geo-skill workbench">Open workbench</a>
+                <a class="pill pill-quiet" href="https://github.com/waterdolphinkiller/llms-txt-geo-skill" target="_blank" rel="noopener" aria-label="llms-txt-geo-skill source code on GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" id="skill-gsc-indexing-fix">
+            <div>
+              <div class="card-top">
+                <h3>gsc-indexing-fix-skill</h3>
+                <span class="card-version">Step 05 · v2.2.0</span>
+              </div>
+              <p class="card-hook">Zero-OAuth GSC forensics engine &amp; SARIF 2.1.0 GitHub Action gate.</p>
+              <p>Diagnoses <em>"Sitemap couldn't fetch"</em> (Byte-0 UTF-8 BOM, catch-all rewrites), triages exported GSC <code>Table.csv</code> exclusions, and enforces indexing checks in CI via <code>waterdolphinkiller/gsc-indexing-fix-skill@v2</code>.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python stdlib</span>
+                <span class="tag">GSC Forensics</span>
+                <span class="tag">GitHub Action @v2</span>
+              </div>
+              <div class="card-links">
+                <a class="pill pill-accent" href="https://waterdolphinkiller.github.io/gsc-indexing-fix-skill/" target="_blank" rel="noopener" aria-label="Open gsc-indexing-fix-skill workbench">Open workbench</a>
+                <a class="pill pill-quiet" href="https://github.com/waterdolphinkiller/gsc-indexing-fix-skill" target="_blank" rel="noopener" aria-label="gsc-indexing-fix-skill source code on GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- 5. Semantic HTML Table: Find a Tool by Job (local-first alternatives to cloud SaaS) -->
     <section class="matrix-section" id="replacements" aria-labelledby="matrix-title">
       <div class="wrap reveal">
@@ -2247,6 +2652,12 @@
                 <td><a href="https://github.com/waterdolphinkiller/livechatlens" target="_blank" rel="noopener">livechatlens</a></td>
                 <td><strong>Evidence, not hunches.</strong> Flags hidden AI agents and store-credit traps, then exports a bank-ready chargeback file.</td>
                 <td><strong>$0</strong> · Chrome extension</td>
+              </tr>
+              <tr>
+                <td>Lovable / Vite SPAs invisible to Google, broken GitHub Pages sitemaps, or GSC &ldquo;Sitemap couldn't fetch&rdquo;</td>
+                <td><a href="https://github.com/waterdolphinkiller/seo-geo-skills" target="_blank" rel="noopener">seo-geo-skills</a> (5-Skill Suite)</td>
+                <td><strong>Full indexing &amp; AI discovery pipeline.</strong> Fixes SPA shells, <code>.nojekyll</code> &amp; canonicals, JSON-LD <code>@graph</code>, <code>llms.txt</code> v2.1, and GSC <code>Table.csv</code> + CI gate.</td>
+                <td><strong>$0 MIT</strong> · Agent Skills</td>
               </tr>
             </tbody>
           </table>
@@ -2345,6 +2756,15 @@
               <p>Yes. All 14 are open source on GitHub. <code>ai-context-workbench</code>, <code>blendgate</code>, and <code>livechatlens</code> use the Apache-2.0 license; the other 11 use MIT. There are no subscriptions, no telemetry, and no required cloud accounts.</p>
             </div>
           </details>
+          <details class="faq-item">
+            <summary>
+              <h3>Do you also ship Agent Skills for Claude Code, Cursor, or Codex?</h3>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-body">
+              <p>Yes. Install the 5-skill SEO &amp; AI GEO suite in one command with <code>npx skills add waterdolphinkiller/seo-geo-skills --all -g</code> (or <code>/plugin marketplace add waterdolphinkiller/seo-geo-skills</code> in Claude Code). It includes <code>vibe-coding-seo-skill</code>, <code>github-pages-seo-skill</code>, <code>json-ld-schema-skill</code>, <code>llms-txt-geo-skill</code>, and <code>gsc-indexing-fix-skill</code>&mdash;all MIT, zero-dependency Python 3.8+, plus standalone web workbenches and the <code>gsc-indexing-fix-skill@v2</code> GitHub Action.</p>
+            </div>
+          </details>
         </div>
       </div>
     </section>
@@ -2388,7 +2808,7 @@
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
         const filterBar = document.querySelector('.filter-bar');
         const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
-        const cards = Array.from(document.querySelectorAll('.card'));
+        const cards = Array.from(document.querySelectorAll('#catalogue .card'));
         const thumb = document.createElement('span');
         thumb.className = 'filter-thumb';
         thumb.setAttribute('aria-hidden', 'true');
@@ -2452,6 +2872,29 @@
         const onScroll = () => topbar.classList.toggle('is-scrolled', window.scrollY > 8);
         onScroll();
         window.addEventListener('scroll', onScroll, { passive: true });
+
+        // Copy install command buttons in the Agent Skills hub bar.
+        document.querySelectorAll('.copy-cmd-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const cmd = btn.getAttribute('data-cmd') || '';
+            const orig = btn.textContent;
+            const confirmCopy = () => {
+              btn.textContent = 'Copied!';
+              setTimeout(() => { btn.textContent = orig; }, 1800);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(cmd).then(confirmCopy).catch(() => {});
+            } else {
+              const ta = document.createElement('textarea');
+              ta.value = cmd;
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              try { document.execCommand('copy'); confirmCopy(); } finally { document.body.removeChild(ta); }
+            }
+          });
+        });
 
         // ====================================================================
         // 2. Exaggerated Chain-Reaction Sakuga Cel-Shaded Explosion Engine
